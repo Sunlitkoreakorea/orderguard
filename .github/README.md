@@ -30,4 +30,4 @@ We ran everything on a Snapdragon X laptop (Adreno X1-85 GPU) with Windows 11 AR
 
 ## AI use
 
-An AI coding assistant helped write the code and drafted this README. `IMLO_development.md` (in Korean) records what it did.
+An AI coding assistant helped write the code and drafted this README.
