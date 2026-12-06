@@ -1,0 +1,412 @@
+{
+ "tolerance_radii": 0.18,
+ "rerun_reproduces_frozen_counts": {
+  "external": true,
+  "carom": true
+ },
+ "videos": {
+  "external": {
+   "tracker": {
+    "usual_radius_by_shot": {
+     "0": 18.799999237060547
+    },
+    "found_share": {
+     "white": 1.0,
+     "yellow": 0.9877551020408163,
+     "red": 1.0
+    },
+    "blurred_taken": 18,
+    "frames": 245
+   },
+   "agreement": {
+    "white": {
+     "both_found": 225,
+     "colour_found": 225,
+     "outline_found": 245,
+     "median_distance_px_by_shot": [
+      8.844369543146199
+     ],
+     "p95_distance_px_by_shot": [
+      9.774860247312072
+     ],
+     "mean_offset_px_by_shot": [
+      [
+       7.655800700940226,
+       -4.53552662630992
+      ]
+     ],
+     "farther_than_one_radius": 0,
+     "on_another_ball": 0
+    },
+    "yellow": {
+     "both_found": 242,
+     "colour_found": 245,
+     "outline_found": 242,
+     "median_distance_px_by_shot": [
+      0.7989663760319714
+     ],
+     "p95_distance_px_by_shot": [
+      2.29265294715477
+     ],
+     "mean_offset_px_by_shot": [
+      [
+       -0.598301732906637,
+       -0.2965321531124438
+      ]
+     ],
+     "farther_than_one_radius": 0,
+     "on_another_ball": 0
+    },
+    "red": {
+     "both_found": 245,
+     "colour_found": 245,
+     "outline_found": 245,
+     "median_distance_px_by_shot": [
+      1.0550489716889955
+     ],
+     "p95_distance_px_by_shot": [
+      2.0196301390652014
+     ],
+     "mean_offset_px_by_shot": [
+      [
+       -0.25951834901461174,
+       -0.20503763290237806
+      ]
+     ],
+     "farther_than_one_radius": 0,
+     "on_another_ball": 0
+    }
+   },
+   "verified": {
+    "stated": 1928,
+    "evidence": {
+     "confirmed": 1906,
+     "within_tolerance": 0,
+     "ball_not_found": 22,
+     "contradicted": 0
+    },
+    "strict": {
+     "correct": 1802,
+     "reversed": 0,
+     "false_event": 0,
+     "unclear": 126
+    },
+    "colour": {
+     "correct": 1928,
+     "reversed": 0,
+     "false_event": 0,
+     "unclear": 0
+    },
+    "evidence_by_strict": {
+     "correct": {
+      "confirmed": 1799,
+      "within_tolerance": 0,
+      "ball_not_found": 3,
+      "contradicted": 0
+     },
+     "reversed": {
+      "confirmed": 0,
+      "within_tolerance": 0,
+      "ball_not_found": 0,
+      "contradicted": 0
+     },
+     "false_event": {
+      "confirmed": 0,
+      "within_tolerance": 0,
+      "ball_not_found": 0,
+      "contradicted": 0
+     },
+     "unclear": {
+      "confirmed": 107,
+      "within_tolerance": 0,
+      "ball_not_found": 19,
+      "contradicted": 0
+     }
+    },
+    "distinct_pairs": {
+     "all": 254,
+     "confirmed": 254,
+     "undecided": 0,
+     "contradicted": 0
+    }
+   },
+   "colour_only": {
+    "stated": 1928,
+    "evidence": {
+     "confirmed": 1906,
+     "within_tolerance": 0,
+     "ball_not_found": 22,
+     "contradicted": 0
+    },
+    "strict": {
+     "correct": 1802,
+     "reversed": 0,
+     "false_event": 0,
+     "unclear": 126
+    },
+    "colour": {
+     "correct": 1928,
+     "reversed": 0,
+     "false_event": 0,
+     "unclear": 0
+    },
+    "evidence_by_strict": {
+     "correct": {
+      "confirmed": 1799,
+      "within_tolerance": 0,
+      "ball_not_found": 3,
+      "contradicted": 0
+     },
+     "reversed": {
+      "confirmed": 0,
+      "within_tolerance": 0,
+      "ball_not_found": 0,
+      "contradicted": 0
+     },
+     "false_event": {
+      "confirmed": 0,
+      "within_tolerance": 0,
+      "ball_not_found": 0,
+      "contradicted": 0
+     },
+     "unclear": {
+      "confirmed": 107,
+      "within_tolerance": 0,
+      "ball_not_found": 19,
+      "contradicted": 0
+     }
+    },
+    "distinct_pairs": {
+     "all": 254,
+     "confirmed": 254,
+     "undecided": 0,
+     "contradicted": 0
+    }
+   },
+   "informative": true,
+   "decided_share": 0.9885892116182573,
+   "H1_pass": true
+  },
+  "carom": {
+   "tracker": {
+    "usual_radius_by_shot": {
+     "251": null,
+     "897": null,
+     "1485": 16.899999618530273,
+     "1967": 14.899999618530273
+    },
+    "found_share": {
+     "white": 0.2629151291512915,
+     "yellow": 0.540590405904059,
+     "red": 0.5618081180811808
+    },
+    "blurred_taken": 67,
+    "frames": 1084
+   },
+   "agreement": {
+    "white": {
+     "both_found": 285,
+     "colour_found": 1066,
+     "outline_found": 285,
+     "median_distance_px_by_shot": [
+      null,
+      null,
+      2.7379230042859586,
+      270.9826698613736
+     ],
+     "p95_distance_px_by_shot": [
+      null,
+      null,
+      4.61833857233069,
+      426.0941367354103
+     ],
+     "mean_offset_px_by_shot": [
+      null,
+      null,
+      [
+       -0.02100542689960851,
+       2.5964789295134145
+      ],
+      [
+       270.57150110905377,
+       -14.906744634184278
+      ]
+     ],
+     "farther_than_one_radius": 2,
+     "on_another_ball": 0
+    },
+    "yellow": {
+     "both_found": 575,
+     "colour_found": 1071,
+     "outline_found": 586,
+     "median_distance_px_by_shot": [
+      null,
+      null,
+      2.6726989801145855,
+      107.5084412929912
+     ],
+     "p95_distance_px_by_shot": [
+      null,
+      null,
+      4.7380233882611895,
+      506.86842415353215
+     ],
+     "mean_offset_px_by_shot": [
+      null,
+      null,
+      [
+       -0.785876323822677,
+       -0.4951274903342145
+      ],
+      [
+       -128.6314830934689,
+       -40.666465188958554
+      ]
+     ],
+     "farther_than_one_radius": 319,
+     "on_another_ball": 316
+    },
+    "red": {
+     "both_found": 609,
+     "colour_found": 1084,
+     "outline_found": 609,
+     "median_distance_px_by_shot": [
+      null,
+      null,
+      0.32440074465418545,
+      138.52756553691896
+     ],
+     "p95_distance_px_by_shot": [
+      null,
+      null,
+      2.0824063443163223,
+      602.2914322837588
+     ],
+     "mean_offset_px_by_shot": [
+      null,
+      null,
+      [
+       0.11706739007031002,
+       -0.05474326217059464
+      ],
+      [
+       169.13963142420886,
+       68.80088479484613
+      ]
+     ],
+     "farther_than_one_radius": 319,
+     "on_another_ball": 316
+    }
+   },
+   "verified": {
+    "stated": 5385,
+    "evidence": {
+     "confirmed": 2208,
+     "within_tolerance": 19,
+     "ball_not_found": 3150,
+     "contradicted": 8
+    },
+    "strict": {
+     "correct": 2034,
+     "reversed": 0,
+     "false_event": 75,
+     "unclear": 3276
+    },
+    "colour": {
+     "correct": 5366,
+     "reversed": 0,
+     "false_event": 0,
+     "unclear": 19
+    },
+    "evidence_by_strict": {
+     "correct": {
+      "confirmed": 2029,
+      "within_tolerance": 0,
+      "ball_not_found": 5,
+      "contradicted": 0
+     },
+     "reversed": {
+      "confirmed": 0,
+      "within_tolerance": 0,
+      "ball_not_found": 0,
+      "contradicted": 0
+     },
+     "false_event": {
+      "confirmed": 48,
+      "within_tolerance": 19,
+      "ball_not_found": 0,
+      "contradicted": 8
+     },
+     "unclear": {
+      "confirmed": 131,
+      "within_tolerance": 0,
+      "ball_not_found": 3145,
+      "contradicted": 0
+     }
+    },
+    "distinct_pairs": {
+     "all": 794,
+     "confirmed": 329,
+     "undecided": 464,
+     "contradicted": 1
+    }
+   },
+   "colour_only": {
+    "stated": 5817,
+    "evidence": {
+     "confirmed": 2208,
+     "within_tolerance": 19,
+     "ball_not_found": 3582,
+     "contradicted": 8
+    },
+    "strict": {
+     "correct": 2034,
+     "reversed": 0,
+     "false_event": 75,
+     "unclear": 3708
+    },
+    "colour": {
+     "correct": 5717,
+     "reversed": 0,
+     "false_event": 0,
+     "unclear": 100
+    },
+    "evidence_by_strict": {
+     "correct": {
+      "confirmed": 2029,
+      "within_tolerance": 0,
+      "ball_not_found": 5,
+      "contradicted": 0
+     },
+     "reversed": {
+      "confirmed": 0,
+      "within_tolerance": 0,
+      "ball_not_found": 0,
+      "contradicted": 0
+     },
+     "false_event": {
+      "confirmed": 48,
+      "within_tolerance": 19,
+      "ball_not_found": 0,
+      "contradicted": 8
+     },
+     "unclear": {
+      "confirmed": 131,
+      "within_tolerance": 0,
+      "ball_not_found": 3577,
+      "contradicted": 0
+     }
+    },
+    "distinct_pairs": {
+     "all": 890,
+     "confirmed": 329,
+     "undecided": 560,
+     "contradicted": 1
+    }
+   },
+   "informative": false,
+   "decided_share": 0.41151346332404826,
+   "H1_pass": false
+  }
+ }
+}

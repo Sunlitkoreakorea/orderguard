@@ -1,0 +1,24 @@
+{
+ "version": "model-extension-v1",
+ "frozen_at_utc": "2026-11-11T00:54:22.459545+00:00",
+ "source_hashes": {
+  "tools/run_model_extension.py": "44f1d491269138a039556abc66afb7167caaed9428ceb2b277c5b33a59864b19",
+  "tests/test_model_extension.py": "93983ea3277bcfae2f7474a587f396ba2d4eacfc46f7068abed98c58f9fb7fa2",
+  "tools/run_real_cradle.py": "411c24148f8d260fcf141307a660dc2b8469f1b7c819873fbe167bf913a72bda",
+  "tools/analyze_real_cradle.py": "47cb159d7f2bef2983be918744f6e06d25be3c2157b7b58b120ccd620b38de00",
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "tools/analyze_real_carom.py": "81c3594c27463e52cd3f28de6b1b1cbe4c1b65e5401506803ac3f86d058d57b7",
+  "tools/run_external_check.py": "d8797c37b6b3860be53a40f195276e458480732491b344a8be96ab3e75bb5311",
+  "tools/run_neural_benchmark.py": "b06ec448604b4cf236cafaf685b7a688df0defee68cc752532b8d32212e905cf",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "trust-study/real/truth.json": "5adfa32a557540cd6852dee47a3e43a84e91477eaf0bea94a5b273dd73fba13d",
+  "trust-study/carom/truth.json": "b4962a9be107ede9a85800346535b27ac5590a7d52826b37fc7abe38df618835",
+  "trust-study/external/truth.json": "4b019af97c2136da3de3d52b143872d2bcb99b63064213e3a5a21d533b62f2ac",
+  "trust-study/models/PROTOCOL.md": "d5bcc3d45ea9ab042e59a411a6ee4b0eb511a3e03f02226f7cd400aa0f017b86"
+ },
+ "model_hashes": {
+  "cain_exe": "eb07e4232439e57c59da778d307a9539d7661ddd3922d3344485c9ba2a415a97",
+  "cain_bin": "4fcb9e35dd1bab1ef4b42cd04b299030e11213a14d1067c9c7ec3896dd6c3536",
+  "cain_param": "2299401465b0892b1130e780951a5ad5c63aed8b8401b2c976ea1032394181f5"
+ }
+}

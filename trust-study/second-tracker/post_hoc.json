@@ -1,0 +1,564 @@
+{
+ "frozen_tracker": {
+  "external": {
+   "0": {
+    "colour_groups": {
+     "white": [
+      0.988,
+      0.91
+     ],
+     "yellow": [
+      0.814,
+      0.072
+     ],
+     "red": [
+      0.363,
+      0.415
+     ]
+    },
+    "found": {
+     "white": 245,
+     "yellow": 242,
+     "red": 245
+    },
+    "frames": 245
+   }
+  },
+  "carom": {
+   "251": {
+    "colour_groups": null,
+    "found": {
+     "white": 0,
+     "yellow": 0,
+     "red": 0
+    },
+    "frames": 246
+   },
+   "897": {
+    "colour_groups": null,
+    "found": {
+     "white": 0,
+     "yellow": 0,
+     "red": 0
+    },
+    "frames": 224
+   },
+   "1485": {
+    "colour_groups": {
+     "white": [
+      0.985,
+      0.529
+     ],
+     "yellow": [
+      0.753,
+      0.129
+     ],
+     "red": [
+      0.113,
+      0.161
+     ]
+    },
+    "found": {
+     "white": 283,
+     "yellow": 270,
+     "red": 290
+    },
+    "frames": 294
+   },
+   "1967": {
+    "colour_groups": {
+     "white": [
+      0.948,
+      4.771
+     ],
+     "yellow": [
+      0.995,
+      0.522
+     ],
+     "red": [
+      0.759,
+      0.185
+     ]
+    },
+    "found": {
+     "white": 2,
+     "yellow": 316,
+     "red": 319
+    },
+    "frames": 320
+   }
+  }
+ },
+ "circles_standing_free_every_third_frame": {
+  "251": {
+   "white": {
+    "circles": 80,
+    "standing_free": 79
+   },
+   "yellow": {
+    "circles": 81,
+    "standing_free": 75
+   },
+   "red": {
+    "circles": 81,
+    "standing_free": 0
+   }
+  },
+  "897": {
+   "white": {
+    "circles": 62,
+    "standing_free": 55
+   },
+   "yellow": {
+    "circles": 73,
+    "standing_free": 70
+   },
+   "red": {
+    "circles": 68,
+    "standing_free": 0
+   }
+  },
+  "1485": {
+   "white": {
+    "circles": 97,
+    "standing_free": 75
+   },
+   "yellow": {
+    "circles": 93,
+    "standing_free": 64
+   },
+   "red": {
+    "circles": 98,
+    "standing_free": 94
+   }
+  },
+  "1967": {
+   "white": {
+    "circles": 107,
+    "standing_free": 94
+   },
+   "yellow": {
+    "circles": 107,
+    "standing_free": 70
+   },
+   "red": {
+    "circles": 104,
+    "standing_free": 0
+   }
+  }
+ },
+ "relaxed_rule": {
+  "external": {
+   "tracker": {
+    "0": {
+     "colour_groups": {
+      "white": [
+       0.998,
+       1.002
+      ],
+      "yellow": [
+       0.814,
+       0.072
+      ],
+      "red": [
+       0.362,
+       0.415
+      ]
+     },
+     "usual_radius": 18.799999237060547,
+     "found": {
+      "white": 245,
+      "yellow": 242,
+      "red": 245
+     },
+     "frames": 245,
+     "blurred_taken": 18
+    }
+   },
+   "found_share": {
+    "white": 1.0,
+    "yellow": 0.9877551020408163,
+    "red": 1.0
+   },
+   "agreement": {
+    "0": {
+     "white": {
+      "both_found": 225,
+      "median_distance_px": 8.844369543146199,
+      "p95_distance_px": 9.774860247312072,
+      "mean_offset_px": [
+       7.655800700940226,
+       -4.53552662630992
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     },
+     "yellow": {
+      "both_found": 242,
+      "median_distance_px": 0.7989663760319714,
+      "p95_distance_px": 2.29265294715477,
+      "mean_offset_px": [
+       -0.598301732906637,
+       -0.2965321531124438
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     },
+     "red": {
+      "both_found": 245,
+      "median_distance_px": 1.0550489716889955,
+      "p95_distance_px": 2.0196301390652014,
+      "mean_offset_px": [
+       -0.25951834901461174,
+       -0.20503763290237806
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     }
+    }
+   },
+   "stated": 1928,
+   "evidence": {
+    "confirmed": 1906,
+    "within_tolerance": 0,
+    "ball_not_found": 22,
+    "contradicted": 0
+   },
+   "evidence_by_shot": {
+    "0": {
+     "confirmed": 1906,
+     "within_tolerance": 0,
+     "ball_not_found": 22,
+     "contradicted": 0
+    }
+   },
+   "distinct_pairs": {
+    "all": 254,
+    "confirmed": 254,
+    "undecided": 0,
+    "contradicted": 0
+   },
+   "decided_share": 0.9885892116182573,
+   "changed_from_frozen": {},
+   "contradicted": [],
+   "within_tolerance_pairs": {}
+  },
+  "carom": {
+   "tracker": {
+    "251": {
+     "colour_groups": {
+      "white": [
+       0.983,
+       0.54
+      ],
+      "yellow": [
+       0.748,
+       0.125
+      ],
+      "red": [
+       0.277,
+       0.442
+      ]
+     },
+     "usual_radius": 16.299999237060547,
+     "found": {
+      "white": 245,
+      "yellow": 242,
+      "red": 140
+     },
+     "frames": 246,
+     "blurred_taken": 24
+    },
+    "897": {
+     "colour_groups": {
+      "white": [
+       0.975,
+       0.519
+      ],
+      "yellow": [
+       0.742,
+       0.124
+      ],
+      "red": [
+       0.269,
+       0.412
+      ]
+     },
+     "usual_radius": 16.600000381469727,
+     "found": {
+      "white": 190,
+      "yellow": 216,
+      "red": 113
+     },
+     "frames": 224,
+     "blurred_taken": 11
+    },
+    "1485": {
+     "colour_groups": {
+      "white": [
+       0.984,
+       0.528
+      ],
+      "yellow": [
+       0.763,
+       0.138
+      ],
+      "red": [
+       0.113,
+       0.161
+      ]
+     },
+     "usual_radius": 16.899999618530273,
+     "found": {
+      "white": 284,
+      "yellow": 273,
+      "red": 290
+     },
+     "frames": 294,
+     "blurred_taken": 56
+    },
+    "1967": {
+     "colour_groups": {
+      "white": [
+       0.995,
+       0.523
+      ],
+      "yellow": [
+       0.752,
+       0.174
+      ],
+      "red": [
+       0.163,
+       0.224
+      ]
+     },
+     "usual_radius": 15.800000190734863,
+     "found": {
+      "white": 316,
+      "yellow": 319,
+      "red": 251
+     },
+     "frames": 320,
+     "blurred_taken": 6
+    }
+   },
+   "found_share": {
+    "white": 0.9547970479704797,
+    "yellow": 0.9686346863468634,
+    "red": 0.7324723247232472
+   },
+   "agreement": {
+    "251": {
+     "white": {
+      "both_found": 245,
+      "median_distance_px": 2.5862067490019256,
+      "p95_distance_px": 3.258378396661284,
+      "mean_offset_px": [
+       0.11879263087099275,
+       2.5814295514018895
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     },
+     "yellow": {
+      "both_found": 242,
+      "median_distance_px": 2.480650777609175,
+      "p95_distance_px": 3.393124763379345,
+      "mean_offset_px": [
+       -0.270911480819413,
+       -2.409630963004711
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     },
+     "red": {
+      "both_found": 140,
+      "median_distance_px": 3.784984027769088,
+      "p95_distance_px": 5.059038916032614,
+      "mean_offset_px": [
+       0.05796905724022687,
+       3.743576799704093
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     }
+    },
+    "897": {
+     "white": {
+      "both_found": 188,
+      "median_distance_px": 3.2023522060971503,
+      "p95_distance_px": 4.793654246780568,
+      "mean_offset_px": [
+       0.0022554360512124713,
+       3.2515208763665795
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     },
+     "yellow": {
+      "both_found": 216,
+      "median_distance_px": 2.26726938372829,
+      "p95_distance_px": 3.2753261409235988,
+      "mean_offset_px": [
+       -0.19944858900051107,
+       -2.2729571119383905
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     },
+     "red": {
+      "both_found": 113,
+      "median_distance_px": 3.53125023631847,
+      "p95_distance_px": 4.970182060857257,
+      "mean_offset_px": [
+       -0.011974624539486318,
+       3.5369259165489058
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     }
+    },
+    "1485": {
+     "white": {
+      "both_found": 284,
+      "median_distance_px": 2.741593996265178,
+      "p95_distance_px": 4.664042270891455,
+      "mean_offset_px": [
+       -0.024059509484633472,
+       2.611917137949123
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     },
+     "yellow": {
+      "both_found": 261,
+      "median_distance_px": 2.6726989801145855,
+      "p95_distance_px": 4.806590812330624,
+      "mean_offset_px": [
+       -0.780682236913203,
+       -0.5220098935124066
+      ],
+      "farther_than_one_radius": 3,
+      "on_another_ball": 0
+     },
+     "red": {
+      "both_found": 290,
+      "median_distance_px": 0.32440074465418545,
+      "p95_distance_px": 2.0824063443163223,
+      "mean_offset_px": [
+       0.11706739007031002,
+       -0.05474326217059464
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     }
+    },
+    "1967": {
+     "white": {
+      "both_found": 316,
+      "median_distance_px": 2.6329639567455336,
+      "p95_distance_px": 3.0565335207168434,
+      "mean_offset_px": [
+       0.2894810549504163,
+       2.43474084979625
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     },
+     "yellow": {
+      "both_found": 319,
+      "median_distance_px": 2.015551440343062,
+      "p95_distance_px": 3.7082610768823114,
+      "mean_offset_px": [
+       0.12129547538876626,
+       -1.7629779022008008
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     },
+     "red": {
+      "both_found": 251,
+      "median_distance_px": 1.4973771191803185,
+      "p95_distance_px": 3.2567338055971495,
+      "mean_offset_px": [
+       0.21071391137262566,
+       -1.194756920352122
+      ],
+      "farther_than_one_radius": 0,
+      "on_another_ball": 0
+     }
+    }
+   },
+   "stated": 5385,
+   "evidence": {
+    "confirmed": 5257,
+    "within_tolerance": 32,
+    "ball_not_found": 96,
+    "contradicted": 0
+   },
+   "evidence_by_shot": {
+    "251": {
+     "confirmed": 1698,
+     "within_tolerance": 8,
+     "ball_not_found": 22,
+     "contradicted": 0
+    },
+    "897": {
+     "confirmed": 1022,
+     "within_tolerance": 5,
+     "ball_not_found": 25,
+     "contradicted": 0
+    },
+    "1485": {
+     "confirmed": 2188,
+     "within_tolerance": 19,
+     "ball_not_found": 25,
+     "contradicted": 0
+    },
+    "1967": {
+     "confirmed": 349,
+     "within_tolerance": 0,
+     "ball_not_found": 24,
+     "contradicted": 0
+    }
+   },
+   "distinct_pairs": {
+    "all": 794,
+    "confirmed": 782,
+    "undecided": 12,
+    "contradicted": 0
+   },
+   "decided_share": 0.9762302692664809,
+   "changed_from_frozen": {
+    "ball_not_found -> confirmed": 3044,
+    "ball_not_found -> within_tolerance": 13,
+    "confirmed -> ball_not_found": 3,
+    "contradicted -> confirmed": 8
+   },
+   "contradicted": [],
+   "within_tolerance_pairs": {
+    "251: [['white', 'x', 320, 1], ['yellow', 'y', 200, 1]]": 3,
+    "251: [['white', 'x', 560, 1], ['yellow', 'y', 280, 1]]": 3,
+    "251: [['white', 'x', 360, 1], ['yellow', 'y', 200, 1]]": 2,
+    "897: [['white', 'x', 200, 1], ['yellow', 'y', 160, 1]]": 3,
+    "897: [['white', 'x', 240, 1], ['yellow', 'y', 160, 1]]": 2,
+    "1485: [['white', 'x', 400, 1], ['yellow', 'y', 80, 1]]": 3,
+    "1485: [['white', 'x', 440, 1], ['yellow', 'y', 80, 1]]": 3,
+    "1485: [['white', 'x', 600, 1], ['yellow', 'y', 160, 1]]": 3,
+    "1485: [['white', 'x', 640, 1], ['yellow', 'y', 160, 1]]": 3,
+    "1485: [['white', 'x', 760, -1], ['yellow', 'y', 280, 1]]": 3,
+    "1485: [['white', 'x', 200, 1], ['yellow', 'y', 80, -1]]": 2,
+    "1485: [['white', 'x', 480, 1], ['yellow', 'y', 80, 1]]": 2
+   }
+  }
+ },
+ "frozen_contradicted": {
+  "statements": 8,
+  "distinct_pairs": 1,
+  "example_frame": 1994,
+  "relaxed_status_of_those": {
+   "confirmed": 8
+  }
+ },
+ "external_white_ball_example_frame": 101
+}

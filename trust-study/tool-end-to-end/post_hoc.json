@@ -1,0 +1,121 @@
+{
+ "carom": {
+  "recordings": 48,
+  "rerun_reproduces_frozen_counts": true,
+  "statements": 5385,
+  "verdicts": {
+   "correct": 5366,
+   "reversed": 0,
+   "false_event": 0,
+   "unclear": 19
+  },
+  "distinct_pairs": 794,
+  "distinct_pairs_by_shot": {
+   "251": 248,
+   "897": 165,
+   "1485": 332,
+   "1967": 49
+  },
+  "ball_pairs": {
+   "red + white": 30,
+   "red + yellow": 36,
+   "white + yellow": 5319
+  },
+  "distinct_moments": 8,
+  "moments": [
+   {
+    "shot": 251,
+    "frames": [
+     554.8,
+     609.7
+    ],
+    "statements": 957
+   },
+   {
+    "shot": 251,
+    "frames": [
+     621.9,
+     722.2
+    ],
+    "statements": 713
+   },
+   {
+    "shot": 251,
+    "frames": [
+     741.6,
+     758.8
+    ],
+    "statements": 58
+   },
+   {
+    "shot": 897,
+    "frames": [
+     1134.1,
+     1139.7
+    ],
+    "statements": 9
+   },
+   {
+    "shot": 897,
+    "frames": [
+     1169.7,
+     1321.6
+    ],
+    "statements": 1029
+   },
+   {
+    "shot": 1485,
+    "frames": [
+     1698.8,
+     1880.2
+    ],
+    "statements": 2227
+   },
+   {
+    "shot": 1967,
+    "frames": [
+     1990.4,
+     1999.6
+    ],
+    "statements": 97
+   },
+   {
+    "shot": 1967,
+    "frames": [
+     2226.3,
+     2271.0
+    ],
+    "statements": 276
+   }
+  ]
+ },
+ "external": {
+  "recordings": 12,
+  "rerun_reproduces_frozen_counts": true,
+  "statements": 1928,
+  "verdicts": {
+   "correct": 1928,
+   "reversed": 0,
+   "false_event": 0,
+   "unclear": 0
+  },
+  "distinct_pairs": 254,
+  "distinct_pairs_by_shot": {
+   "0": 254
+  },
+  "ball_pairs": {
+   "red + yellow": 1928
+  },
+  "distinct_moments": 1,
+  "moments": [
+   {
+    "shot": 0,
+    "frames": [
+     26.4,
+     179.5
+    ],
+    "statements": 1928
+   }
+  ]
+ }
+}

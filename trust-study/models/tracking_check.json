@@ -1,0 +1,58 @@
+[
+ {
+  "dataset": "carom",
+  "method": "neural_cain",
+  "stride": 4,
+  "phase": 0,
+  "segment_start": 251,
+  "pair_id": 0,
+  "family": "collision",
+  "label": "yellow hits white @551",
+  "tier1": "not_certified",
+  "kept_frame_max_disagreement_px": 0.0,
+  "kept_frames_ball_lost": 0,
+  "reading": "consistent"
+ },
+ {
+  "dataset": "carom",
+  "method": "neural_cain",
+  "stride": 4,
+  "phase": 0,
+  "segment_start": 1967,
+  "pair_id": 413,
+  "family": "crossing",
+  "label": "yellow x=280 vs white x=240",
+  "tier1": "unmeasurable",
+  "kept_frame_max_disagreement_px": 0.0,
+  "kept_frames_ball_lost": 0,
+  "reading": "consistent"
+ },
+ {
+  "dataset": "carom",
+  "method": "neural_cain",
+  "stride": 4,
+  "phase": 1,
+  "segment_start": 897,
+  "pair_id": 165,
+  "family": "crossing",
+  "label": "white x=640 vs yellow y=240",
+  "tier1": "not_certified",
+  "kept_frame_max_disagreement_px": 0.0,
+  "kept_frames_ball_lost": 0,
+  "reading": "consistent"
+ },
+ {
+  "dataset": "carom",
+  "method": "neural_cain",
+  "stride": 4,
+  "phase": 3,
+  "segment_start": 1967,
+  "pair_id": 413,
+  "family": "crossing",
+  "label": "yellow x=280 vs white x=240",
+  "tier1": "unmeasurable",
+  "kept_frame_max_disagreement_px": 0.0,
+  "kept_frames_ball_lost": 0,
+  "reading": "consistent"
+ }
+]

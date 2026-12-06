@@ -1,0 +1,379 @@
+{
+ "margin_px": 2.0,
+ "pairs": 425,
+ "speed_px_per_frame_quantiles": [
+  2.0431904503526823,
+  3.8259187174873297,
+  8.099541415232522,
+  18.590806872291374,
+  41.175363524415914
+ ],
+ "formula": {
+  "always": {
+   "pair_strides": 578,
+   "cases": 1880,
+   "certified": 1398,
+   "not_certified": 30,
+   "not_certified_all_kept_frames_measured": 1,
+   "unmeasurable": 452,
+   "reverse": 0
+  },
+  "sometimes": {
+   "pair_strides": 676,
+   "cases": 3136,
+   "certified": 1209,
+   "not_certified": 1397,
+   "not_certified_all_kept_frames_measured": 1256,
+   "unmeasurable": 530,
+   "reverse": 0
+  },
+  "never": {
+   "pair_strides": 21,
+   "cases": 84,
+   "certified": 0,
+   "not_certified": 81,
+   "not_certified_all_kept_frames_measured": 66,
+   "unmeasurable": 3,
+   "reverse": 0
+  },
+  "no_speed": {
+   "pair_strides": 0,
+   "cases": 0,
+   "certified": 0,
+   "not_certified": 0,
+   "not_certified_all_kept_frames_measured": 0,
+   "unmeasurable": 0,
+   "reverse": 0
+  },
+  "calibration": [
+   {
+    "bin": [
+     0.0,
+     0.25
+    ],
+    "pair_strides": 156,
+    "judged_cases": 587,
+    "predicted_share": 0.13776895611961337,
+    "observed_share": 0.10902896081771721
+   },
+   {
+    "bin": [
+     0.25,
+     0.5
+    ],
+    "pair_strides": 182,
+    "judged_cases": 629,
+    "predicted_share": 0.3725916462438713,
+    "observed_share": 0.34022257551669316
+   },
+   {
+    "bin": [
+     0.5,
+     0.75
+    ],
+    "pair_strides": 179,
+    "judged_cases": 608,
+    "predicted_share": 0.6234672297785768,
+    "observed_share": 0.6019736842105263
+   },
+   {
+    "bin": [
+     0.75,
+     1.0
+    ],
+    "pair_strides": 159,
+    "judged_cases": 540,
+    "predicted_share": 0.8796125843803565,
+    "observed_share": 0.8592592592592593
+   }
+  ]
+ },
+ "exact": {
+  "always": {
+   "pair_strides": 572,
+   "cases": 1858,
+   "certified": 1394,
+   "not_certified": 25,
+   "not_certified_all_kept_frames_measured": 0,
+   "unmeasurable": 439,
+   "reverse": 0
+  },
+  "sometimes": {
+   "pair_strides": 673,
+   "cases": 3122,
+   "certified": 1211,
+   "not_certified": 1381,
+   "not_certified_all_kept_frames_measured": 1244,
+   "unmeasurable": 530,
+   "reverse": 0
+  },
+  "never": {
+   "pair_strides": 24,
+   "cases": 96,
+   "certified": 0,
+   "not_certified": 93,
+   "not_certified_all_kept_frames_measured": 78,
+   "unmeasurable": 3,
+   "reverse": 0
+  },
+  "no_speed": {
+   "pair_strides": 6,
+   "cases": 24,
+   "certified": 2,
+   "not_certified": 9,
+   "not_certified_all_kept_frames_measured": 1,
+   "unmeasurable": 13,
+   "reverse": 0
+  },
+  "calibration": [
+   {
+    "bin": [
+     0.0,
+     0.25
+    ],
+    "pair_strides": 155,
+    "judged_cases": 585,
+    "predicted_share": 0.14018208620780792,
+    "observed_share": 0.11282051282051282
+   },
+   {
+    "bin": [
+     0.25,
+     0.5
+    ],
+    "pair_strides": 180,
+    "judged_cases": 615,
+    "predicted_share": 0.37035891103182944,
+    "observed_share": 0.33983739837398375
+   },
+   {
+    "bin": [
+     0.5,
+     0.75
+    ],
+    "pair_strides": 178,
+    "judged_cases": 604,
+    "predicted_share": 0.6209442885955597,
+    "observed_share": 0.6009933774834437
+   },
+   {
+    "bin": [
+     0.75,
+     1.0
+    ],
+    "pair_strides": 160,
+    "judged_cases": 551,
+    "predicted_share": 0.8755430730467385,
+    "observed_share": 0.8584392014519057
+   }
+  ]
+ },
+ "formula_always_but_not_certified": [
+  {
+   "pair_id": 147,
+   "family": "crossing",
+   "stride": 4,
+   "gap": 7.717397051657144,
+   "length": 7.331700330757736,
+   "tier1": [
+    "cause_first",
+    "cause_first",
+    "not_certified",
+    "cause_first"
+   ]
+  },
+  {
+   "pair_id": 147,
+   "family": "crossing",
+   "stride": 6,
+   "gap": 7.717397051657144,
+   "length": 7.331700330757736,
+   "tier1": [
+    "cause_first",
+    "cause_first",
+    "not_certified",
+    "cause_first",
+    "not_certified",
+    "cause_first"
+   ]
+  },
+  {
+   "pair_id": 150,
+   "family": "crossing",
+   "stride": 4,
+   "gap": 6.138222633469923,
+   "length": 5.746007342446868,
+   "tier1": [
+    "cause_first",
+    "cause_first",
+    "not_certified",
+    "cause_first"
+   ]
+  },
+  {
+   "pair_id": 151,
+   "family": "crossing",
+   "stride": 2,
+   "gap": 5.592390522679352,
+   "length": 4.662571433147269,
+   "tier1": [
+    "not_certified",
+    "unmeasurable"
+   ]
+  },
+  {
+   "pair_id": 151,
+   "family": "crossing",
+   "stride": 4,
+   "gap": 5.592390522679352,
+   "length": 4.662571433147269,
+   "tier1": [
+    "not_certified",
+    "cause_first",
+    "not_certified",
+    "not_certified"
+   ]
+  },
+  {
+   "pair_id": 152,
+   "family": "crossing",
+   "stride": 2,
+   "gap": 3.1215772872058096,
+   "length": 2.7316883110084085,
+   "tier1": [
+    "cause_first",
+    "not_certified"
+   ]
+  },
+  {
+   "pair_id": 153,
+   "family": "crossing",
+   "stride": 4,
+   "gap": 4.701788003226284,
+   "length": 4.31512598882549,
+   "tier1": [
+    "cause_first",
+    "cause_first",
+    "cause_first",
+    "not_certified"
+   ]
+  },
+  {
+   "pair_id": 156,
+   "family": "crossing",
+   "stride": 6,
+   "gap": 7.968910132129849,
+   "length": 7.61559933790277,
+   "tier1": [
+    "cause_first",
+    "cause_first",
+    "not_certified",
+    "not_certified",
+    "cause_first",
+    "cause_first"
+   ]
+  },
+  {
+   "pair_id": 158,
+   "family": "crossing",
+   "stride": 4,
+   "gap": 6.388699416109375,
+   "length": 6.0386155836789035,
+   "tier1": [
+    "cause_first",
+    "cause_first",
+    "not_certified",
+    "cause_first"
+   ]
+  },
+  {
+   "pair_id": 158,
+   "family": "crossing",
+   "stride": 6,
+   "gap": 6.388699416109375,
+   "length": 6.0386155836789035,
+   "tier1": [
+    "cause_first",
+    "cause_first",
+    "not_certified",
+    "not_certified",
+    "not_certified",
+    "cause_first"
+   ]
+  },
+  {
+   "pair_id": 160,
+   "family": "crossing",
+   "stride": 2,
+   "gap": 4.822765449575854,
+   "length": 4.47092954196572,
+   "tier1": [
+    "not_certified",
+    "unmeasurable"
+   ]
+  },
+  {
+   "pair_id": 160,
+   "family": "crossing",
+   "stride": 4,
+   "gap": 4.822765449575854,
+   "length": 4.47092954196572,
+   "tier1": [
+    "not_certified",
+    "cause_first",
+    "not_certified",
+    "not_certified"
+   ]
+  },
+  {
+   "pair_id": 161,
+   "family": "crossing",
+   "stride": 2,
+   "gap": 7.29201283815496,
+   "length": 6.830649162372878,
+   "tier1": [
+    "not_certified",
+    "cause_first"
+   ]
+  },
+  {
+   "pair_id": 161,
+   "family": "crossing",
+   "stride": 4,
+   "gap": 7.29201283815496,
+   "length": 6.830649162372878,
+   "tier1": [
+    "not_certified",
+    "cause_first",
+    "not_certified",
+    "not_certified"
+   ]
+  },
+  {
+   "pair_id": 161,
+   "family": "crossing",
+   "stride": 6,
+   "gap": 7.29201283815496,
+   "length": 6.830649162372878,
+   "tier1": [
+    "not_certified",
+    "not_certified",
+    "not_certified",
+    "not_certified",
+    "not_certified",
+    "cause_first"
+   ]
+  },
+  {
+   "pair_id": 231,
+   "family": "crossing",
+   "stride": 2,
+   "gap": 3.3851209158365236,
+   "length": 2.1091491490470373,
+   "tier1": [
+    "cause_first",
+    "not_certified"
+   ]
+  }
+ ]
+}

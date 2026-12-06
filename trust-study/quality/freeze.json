@@ -1,0 +1,14 @@
+{
+ "version": "carom-quality-v1",
+ "frozen_at_utc": "2026-11-09T02:47:38.956477+00:00",
+ "video_sha256": "4400a0b80abfb8fdde97d66adf6af7c891d57a2a11d0f73fea87d6a8e6dd9216",
+ "source_hashes": {
+  "tools/run_carom_quality.py": "39f5a8e056268e524e77bf626c0ce95cf981b77d677a463dcb568eb4f6bc34d4",
+  "tests/test_carom_quality.py": "7a8af56b40e2377b643a75e1dcbe8baf394fca3bcce404efe5ee9a33a463e054",
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "tools/run_real_cradle.py": "411c24148f8d260fcf141307a660dc2b8469f1b7c819873fbe167bf913a72bda",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "trust-study/carom/truth.json": "b4962a9be107ede9a85800346535b27ac5590a7d52826b37fc7abe38df618835",
+  "trust-study/quality/PROTOCOL.md": "c1350e0e4ca161c4657e0a1195be847de2c683d27b3df6e5bce1d06c2878ac8b"
+ }
+}

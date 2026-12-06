@@ -1,0 +1,37 @@
+{
+  "version": "trust-study-holdout-v1",
+  "frozen_at_utc": "2026-11-02T12:17:01.092638+00:00",
+  "holdout_seeds": [
+    5000,
+    5119
+  ],
+  "families": 4,
+  "strides": [
+    2,
+    4,
+    8
+  ],
+  "source_hashes": {
+    "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+    "src/guarded_detector.py": "41c268e663a4ce86cdd08030b447231b8b80db48f9adbc5cd3f254b0988efeb6",
+    "src/orderguard.py": "ce78ffda2b31aa25a5ec1d2681f94b1f1b5fd27ce12d6e46b80e32b28a8ff388",
+    "tools/run_trust_study.py": "02d32cd1a6b3e25537ea7e91295131aa5e4a3a4ee5eb18360bb72c5c4f3ab36c",
+    "tools/run_neural_benchmark.py": "b06ec448604b4cf236cafaf685b7a688df0defee68cc752532b8d32212e905cf",
+    "tools/analyze_trust_study.py": "e2ab41009de81558e6a51fbcf00e1dba0e5d108a8d357477307057bfcce03a0b",
+    "tools/build_trust_report.py": "3b8718de69530346029c77a5ccd5c51437acd144b5a2a933be353e17d6a655a5",
+    "trust-study/PROTOCOL.md": "9f4543c2619b41889202e73b189d64d616f18caddb2bdc28971cf15b93309055"
+  },
+  "model_hashes": {
+    "neural_rife_v46": {
+      "vendor/rife/rife-ncnn-vulkan-20221029-windows/rife-ncnn-vulkan.exe": "4b970319db2814c82b15fceed8193151560a676a9eb63f20d4877be77b98f44f",
+      "vendor/rife/rife-ncnn-vulkan-20221029-windows/rife-v4.6/flownet.bin": "f334ed2260149ce0188a6dcf049844e8b0cdd912e01cbcfb63553157d2508958",
+      "vendor/rife/rife-ncnn-vulkan-20221029-windows/rife-v4.6/flownet.param": "28df14d57a225725ee5386f52eba422488450d37c9f40800ed4f62e8ba846692"
+    },
+    "neural_ifrnet_gopro": {
+      "vendor/ifrnet/ifrnet-ncnn-vulkan-20220720-windows/ifrnet-ncnn-vulkan.exe": "87213f1c4350a521eacf3c07f7e6e3e438501c5c59d37711774dd9a56fb2c196",
+      "vendor/ifrnet/ifrnet-ncnn-vulkan-20220720-windows/IFRNet_GoPro/ifrnet.bin": "f42954b2e30d760dfc396e07fcdc5013c9998b1822a59699796c46632edc25ea",
+      "vendor/ifrnet/ifrnet-ncnn-vulkan-20220720-windows/IFRNet_GoPro/ifrnet.param": "86334ec3a5aa85e4457a364f3169e962267c2d5dada2feb6484973d91b762c03"
+    }
+  },
+  "rule": "no change to these files after the holdout starts; any later change demotes results to exploratory"
+}

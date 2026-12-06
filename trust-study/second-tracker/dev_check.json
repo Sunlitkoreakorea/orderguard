@@ -1,0 +1,77 @@
+{
+ "frames": [
+  0,
+  250
+ ],
+ "tracker": {
+  "frames": 251,
+  "colour_groups": {
+   "white": [
+    0.97,
+    0.542
+   ],
+   "yellow": [
+    0.76,
+    0.144
+   ],
+   "red": [
+    0.139,
+    0.196
+   ]
+  },
+  "usual_radius": 16.5,
+  "blurred_taken": 20,
+  "found": {
+   "white": 247,
+   "yellow": 223,
+   "red": 251
+  }
+ },
+ "agreement": {
+  "white": {
+   "frames": 251,
+   "colour_found": 251,
+   "outline_found": 247,
+   "both_found": 247,
+   "median_distance_px": 2.2356536100907265,
+   "p95_distance_px": 2.534873935371671,
+   "max_distance_px": 3.2921919037125007,
+   "mean_offset_px": [
+    0.057816766620130175,
+    2.2131886367227094
+   ],
+   "farther_than_one_radius": 0,
+   "on_another_ball": 0
+  },
+  "yellow": {
+   "frames": 251,
+   "colour_found": 234,
+   "outline_found": 223,
+   "both_found": 222,
+   "median_distance_px": 2.767688689814775,
+   "p95_distance_px": 4.023446059592879,
+   "max_distance_px": 7.31992938742222,
+   "mean_offset_px": [
+    -0.1557574089088099,
+    -2.7031625372022745
+   ],
+   "farther_than_one_radius": 0,
+   "on_another_ball": 0
+  },
+  "red": {
+   "frames": 251,
+   "colour_found": 251,
+   "outline_found": 251,
+   "both_found": 251,
+   "median_distance_px": 0.5507335158678673,
+   "p95_distance_px": 0.8799657579166227,
+   "max_distance_px": 1.207643878928847,
+   "mean_offset_px": [
+    0.2135790426726683,
+    -0.45687946072139807
+   ],
+   "farther_than_one_radius": 0,
+   "on_another_ball": 0
+  }
+ }
+}

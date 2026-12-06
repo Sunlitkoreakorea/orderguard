@@ -1,0 +1,59 @@
+{
+ "counts": {
+  "collision stride 2": {
+   "cases": 10,
+   "certified": 0,
+   "reverse": 0,
+   "not_certified": 0,
+   "unmeasurable": 10,
+   "tier2_only": 5,
+   "tier2_reverse": 0
+  },
+  "crossing stride 2": {
+   "cases": 840,
+   "certified": 481,
+   "reverse": 0,
+   "not_certified": 94,
+   "unmeasurable": 265,
+   "tier2_only": 307,
+   "tier2_reverse": 0
+  },
+  "collision stride 4": {
+   "cases": 20,
+   "certified": 0,
+   "reverse": 0,
+   "not_certified": 3,
+   "unmeasurable": 17,
+   "tier2_only": 3,
+   "tier2_reverse": 0
+  },
+  "crossing stride 4": {
+   "cases": 1680,
+   "certified": 906,
+   "reverse": 0,
+   "not_certified": 398,
+   "unmeasurable": 376,
+   "tier2_only": 592,
+   "tier2_reverse": 0
+  },
+  "collision stride 6": {
+   "cases": 30,
+   "certified": 1,
+   "reverse": 0,
+   "not_certified": 12,
+   "unmeasurable": 17,
+   "tier2_only": 0,
+   "tier2_reverse": 0
+  },
+  "crossing stride 6": {
+   "cases": 2520,
+   "certified": 1219,
+   "reverse": 0,
+   "not_certified": 1001,
+   "unmeasurable": 300,
+   "tier2_only": 657,
+   "tier2_reverse": 0
+  }
+ },
+ "reverse": []
+}

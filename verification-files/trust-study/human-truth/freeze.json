@@ -1,0 +1,21 @@
+{
+ "version": "human-truth-v1",
+ "frozen_at_utc": "2026-11-22T04:10:52.950591+00:00",
+ "source_hashes": {
+  "tools/make_human_truth.py": "f8c3079454fb550d4bcfe0e511d860a28323603d1adf61d5e1750f8fe39a6f94",
+  "tools/score_human_truth.py": "002a94fdbadfb2cec696108b3e2bdace52e2047f7629f32a2cbe38541b58ce79",
+  "tests/test_human_truth.py": "963885f7d3939bc9f2fa05de96ef9c541c268d97e168d5ce5c2e3c1d5b7e36d7",
+  "tools/orderguard_check.py": "d56a25bc5cfd8468814bfc12917690b45b535e907711e2761f5bfa350c8dcc40",
+  "tools/run_tool_end_to_end.py": "57eef32dd2e8faedc70c0b4abd887ccc6a833870a29c912567311d461707e2c5",
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "trust-study/human-truth/key.txt": "6f65680a5c2fe801f1851dbbac1b43599f7af60564e3b6b58c9ae0831732483d",
+  "trust-study/human-truth/review/index.html": "b62ad0805871c22a5f14eec17478531bb5ba17237accbd374bf189ff3152b6fd",
+  "trust-study/human-truth/PROTOCOL.md": "59a50e48f944856ab7526b10b00209afe18ea5f97f8c1aab1b87c6b1f2b1b1b8"
+ },
+ "frames": {
+  "count": 1154,
+  "manifest_sha256": "60975832a713a3748bc6e353b6d9f8a291910d7b8534e11bb1b2b0603eb52654",
+  "manifest": "sha256 of the lines '<path relative to human-truth> <sha256>' for every frame, sorted by path, joined by newlines"
+ }
+}

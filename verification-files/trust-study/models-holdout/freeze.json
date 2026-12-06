@@ -1,0 +1,23 @@
+{
+ "version": "holdout-cain-v1",
+ "frozen_at_utc": "2026-11-21T11:49:07.498379+00:00",
+ "source_hashes": {
+  "tools/run_holdout_cain.py": "88708101f09ea3229add874eac94040f2d273f1c23174df0a4716e31b1fd02a0",
+  "tests/test_holdout_cain.py": "0237ca7adb049d64028667adf350793e1723dee9eba2ef01ab7762046767676c",
+  "tools/run_trust_study.py": "02d32cd1a6b3e25537ea7e91295131aa5e4a3a4ee5eb18360bb72c5c4f3ab36c",
+  "tools/analyze_trust_study.py": "e2ab41009de81558e6a51fbcf00e1dba0e5d108a8d357477307057bfcce03a0b",
+  "tools/run_model_extension.py": "e81fb209f66924774cb8ef5a6b72729284f8d0ed0026b9ed524486ac3cafb9d9",
+  "tools/run_neural_benchmark.py": "b06ec448604b4cf236cafaf685b7a688df0defee68cc752532b8d32212e905cf",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "src/guarded_detector.py": "41c268e663a4ce86cdd08030b447231b8b80db48f9adbc5cd3f254b0988efeb6",
+  "trust-study/holdout/scenes.json": "8577ddb390caa137f4638565a14fa9110fcaeff8e0e4f3ae76f86baf42ea983d",
+  "trust-study/holdout/records_shard0.jsonl": "59d0dc0c02e6e77d4e1e9c9f9af9d4a98fc72cd180ce527fc1f5a978ff41ead4",
+  "trust-study/holdout/records_shard1.jsonl": "70dd56782207440d7ba9468b1e6c78de7787ab79174ab675497b96e5a15955d8",
+  "trust-study/models-holdout/PROTOCOL.md": "e2b999d3c25b649bde302d9a3ea1296ada78e8a909cf7e1519b35c7cdeaa597f"
+ },
+ "model_hashes": {
+  "cain.bin": "4fcb9e35dd1bab1ef4b42cd04b299030e11213a14d1067c9c7ec3896dd6c3536",
+  "cain.param": "2299401465b0892b1130e780951a5ad5c63aed8b8401b2c976ea1032394181f5",
+  "cain-ncnn-vulkan.exe": "eb07e4232439e57c59da778d307a9539d7661ddd3922d3344485c9ba2a415a97"
+ }
+}

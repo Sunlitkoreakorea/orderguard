@@ -1,0 +1,9 @@
+{
+ "started_utc": "2026-11-10T02:36:58.297289+00:00",
+ "source_hashes": {
+  "tools/run_verifier_study.py": "95d9ae2ce5f5f9d60f26e0aba14f378ac1b9f947153c9a54baf026f7c489864d",
+  "tools/run_carom_quality.py": "39f5a8e056268e524e77bf626c0ce95cf981b77d677a463dcb568eb4f6bc34d4",
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "version": "real-carom-v1",
+ "frozen_at_utc": "2026-11-03T09:00:24.362724+00:00",
+ "video_sha256": "4400a0b80abfb8fdde97d66adf6af7c891d57a2a11d0f73fea87d6a8e6dd9216",
+ "source_hashes": {
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "tools/analyze_real_carom.py": "81c3594c27463e52cd3f28de6b1b1cbe4c1b65e5401506803ac3f86d058d57b7",
+  "tools/run_real_cradle.py": "411c24148f8d260fcf141307a660dc2b8469f1b7c819873fbe167bf913a72bda",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "tools/run_neural_benchmark.py": "b06ec448604b4cf236cafaf685b7a688df0defee68cc752532b8d32212e905cf",
+  "tests/test_real_carom.py": "6f9fcbc46185f7f8e55b47f9a6245c121249031ae711d4734bdc3ae924fab6ef",
+  "trust-study/carom/PROTOCOL.md": "e1b37acde6602914265ef7f8ea59bd4e7b4251ffe637b75d4579c58efe6d410c",
+  "trust-study/carom/truth.json": "b4962a9be107ede9a85800346535b27ac5590a7d52826b37fc7abe38df618835",
+  "trust-study/carom/input_check.json": "53520540b6aa2caab7d7eccd811cda087c589ba6e03e04da087d3b4c6e2220a2"
+ },
+ "model_hashes": {
+  "neural_rife_v46": "4b970319db2814c82b15fceed8193151560a676a9eb63f20d4877be77b98f44f",
+  "neural_ifrnet_gopro": "87213f1c4350a521eacf3c07f7e6e3e438501c5c59d37711774dd9a56fb2c196"
+ }
+}

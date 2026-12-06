@@ -1,0 +1,15 @@
+{
+ "version": "evidence-review-v1",
+ "frozen_at_utc": "2026-11-10T02:14:28.218575+00:00",
+ "source_hashes": {
+  "tools/make_evidence_review.py": "06620c15bf248fbbb4402cbbf47884e70ae29b2dafa09825a1ef11719fcea433",
+  "tools/evidence_review_template.html": "c0602aae2ac05cc9418e255aab87b1c77e8b18a32d8e4b66db27915917ee0d61",
+  "tools/score_evidence_review.py": "c098a3e784fe21f372974bfc889099f049d8b054650ae1d330f52d92f0b4b6dc",
+  "tests/test_evidence_review.py": "7a34c56e22003fdb172b45211c44636dc3fd77d57cbbbf803281e5a398a15509",
+  "trust-study/evidence-review/review.html": "1e15ba820a36cab834dc7ef15a51589612aa25c5953366233d665224552a2b7e",
+  "trust-study/evidence-review/key.txt": "f802f61ea2ebfdb36b8e6a7cfc078f43ca7ddf7d7ede6903b46848d1a262cd23",
+  "trust-study/evidence-review/PROTOCOL.md": "965e4a8763e80201044ff37b53567fec1cbb4812172c5c878f75fa74f0692405",
+  "trust-study/quality/records.jsonl": "b88c089406149096f2be78a77447ae5b21c0281a03bc9323525ebea9cf92cdec",
+  "trust-study/quality/post_hoc.json": "45826bc3e45816688c7b8c5070f44baf6a82a00e12b94b5cce659f334f235c2a"
+ }
+}

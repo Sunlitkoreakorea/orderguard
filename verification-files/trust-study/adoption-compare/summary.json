@@ -1,0 +1,386 @@
+{
+ "min_gap_output_frames": 1.0,
+ "inputs": {
+  "source_frames": 245,
+  "source_fps": 29.97002997002997,
+  "every": 4,
+  "files": {
+   "overhead_every4_start0.mkv": {
+    "start": 0,
+    "frames": 62,
+    "seconds": 8.27,
+    "megabytes": 17.5,
+    "sha256": "b9fb623ab810e0996b9e97c0b10dd83d7e12fd4cd6b5184437c48a6dc153ca50"
+   },
+   "overhead_every4_start1.mkv": {
+    "start": 1,
+    "frames": 61,
+    "seconds": 8.14,
+    "megabytes": 17.4,
+    "sha256": "6217a03bb3494b59bf0b2869ded5773b7231c2f7cf8f39d21582eeb89e8f1779"
+   },
+   "overhead_every4_start2.mkv": {
+    "start": 2,
+    "frames": 61,
+    "seconds": 8.14,
+    "megabytes": 17.6,
+    "sha256": "fff03ff5fde4a67c736be20054778ebe4a4d44d364086275094fc9a81a130810"
+   },
+   "overhead_every4_start3.mkv": {
+    "start": 3,
+    "frames": 61,
+    "seconds": 8.14,
+    "megabytes": 17.3,
+    "sha256": "0644b2bb89e3478319851e9135d75379dd4361efb29bc1c52a554726bd6b62d2"
+   }
+  }
+ },
+ "machine": {
+  "cpu": "Snapdragon(R) X Elite - X1E80100 - Qualcomm(R) Oryon(TM) CPU",
+  "logical_processors": 12,
+  "gpu": "Qualcomm(R) Adreno(TM) X1-85 GPU",
+  "system": "Windows 11",
+  "python": "3.12.10"
+ },
+ "per_input": [
+  {
+   "input": "overhead_every4_start0.mkv",
+   "start": 0,
+   "kept_frames": 62,
+   "video_seconds": 8.27,
+   "separating_frame": {
+    "wall_seconds": [
+     10.65,
+     10.41,
+     10.28
+    ],
+    "wall_seconds_median": 10.41,
+    "frames_tracked": 62,
+    "pairs": 280,
+    "orders": 156,
+    "withheld": 124,
+    "inner_seconds_median": {
+     "read": 0.711,
+     "tracking": 5.967
+    },
+    "same_orders_in_every_repeat": true,
+    "judged": {
+     "colour": {
+      "right": 155,
+      "reversed": 0,
+      "unscorable": 1
+     },
+     "outline": {
+      "right": 135,
+      "reversed": 0,
+      "unscorable": 21
+     }
+    }
+   },
+   "output_rule": {
+    "wall_seconds": [
+     77.95,
+     79.89,
+     77.88
+    ],
+    "wall_seconds_median": 77.95,
+    "frames_tracked": 245,
+    "pairs": 139,
+    "orders": 119,
+    "withheld": 20,
+    "inner_seconds_median": {
+     "read": 0.689,
+     "interpolation": 42.024,
+     "tracking": 23.934
+    },
+    "same_orders_in_every_repeat": true,
+    "judged": {
+     "colour": {
+      "right": 109,
+      "reversed": 0,
+      "unscorable": 10
+     },
+     "outline": {
+      "right": 95,
+      "reversed": 0,
+      "unscorable": 24
+     }
+    }
+   }
+  },
+  {
+   "input": "overhead_every4_start1.mkv",
+   "start": 1,
+   "kept_frames": 61,
+   "video_seconds": 8.14,
+   "separating_frame": {
+    "wall_seconds": [
+     12.33,
+     10.35,
+     10.52
+    ],
+    "wall_seconds_median": 10.52,
+    "frames_tracked": 61,
+    "pairs": 274,
+    "orders": 158,
+    "withheld": 116,
+    "inner_seconds_median": {
+     "read": 0.692,
+     "tracking": 6.093
+    },
+    "same_orders_in_every_repeat": true,
+    "judged": {
+     "colour": {
+      "right": 157,
+      "reversed": 0,
+      "unscorable": 1
+     },
+     "outline": {
+      "right": 142,
+      "reversed": 0,
+      "unscorable": 16
+     }
+    }
+   },
+   "output_rule": {
+    "wall_seconds": [
+     77.25,
+     75.55,
+     76.02
+    ],
+    "wall_seconds_median": 76.02,
+    "frames_tracked": 241,
+    "pairs": 130,
+    "orders": 114,
+    "withheld": 16,
+    "inner_seconds_median": {
+     "read": 0.707,
+     "interpolation": 40.282,
+     "tracking": 23.981
+    },
+    "same_orders_in_every_repeat": true,
+    "judged": {
+     "colour": {
+      "right": 110,
+      "reversed": 0,
+      "unscorable": 4
+     },
+     "outline": {
+      "right": 99,
+      "reversed": 0,
+      "unscorable": 15
+     }
+    }
+   }
+  },
+  {
+   "input": "overhead_every4_start2.mkv",
+   "start": 2,
+   "kept_frames": 61,
+   "video_seconds": 8.14,
+   "separating_frame": {
+    "wall_seconds": [
+     10.92,
+     10.58,
+     10.35
+    ],
+    "wall_seconds_median": 10.58,
+    "frames_tracked": 61,
+    "pairs": 261,
+    "orders": 168,
+    "withheld": 93,
+    "inner_seconds_median": {
+     "read": 0.691,
+     "tracking": 6.043
+    },
+    "same_orders_in_every_repeat": true,
+    "judged": {
+     "colour": {
+      "right": 163,
+      "reversed": 0,
+      "unscorable": 5
+     },
+     "outline": {
+      "right": 151,
+      "reversed": 0,
+      "unscorable": 17
+     }
+    }
+   },
+   "output_rule": {
+    "wall_seconds": [
+     82.1,
+     75.74,
+     75.93
+    ],
+    "wall_seconds_median": 75.93,
+    "frames_tracked": 241,
+    "pairs": 132,
+    "orders": 118,
+    "withheld": 14,
+    "inner_seconds_median": {
+     "read": 0.706,
+     "interpolation": 40.498,
+     "tracking": 23.592
+    },
+    "same_orders_in_every_repeat": true,
+    "judged": {
+     "colour": {
+      "right": 113,
+      "reversed": 0,
+      "unscorable": 5
+     },
+     "outline": {
+      "right": 101,
+      "reversed": 0,
+      "unscorable": 17
+     }
+    }
+   }
+  },
+  {
+   "input": "overhead_every4_start3.mkv",
+   "start": 3,
+   "kept_frames": 61,
+   "video_seconds": 8.14,
+   "separating_frame": {
+    "wall_seconds": [
+     12.41,
+     10.28,
+     10.85
+    ],
+    "wall_seconds_median": 10.85,
+    "frames_tracked": 61,
+    "pairs": 275,
+    "orders": 162,
+    "withheld": 113,
+    "inner_seconds_median": {
+     "read": 0.686,
+     "tracking": 6.314
+    },
+    "same_orders_in_every_repeat": true,
+    "judged": {
+     "colour": {
+      "right": 158,
+      "reversed": 0,
+      "unscorable": 4
+     },
+     "outline": {
+      "right": 145,
+      "reversed": 0,
+      "unscorable": 17
+     }
+    }
+   },
+   "output_rule": {
+    "wall_seconds": [
+     85.1,
+     75.18,
+     77.76
+    ],
+    "wall_seconds_median": 77.76,
+    "frames_tracked": 241,
+    "pairs": 138,
+    "orders": 121,
+    "withheld": 17,
+    "inner_seconds_median": {
+     "read": 0.815,
+     "interpolation": 40.404,
+     "tracking": 24.998
+    },
+    "same_orders_in_every_repeat": true,
+    "judged": {
+     "colour": {
+      "right": 112,
+      "reversed": 0,
+      "unscorable": 9
+     },
+     "outline": {
+      "right": 94,
+      "reversed": 0,
+      "unscorable": 27
+     }
+    }
+   }
+  }
+ ],
+ "overall": {
+  "separating_frame": {
+   "wall_seconds_median_of_inputs": 10.55,
+   "wall_seconds_all_runs": [
+    10.28,
+    10.28,
+    10.35,
+    10.35,
+    10.41,
+    10.52,
+    10.58,
+    10.65,
+    10.85,
+    10.92,
+    12.33,
+    12.41
+   ],
+   "seconds_per_second_of_video": 1.296068796068796,
+   "orders": 644,
+   "withheld": 446,
+   "judged": {
+    "colour": {
+     "right": 633,
+     "reversed": 0,
+     "unscorable": 11
+    },
+    "outline": {
+     "right": 573,
+     "reversed": 0,
+     "unscorable": 71
+    }
+   }
+  },
+  "output_rule": {
+   "wall_seconds_median_of_inputs": 76.89,
+   "wall_seconds_all_runs": [
+    75.18,
+    75.55,
+    75.74,
+    75.93,
+    76.02,
+    77.25,
+    77.76,
+    77.88,
+    77.95,
+    79.89,
+    82.1,
+    85.1
+   ],
+   "seconds_per_second_of_video": 9.382350581866906,
+   "orders": 472,
+   "withheld": 67,
+   "judged": {
+    "colour": {
+     "right": 444,
+     "reversed": 0,
+     "unscorable": 28
+    },
+    "outline": {
+     "right": 389,
+     "reversed": 0,
+     "unscorable": 83
+    }
+   }
+  },
+  "ratio_of_medians": 7.288151658767772,
+  "output_rule_without_interpolation_seconds": 35.832,
+  "ratio_without_interpolation": 3.3963981042654026,
+  "median_by_whether_it_ran_first": {
+   "separating_frame": {
+    "True": 10.35,
+    "False": 10.715
+   },
+   "output_rule": {
+    "True": 77.505,
+    "False": 76.905
+   }
+  }
+ }
+}

@@ -1,0 +1,435 @@
+{
+ "datasets": {
+  "carom": {
+   "all": {
+    "colour": {
+     "recordings": 48,
+     "recorded_frames": 3252,
+     "pairs": 14353,
+     "counts": {
+      "order_established": 5817,
+      "ball_not_found": 0,
+      "no_separating_frame": 1745,
+      "track_turned_back": 6791,
+      "contradictory_frames": 0
+     },
+     "judged": {
+      "correct": 5717,
+      "reversed": 0,
+      "false_event": 0,
+      "unclear": 100
+     },
+     "coverage": {
+      "frozen_pairs": 5040,
+      "found_as_pair": 4725,
+      "order_stated": 2371
+     },
+     "recordings_with_a_stated_order": 48,
+     "ms_per_recorded_frame": 24.9
+    },
+    "verified": {
+     "recordings": 48,
+     "recorded_frames": 3252,
+     "pairs": 13891,
+     "counts": {
+      "order_established": 5385,
+      "ball_not_found": 1271,
+      "no_separating_frame": 1645,
+      "track_turned_back": 5590,
+      "contradictory_frames": 0
+     },
+     "judged": {
+      "correct": 5366,
+      "reversed": 0,
+      "false_event": 0,
+      "unclear": 19
+     },
+     "coverage": {
+      "frozen_pairs": 5040,
+      "found_as_pair": 4699,
+      "order_stated": 2204
+     },
+     "recordings_with_a_stated_order": 48,
+     "ms_per_recorded_frame": 49.9
+    }
+   },
+   "by_stride": {
+    "2": {
+     "colour": {
+      "recordings": 8,
+      "recorded_frames": 1084,
+      "pairs": 2114,
+      "counts": {
+       "order_established": 750,
+       "ball_not_found": 0,
+       "no_separating_frame": 120,
+       "track_turned_back": 1244,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 743,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 7
+      },
+      "coverage": {
+       "frozen_pairs": 840,
+       "found_as_pair": 814,
+       "order_stated": 482
+      },
+      "recordings_with_a_stated_order": 8,
+      "ms_per_recorded_frame": 24.4
+     },
+     "verified": {
+      "recordings": 8,
+      "recorded_frames": 1084,
+      "pairs": 2003,
+      "counts": {
+       "order_established": 679,
+       "ball_not_found": 307,
+       "no_separating_frame": 115,
+       "track_turned_back": 902,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 679,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 0
+      },
+      "coverage": {
+       "frozen_pairs": 840,
+       "found_as_pair": 811,
+       "order_stated": 440
+      },
+      "recordings_with_a_stated_order": 8,
+      "ms_per_recorded_frame": 48.8
+     }
+    },
+    "4": {
+     "colour": {
+      "recordings": 16,
+      "recorded_frames": 1084,
+      "pairs": 4903,
+      "counts": {
+       "order_established": 1933,
+       "ball_not_found": 0,
+       "no_separating_frame": 454,
+       "track_turned_back": 2516,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 1910,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 23
+      },
+      "coverage": {
+       "frozen_pairs": 1680,
+       "found_as_pair": 1582,
+       "order_stated": 845
+      },
+      "recordings_with_a_stated_order": 16,
+      "ms_per_recorded_frame": 26.0
+     },
+     "verified": {
+      "recordings": 16,
+      "recorded_frames": 1084,
+      "pairs": 4764,
+      "counts": {
+       "order_established": 1785,
+       "ball_not_found": 499,
+       "no_separating_frame": 431,
+       "track_turned_back": 2049,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 1779,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 6
+      },
+      "coverage": {
+       "frozen_pairs": 1680,
+       "found_as_pair": 1574,
+       "order_stated": 783
+      },
+      "recordings_with_a_stated_order": 16,
+      "ms_per_recorded_frame": 51.9
+     }
+    },
+    "6": {
+     "colour": {
+      "recordings": 24,
+      "recorded_frames": 1084,
+      "pairs": 7336,
+      "counts": {
+       "order_established": 3134,
+       "ball_not_found": 0,
+       "no_separating_frame": 1171,
+       "track_turned_back": 3031,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 3064,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 70
+      },
+      "coverage": {
+       "frozen_pairs": 2520,
+       "found_as_pair": 2329,
+       "order_stated": 1044
+      },
+      "recordings_with_a_stated_order": 24,
+      "ms_per_recorded_frame": 24.4
+     },
+     "verified": {
+      "recordings": 24,
+      "recorded_frames": 1084,
+      "pairs": 7124,
+      "counts": {
+       "order_established": 2921,
+       "ball_not_found": 465,
+       "no_separating_frame": 1099,
+       "track_turned_back": 2639,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 2908,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 13
+      },
+      "coverage": {
+       "frozen_pairs": 2520,
+       "found_as_pair": 2314,
+       "order_stated": 981
+      },
+      "recordings_with_a_stated_order": 24,
+      "ms_per_recorded_frame": 49.1
+     }
+    }
+   },
+   "problems": []
+  },
+  "external": {
+   "all": {
+    "colour": {
+     "recordings": 12,
+     "recorded_frames": 735,
+     "pairs": 3248,
+     "counts": {
+      "order_established": 1928,
+      "ball_not_found": 0,
+      "no_separating_frame": 530,
+      "track_turned_back": 790,
+      "contradictory_frames": 0
+     },
+     "judged": {
+      "correct": 1928,
+      "reversed": 0,
+      "false_event": 0,
+      "unclear": 0
+     },
+     "coverage": {
+      "frozen_pairs": 1236,
+      "found_as_pair": 1236,
+      "order_stated": 737
+     },
+     "recordings_with_a_stated_order": 12,
+     "ms_per_recorded_frame": 60.3
+    },
+    "verified": {
+     "recordings": 12,
+     "recorded_frames": 735,
+     "pairs": 3248,
+     "counts": {
+      "order_established": 1928,
+      "ball_not_found": 0,
+      "no_separating_frame": 530,
+      "track_turned_back": 790,
+      "contradictory_frames": 0
+     },
+     "judged": {
+      "correct": 1928,
+      "reversed": 0,
+      "false_event": 0,
+      "unclear": 0
+     },
+     "coverage": {
+      "frozen_pairs": 1236,
+      "found_as_pair": 1236,
+      "order_stated": 737
+     },
+     "recordings_with_a_stated_order": 12,
+     "ms_per_recorded_frame": 121.3
+    }
+   },
+   "by_stride": {
+    "2": {
+     "colour": {
+      "recordings": 2,
+      "recorded_frames": 245,
+      "pairs": 439,
+      "counts": {
+       "order_established": 251,
+       "ball_not_found": 0,
+       "no_separating_frame": 51,
+       "track_turned_back": 137,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 251,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 0
+      },
+      "coverage": {
+       "frozen_pairs": 206,
+       "found_as_pair": 206,
+       "order_stated": 152
+      },
+      "recordings_with_a_stated_order": 2,
+      "ms_per_recorded_frame": 58.9
+     },
+     "verified": {
+      "recordings": 2,
+      "recorded_frames": 245,
+      "pairs": 439,
+      "counts": {
+       "order_established": 251,
+       "ball_not_found": 0,
+       "no_separating_frame": 51,
+       "track_turned_back": 137,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 251,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 0
+      },
+      "coverage": {
+       "frozen_pairs": 206,
+       "found_as_pair": 206,
+       "order_stated": 152
+      },
+      "recordings_with_a_stated_order": 2,
+      "ms_per_recorded_frame": 118.4
+     }
+    },
+    "4": {
+     "colour": {
+      "recordings": 4,
+      "recorded_frames": 245,
+      "pairs": 1090,
+      "counts": {
+       "order_established": 644,
+       "ball_not_found": 0,
+       "no_separating_frame": 153,
+       "track_turned_back": 293,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 644,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 0
+      },
+      "coverage": {
+       "frozen_pairs": 412,
+       "found_as_pair": 412,
+       "order_stated": 263
+      },
+      "recordings_with_a_stated_order": 4,
+      "ms_per_recorded_frame": 61.8
+     },
+     "verified": {
+      "recordings": 4,
+      "recorded_frames": 245,
+      "pairs": 1090,
+      "counts": {
+       "order_established": 644,
+       "ball_not_found": 0,
+       "no_separating_frame": 153,
+       "track_turned_back": 293,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 644,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 0
+      },
+      "coverage": {
+       "frozen_pairs": 412,
+       "found_as_pair": 412,
+       "order_stated": 263
+      },
+      "recordings_with_a_stated_order": 4,
+      "ms_per_recorded_frame": 123.5
+     }
+    },
+    "6": {
+     "colour": {
+      "recordings": 6,
+      "recorded_frames": 245,
+      "pairs": 1719,
+      "counts": {
+       "order_established": 1033,
+       "ball_not_found": 0,
+       "no_separating_frame": 326,
+       "track_turned_back": 360,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 1033,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 0
+      },
+      "coverage": {
+       "frozen_pairs": 618,
+       "found_as_pair": 618,
+       "order_stated": 322
+      },
+      "recordings_with_a_stated_order": 6,
+      "ms_per_recorded_frame": 60.3
+     },
+     "verified": {
+      "recordings": 6,
+      "recorded_frames": 245,
+      "pairs": 1719,
+      "counts": {
+       "order_established": 1033,
+       "ball_not_found": 0,
+       "no_separating_frame": 326,
+       "track_turned_back": 360,
+       "contradictory_frames": 0
+      },
+      "judged": {
+       "correct": 1033,
+       "reversed": 0,
+       "false_event": 0,
+       "unclear": 0
+      },
+      "coverage": {
+       "frozen_pairs": 618,
+       "found_as_pair": 618,
+       "order_stated": 322
+      },
+      "recordings_with_a_stated_order": 6,
+      "ms_per_recorded_frame": 121.9
+     }
+    }
+   },
+   "problems": []
+  }
+ },
+ "verdict": {
+  "T1_wrong_statements_with_safeguards": 0,
+  "T1_statements": 7313,
+  "T1_pass": true
+ }
+}

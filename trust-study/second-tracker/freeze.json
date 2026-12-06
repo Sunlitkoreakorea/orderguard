@@ -1,0 +1,16 @@
+{
+ "frozen_at": "2026-11-22T12:18:06.951942+00:00",
+ "files": {
+  "tools/shape_tracker.py": "80e8766856e474463c023058ddf4e4bf058f944d252686f93d24c0bc85150286",
+  "tools/run_second_tracker.py": "508583a137fc6d40f39fc2e331819e7de7e4aa0f4628f73f46cbdde986ea48f8",
+  "tests/test_second_tracker.py": "4828e7e326dfd82c754c76d394a5a6b1919882a3215fdebc8469e74c3873de9e",
+  "trust-study/second-tracker/PROTOCOL.md": "afff6f637a3e25d4f7a716c5c1d5492de26f960e9ada4e01c68724a7aa22fb32",
+  "tools/orderguard_check.py": "d56a25bc5cfd8468814bfc12917690b45b535e907711e2761f5bfa350c8dcc40",
+  "tools/run_tool_end_to_end.py": "57eef32dd2e8faedc70c0b4abd887ccc6a833870a29c912567311d461707e2c5",
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "tools/run_external_check.py": "d8797c37b6b3860be53a40f195276e458480732491b344a8be96ab3e75bb5311",
+  "trust-study/tool-end-to-end/records.jsonl": "f6b494dae53ba3a2af1e67a3cdf126412fe1b5090432f2eab5d176de98bef9c1",
+  "trust-study/carom/truth_positions.npy": "f3574cc9f26fba61acb66331f7ee7768a9b0ea34a24411c6bd5eda4d71c0b878",
+  "trust-study/external/truth_positions.npy": "4281699849ecbfcbc7fe5a3a8a83d4336aaff26ddcc291bb62b4c344f9a9a8ce"
+ }
+}

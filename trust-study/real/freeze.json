@@ -1,0 +1,17 @@
+{
+ "version": "real-cradle-v1",
+ "frozen_at_utc": "2026-11-02T14:36:43.309875+00:00",
+ "video_sha256": "5edaa9f92b55c930cb92901c85815daa9fc49ccec78e02fe376fd06d0015808d",
+ "source_hashes": {
+  "tools/run_real_cradle.py": "411c24148f8d260fcf141307a660dc2b8469f1b7c819873fbe167bf913a72bda",
+  "tools/analyze_real_cradle.py": "47cb159d7f2bef2983be918744f6e06d25be3c2157b7b58b120ccd620b38de00",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "tools/run_neural_benchmark.py": "b06ec448604b4cf236cafaf685b7a688df0defee68cc752532b8d32212e905cf",
+  "trust-study/real/PROTOCOL.md": "57c085ff96e77a3c28f171b7413f62e3f54bd42cbdc7115a83dc4e0fecd529d0",
+  "trust-study/real/truth.json": "5adfa32a557540cd6852dee47a3e43a84e91477eaf0bea94a5b273dd73fba13d"
+ },
+ "model_hashes": {
+  "neural_rife_v46": "4b970319db2814c82b15fceed8193151560a676a9eb63f20d4877be77b98f44f",
+  "neural_ifrnet_gopro": "87213f1c4350a521eacf3c07f7e6e3e438501c5c59d37711774dd9a56fb2c196"
+ }
+}

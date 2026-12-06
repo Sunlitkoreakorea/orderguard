@@ -1,0 +1,427 @@
+{
+ "neural_rife_v46": {
+  "cases": 1260,
+  "measured": 1165,
+  "certified": 696,
+  "certified_wrong": 0,
+  "uncertified": 469,
+  "uncertified_wrong": 1,
+  "tier1_reverse": 0,
+  "anchor": 0
+ },
+ "neural_ifrnet_gopro": {
+  "cases": 1260,
+  "measured": 1156,
+  "certified": 695,
+  "certified_wrong": 0,
+  "uncertified": 461,
+  "uncertified_wrong": 11,
+  "tier1_reverse": 0,
+  "anchor": 0
+ },
+ "baseline_nearest": {
+  "cases": 1260,
+  "measured": 1259,
+  "certified": 744,
+  "certified_wrong": 0,
+  "uncertified": 515,
+  "uncertified_wrong": 16,
+  "tier1_reverse": 0,
+  "anchor": 0
+ },
+ "quality": {
+  "original frames": {
+   "cases": 1260,
+   "frozen": [
+    745,
+    0
+   ],
+   "verifier": [
+    745,
+    0
+   ],
+   "combo": [
+    745,
+    0
+   ]
+  },
+  "1080p crf18 short": {
+   "cases": 1260,
+   "frozen": [
+    746,
+    0
+   ],
+   "verifier": [
+    746,
+    0
+   ],
+   "combo": [
+    733,
+    0
+   ]
+  },
+  "1080p crf28 short": {
+   "cases": 1260,
+   "frozen": [
+    747,
+    0
+   ],
+   "verifier": [
+    739,
+    0
+   ],
+   "combo": [
+    715,
+    0
+   ]
+  },
+  "1080p crf38 short": {
+   "cases": 1260,
+   "frozen": [
+    737,
+    0
+   ],
+   "verifier": [
+    735,
+    0
+   ],
+   "combo": [
+    673,
+    0
+   ]
+  },
+  "720p crf18 short": {
+   "cases": 1260,
+   "frozen": [
+    685,
+    0
+   ],
+   "verifier": [
+    685,
+    0
+   ],
+   "combo": [
+    685,
+    0
+   ]
+  },
+  "720p crf28 short": {
+   "cases": 1260,
+   "frozen": [
+    681,
+    0
+   ],
+   "verifier": [
+    672,
+    0
+   ],
+   "combo": [
+    608,
+    0
+   ]
+  },
+  "720p crf38 short": {
+   "cases": 1260,
+   "frozen": [
+    670,
+    0
+   ],
+   "verifier": [
+    657,
+    0
+   ],
+   "combo": [
+    573,
+    0
+   ]
+  },
+  "480p crf18 short": {
+   "cases": 1260,
+   "frozen": [
+    608,
+    0
+   ],
+   "verifier": [
+    606,
+    0
+   ],
+   "combo": [
+    588,
+    0
+   ]
+  },
+  "480p crf28 short": {
+   "cases": 1260,
+   "frozen": [
+    606,
+    0
+   ],
+   "verifier": [
+    586,
+    0
+   ],
+   "combo": [
+    447,
+    0
+   ]
+  },
+  "480p crf38 short": {
+   "cases": 1260,
+   "frozen": [
+    605,
+    0
+   ],
+   "verifier": [
+    582,
+    0
+   ],
+   "combo": [
+    406,
+    0
+   ]
+  },
+  "360p crf18 short": {
+   "cases": 1260,
+   "frozen": [
+    536,
+    0
+   ],
+   "verifier": [
+    520,
+    0
+   ],
+   "combo": [
+    465,
+    0
+   ]
+  },
+  "360p crf28 short": {
+   "cases": 1260,
+   "frozen": [
+    538,
+    0
+   ],
+   "verifier": [
+    506,
+    0
+   ],
+   "combo": [
+    361,
+    0
+   ]
+  },
+  "360p crf38 short": {
+   "cases": 1260,
+   "frozen": [
+    511,
+    0
+   ],
+   "verifier": [
+    480,
+    0
+   ],
+   "combo": [
+    278,
+    0
+   ]
+  },
+  "1080p crf18 long": {
+   "cases": 1260,
+   "frozen": [
+    314,
+    0
+   ],
+   "verifier": [
+    195,
+    0
+   ],
+   "combo": [
+    102,
+    0
+   ]
+  },
+  "1080p crf28 long": {
+   "cases": 1260,
+   "frozen": [
+    371,
+    0
+   ],
+   "verifier": [
+    200,
+    0
+   ],
+   "combo": [
+    119,
+    0
+   ]
+  },
+  "1080p crf38 long": {
+   "cases": 1260,
+   "frozen": [
+    339,
+    0
+   ],
+   "verifier": [
+    180,
+    0
+   ],
+   "combo": [
+    95,
+    0
+   ]
+  },
+  "720p crf18 long": {
+   "cases": 1260,
+   "frozen": [
+    345,
+    0
+   ],
+   "verifier": [
+    177,
+    0
+   ],
+   "combo": [
+    61,
+    0
+   ]
+  },
+  "720p crf28 long": {
+   "cases": 1260,
+   "frozen": [
+    345,
+    0
+   ],
+   "verifier": [
+    164,
+    0
+   ],
+   "combo": [
+    102,
+    0
+   ]
+  },
+  "720p crf38 long": {
+   "cases": 1260,
+   "frozen": [
+    313,
+    0
+   ],
+   "verifier": [
+    167,
+    0
+   ],
+   "combo": [
+    79,
+    0
+   ]
+  },
+  "480p crf18 long": {
+   "cases": 1260,
+   "frozen": [
+    322,
+    0
+   ],
+   "verifier": [
+    148,
+    0
+   ],
+   "combo": [
+    86,
+    0
+   ]
+  },
+  "480p crf28 long": {
+   "cases": 1260,
+   "frozen": [
+    282,
+    0
+   ],
+   "verifier": [
+    145,
+    0
+   ],
+   "combo": [
+    77,
+    0
+   ]
+  },
+  "480p crf38 long": {
+   "cases": 1260,
+   "frozen": [
+    257,
+    0
+   ],
+   "verifier": [
+    144,
+    0
+   ],
+   "combo": [
+    47,
+    0
+   ]
+  },
+  "360p crf18 long": {
+   "cases": 1260,
+   "frozen": [
+    291,
+    0
+   ],
+   "verifier": [
+    138,
+    0
+   ],
+   "combo": [
+    64,
+    0
+   ]
+  },
+  "360p crf28 long": {
+   "cases": 1260,
+   "frozen": [
+    274,
+    0
+   ],
+   "verifier": [
+    129,
+    0
+   ],
+   "combo": [
+    28,
+    0
+   ]
+  },
+  "360p crf38 long": {
+   "cases": 1260,
+   "frozen": [
+    176,
+    0
+   ],
+   "verifier": [
+    110,
+    0
+   ],
+   "combo": [
+    15,
+    0
+   ]
+  }
+ },
+ "quality_totals": {
+  "frozen": [
+   12044,
+   0
+  ],
+  "verifier": [
+   10156,
+   0
+  ],
+  "combo": [
+   8152,
+   0
+  ]
+ },
+ "verdict": {
+  "E1_certified_outputs_never_wrong": true,
+  "E2_combo_zero_reverse": true
+ }
+}

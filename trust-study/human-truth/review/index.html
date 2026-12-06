@@ -1,0 +1,63 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>원본 프레임 순서 판독</title>
+<style>
+body{font-family:sans-serif;margin:16px auto;max-width:1010px;padding:0 10px;color:#111}
+img{width:980px;max-width:100%;border:1px solid #888;display:block}
+button{font-size:15px;padding:7px 12px;margin:3px}
+.ev{padding:6px 8px;margin:6px 0;border-left:8px solid}
+.e1{border-color:rgb(255,140,0)} .e2{border-color:rgb(190,110,255)}
+.ans{font-weight:bold;margin-left:8px}
+#bar{display:flex;align-items:center;gap:10px;margin:8px 0}
+input[type=range]{flex:1}
+.hide{display:none}
+</style>
+<div id="intro">
+<h2>원본 프레임에서 사건 순서 읽기</h2>
+<p>문항마다 당구대 전체가 보이는 원본 프레임 여러 장이 있습니다. 선 두 개가 그려져 있고, 사건은 "어떤 공이 어떤 선을 넘는 것"입니다.</p>
+<ul>
+<li>프레임을 앞뒤로 넘기면서(키보드 ← →), <b>공의 중심이 선을 넘어선 첫 프레임</b>을 찾으세요. 화살표는 넘는 방향입니다.</li>
+<li>그 프레임에서 사건 1이면 키 <b>1</b>, 사건 2이면 키 <b>2</b>를 누릅니다(또는 버튼).</li>
+<li>보이는 구간 안에서 공이 그 선을 넘지 않으면 "넘지 않음", 가려지거나 흐려서 모르겠으면 "판단 불가"를 고르세요.</li>
+<li>두 사건에 모두 답하면 Enter로 다음 문항으로 갑니다. 고친 뒤 넘어가도 됩니다.</li>
+<li>도중에 창을 새로 고치면 처음부터 다시 해야 합니다. 끝나면 결과 파일이 내려받아집니다.</li>
+</ul>
+<p>판독자 이름(파일 이름에 들어갑니다): <input id="who" value="reviewer1"></p>
+<button id="start">판독 시작</button>
+</div>
+<div id="work" class="hide">
+<h3 id="head"></h3>
+<div class="ev e1"><span id="d1"></span><span class="ans" id="a1"></span><br>
+<button onclick="mark(0,'frame')">지금 프레임에서 처음 넘음 (1)</button><button onclick="mark(0,'none')">넘지 않음</button><button onclick="mark(0,'unsure')">판단 불가</button></div>
+<div class="ev e2"><span id="d2"></span><span class="ans" id="a2"></span><br>
+<button onclick="mark(1,'frame')">지금 프레임에서 처음 넘음 (2)</button><button onclick="mark(1,'none')">넘지 않음</button><button onclick="mark(1,'unsure')">판단 불가</button></div>
+<div id="bar"><button onclick="step(-1)">◀</button><input type="range" id="slider" min="0" value="0"><button onclick="step(1)">▶</button><span id="count"></span></div>
+<img id="frame">
+<p><button id="next" onclick="next()" disabled>다음 문항 (Enter)</button></p>
+</div>
+<div id="done" class="hide"><h2>끝났습니다</h2><p>결과 파일이 내려받아졌습니다. <code>trust-study/human-truth/</code> 폴더에 넣어 주세요.</p></div>
+<script>
+const ITEMS = [{"id": 1, "frames": 31, "events": ["노란 공이 주황 가로선을 위에서 아래로 넘음", "빨간 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 2, "frames": 27, "events": ["노란 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "흰 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 3, "frames": 18, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 4, "frames": 15, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 5, "frames": 15, "events": ["빨간 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 6, "frames": 27, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "빨간 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 7, "frames": 19, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 8, "frames": 13, "events": ["노란 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "흰 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 9, "frames": 19, "events": ["노란 공이 주황 가로선을 아래에서 위로 넘음", "빨간 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 10, "frames": 23, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 11, "frames": 16, "events": ["노란 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "흰 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 12, "frames": 19, "events": ["빨간 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 13, "frames": 14, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 14, "frames": 14, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 15, "frames": 20, "events": ["노란 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "흰 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 16, "frames": 20, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 17, "frames": 18, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 18, "frames": 13, "events": ["노란 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "흰 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 19, "frames": 17, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "흰 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 20, "frames": 16, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 가로선을 위에서 아래로 넘음"]}, {"id": 21, "frames": 16, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 22, "frames": 20, "events": ["노란 공이 주황 가로선을 위에서 아래로 넘음", "빨간 공이 보라 가로선을 위에서 아래로 넘음"]}, {"id": 23, "frames": 19, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 24, "frames": 19, "events": ["노란 공이 주황 가로선을 위에서 아래로 넘음", "빨간 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 25, "frames": 15, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 26, "frames": 16, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "흰 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 27, "frames": 27, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "흰 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 28, "frames": 31, "events": ["노란 공이 주황 가로선을 위에서 아래로 넘음", "흰 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 29, "frames": 14, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "빨간 공이 보라 가로선을 위에서 아래로 넘음"]}, {"id": 30, "frames": 15, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 31, "frames": 20, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 가로선을 위에서 아래로 넘음"]}, {"id": 32, "frames": 23, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 33, "frames": 20, "events": ["빨간 공이 주황 가로선을 위에서 아래로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 34, "frames": 19, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 35, "frames": 27, "events": ["노란 공이 주황 가로선을 위에서 아래로 넘음", "빨간 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 36, "frames": 15, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 가로선을 위에서 아래로 넘음"]}, {"id": 37, "frames": 15, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 38, "frames": 27, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 39, "frames": 23, "events": ["노란 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "흰 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 40, "frames": 15, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 41, "frames": 17, "events": ["노란 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "흰 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 42, "frames": 20, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 43, "frames": 13, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "빨간 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 44, "frames": 15, "events": ["빨간 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 45, "frames": 18, "events": ["노란 공이 주황 가로선을 위에서 아래로 넘음", "빨간 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 46, "frames": 19, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 47, "frames": 14, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 48, "frames": 27, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 49, "frames": 27, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "흰 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 50, "frames": 23, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 51, "frames": 31, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 가로선을 아래에서 위로 넘음"]}, {"id": 52, "frames": 14, "events": ["노란 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "흰 공이 보라 가로선을 위에서 아래로 넘음"]}, {"id": 53, "frames": 18, "events": ["빨간 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "흰 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 54, "frames": 16, "events": ["흰 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 55, "frames": 23, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "흰 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 56, "frames": 17, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "흰 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 57, "frames": 16, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 58, "frames": 14, "events": ["흰 공이 주황 세로선을 오른쪽에서 왼쪽으로 넘음", "노란 공이 보라 세로선을 오른쪽에서 왼쪽으로 넘음"]}, {"id": 59, "frames": 26, "events": ["노란 공이 주황 세로선을 왼쪽에서 오른쪽으로 넘음", "흰 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}, {"id": 60, "frames": 16, "events": ["노란 공이 주황 가로선을 위에서 아래로 넘음", "흰 공이 보라 세로선을 왼쪽에서 오른쪽으로 넘음"]}];
+let i = -1, k = 0, answers = [], current = null, began = 0, started = null, cache = [];
+const $ = id => document.getElementById(id);
+function path(item, f){ return 'frames/' + String(item.id).padStart(2,'0') + '/' + String(f).padStart(2,'0') + '.jpg'; }
+function show(){ $('frame').src = cache[k].src; $('slider').value = k; $('count').textContent = '프레임 ' + (k+1) + ' / ' + ITEMS[i].frames; }
+function step(d){ k = Math.max(0, Math.min(ITEMS[i].frames - 1, k + d)); show(); }
+function text(a){ return a === null ? '' : a.answer === 'frame' ? '프레임 ' + (a.frame + 1) : a.answer === 'none' ? '넘지 않음' : '판단 불가'; }
+function mark(e, answer){ current[e] = {answer: answer, frame: answer === 'frame' ? k : null}; $('a1').textContent = text(current[0]); $('a2').textContent = text(current[1]);
+  $('next').disabled = !(current[0] && current[1]); }
+function load(){ const item = ITEMS[i]; k = 0; current = [null, null]; began = Date.now();
+  cache = []; for (let f = 0; f < item.frames; f++){ const im = new Image(); im.src = path(item, f); cache.push(im); }
+  $('head').textContent = '문항 ' + (i+1) + ' / ' + ITEMS.length; $('d1').textContent = '사건 1: ' + item.events[0]; $('d2').textContent = '사건 2: ' + item.events[1];
+  $('a1').textContent = ''; $('a2').textContent = ''; $('next').disabled = true; $('slider').max = item.frames - 1; show(); }
+function next(){ if (!(current[0] && current[1])) return;
+  answers.push({id: ITEMS[i].id, events: current, seconds: (Date.now() - began) / 1000});
+  i++; if (i < ITEMS.length) { load(); return; }
+  const who = $('who').value.replace(/[^A-Za-z0-9_-]/g, '') || 'reviewer';
+  const blob = new Blob([JSON.stringify({reviewer: who, started: started, finished: new Date().toISOString(), answers: answers}, null, 1)], {type: 'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'human_truth_results_' + who + '.json'; a.click();
+  $('work').classList.add('hide'); $('done').classList.remove('hide'); }
+$('start').onclick = () => { started = new Date().toISOString(); $('intro').classList.add('hide'); $('work').classList.remove('hide'); i = 0; load(); };
+$('slider').oninput = e => { k = +e.target.value; show(); };
+document.addEventListener('keydown', e => { if (i < 0 || i >= ITEMS.length) return;
+  if (e.key === 'ArrowLeft') step(-1); else if (e.key === 'ArrowRight') step(1); else if (e.key === '1') mark(0, 'frame'); else if (e.key === '2') mark(1, 'frame');
+  else if (e.key === 'Enter') next(); });
+</script></html>

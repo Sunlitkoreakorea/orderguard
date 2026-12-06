@@ -1,0 +1,27 @@
+{
+ "version": "order-aware-v1",
+ "frozen_at_utc": "2026-11-20T02:02:47.661824+00:00",
+ "source_hashes": {
+  "tools/run_order_aware.py": "6de85fb0b4d36db2e55dc9fd189740a1b909912186a26b99b95094e57e5d2654",
+  "tests/test_order_aware.py": "93bf8fa6e4b5e8c1d61b4b24cd36eed9bcb58f6d34631179d863dde668527770",
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "tools/run_external_check.py": "d8797c37b6b3860be53a40f195276e458480732491b344a8be96ab3e75bb5311",
+  "tools/run_real_cradle.py": "411c24148f8d260fcf141307a660dc2b8469f1b7c819873fbe167bf913a72bda",
+  "tools/run_model_extension.py": "e81fb209f66924774cb8ef5a6b72729284f8d0ed0026b9ed524486ac3cafb9d9",
+  "tools/run_neural_benchmark.py": "b06ec448604b4cf236cafaf685b7a688df0defee68cc752532b8d32212e905cf",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "trust-study/carom/truth.json": "b4962a9be107ede9a85800346535b27ac5590a7d52826b37fc7abe38df618835",
+  "trust-study/carom/records.jsonl": "fec3bbeb7c772035abcce931e3c30d89ce5beb10bbaa5ff8dd0a1b15d2dbd3aa",
+  "trust-study/carom/truth_positions.npy": "f3574cc9f26fba61acb66331f7ee7768a9b0ea34a24411c6bd5eda4d71c0b878",
+  "trust-study/external/truth.json": "4b019af97c2136da3de3d52b143872d2bcb99b63064213e3a5a21d533b62f2ac",
+  "trust-study/external/records_interp.jsonl": "43970ff7838ebd3bfab08f4789135fa0dca7e8b50db1b09e14ecfe35cb476515",
+  "trust-study/external/truth_positions.npy": "4281699849ecbfcbc7fe5a3a8a83d4336aaff26ddcc291bb62b4c344f9a9a8ce",
+  "trust-study/order-aware/dev_check.json": "1b8e0dc324153c1b4f30ea1cf0f709daad0bcdbe18b730ac5ba46ade2a90ce39",
+  "trust-study/order-aware/PROTOCOL.md": "3719bcf0b7daeea091a05a911b12a9c2bc2b185b18de03992813b35ca97cf106"
+ },
+ "model_hashes": {
+  "rife_exe": "4b970319db2814c82b15fceed8193151560a676a9eb63f20d4877be77b98f44f",
+  "rife_v46_bin": "f334ed2260149ce0188a6dcf049844e8b0cdd912e01cbcfb63553157d2508958",
+  "rife_v46_param": "28df14d57a225725ee5386f52eba422488450d37c9f40800ed4f62e8ba846692"
+ }
+}

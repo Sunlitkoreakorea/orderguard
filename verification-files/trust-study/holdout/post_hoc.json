@@ -1,0 +1,156 @@
+{
+  "note": "post-hoc description, not a pre-registered test",
+  "wrong_clips_by_method": {
+    "baseline_blend": 10,
+    "baseline_nearest": 5,
+    "neural_ifrnet_gopro": 3,
+    "neural_rife_v46": 4
+  },
+  "neural_wrong_cases_shared_by_both_models": 3,
+  "neural_wrong_case_count": 4,
+  "linear_vs_output_among_tier1_uncertified": {
+    "neural_rife_v46": {
+      "linear_right/output_right": 199,
+      "linear_wrong/output_right": 1,
+      "linear_wrong/output_wrong": 4
+    },
+    "neural_ifrnet_gopro": {
+      "linear_right/output_right": 198,
+      "linear_wrong/output_right": 1,
+      "linear_wrong/output_wrong": 3
+    }
+  },
+  "residual_risk_neither_tier": [
+    {
+      "method": "neural_ifrnet_gopro",
+      "family": "abrupt_velocity_change",
+      "clips": 29,
+      "wrong": 0,
+      "error_rate": 0.0
+    },
+    {
+      "method": "neural_ifrnet_gopro",
+      "family": "constant_velocity",
+      "clips": 30,
+      "wrong": 0,
+      "error_rate": 0.0
+    },
+    {
+      "method": "neural_ifrnet_gopro",
+      "family": "smooth_acceleration",
+      "clips": 31,
+      "wrong": 0,
+      "error_rate": 0.0
+    },
+    {
+      "method": "neural_ifrnet_gopro",
+      "family": "stress_strong_change",
+      "clips": 58,
+      "wrong": 3,
+      "error_rate": 0.052
+    },
+    {
+      "method": "neural_rife_v46",
+      "family": "abrupt_velocity_change",
+      "clips": 29,
+      "wrong": 0,
+      "error_rate": 0.0
+    },
+    {
+      "method": "neural_rife_v46",
+      "family": "constant_velocity",
+      "clips": 30,
+      "wrong": 0,
+      "error_rate": 0.0
+    },
+    {
+      "method": "neural_rife_v46",
+      "family": "smooth_acceleration",
+      "clips": 31,
+      "wrong": 0,
+      "error_rate": 0.0
+    },
+    {
+      "method": "neural_rife_v46",
+      "family": "stress_strong_change",
+      "clips": 60,
+      "wrong": 4,
+      "error_rate": 0.067
+    }
+  ],
+  "tier1_threshold": {
+    "largest_uncertified_ratio": 1.87,
+    "smallest_certified_ratio": 0.277,
+    "inputs": 360
+  },
+  "unmeasured_outputs": [
+    {
+      "method": "baseline_blend",
+      "seed": 5035,
+      "family": "stress_strong_change",
+      "input_fps": 30.0,
+      "true_gap_ms": 38.46,
+      "red": "multiple_objects_near_crossing",
+      "blue": "accepted"
+    },
+    {
+      "method": "neural_ifrnet_gopro",
+      "seed": 5047,
+      "family": "stress_strong_change",
+      "input_fps": 30.0,
+      "true_gap_ms": 2.89,
+      "red": "accepted",
+      "blue": "multiple_objects_near_crossing"
+    },
+    {
+      "method": "baseline_blend",
+      "seed": 5047,
+      "family": "stress_strong_change",
+      "input_fps": 30.0,
+      "true_gap_ms": 2.89,
+      "red": "accepted",
+      "blue": "crossing_inside_missing_frames"
+    },
+    {
+      "method": "neural_ifrnet_gopro",
+      "seed": 5091,
+      "family": "stress_strong_change",
+      "input_fps": 30.0,
+      "true_gap_ms": -14.51,
+      "red": "multiple_objects_near_crossing",
+      "blue": "accepted"
+    },
+    {
+      "method": "baseline_blend",
+      "seed": 5091,
+      "family": "stress_strong_change",
+      "input_fps": 30.0,
+      "true_gap_ms": -14.51,
+      "red": "multiple_objects_near_crossing",
+      "blue": "accepted"
+    },
+    {
+      "method": "neural_ifrnet_gopro",
+      "seed": 5099,
+      "family": "stress_strong_change",
+      "input_fps": 30.0,
+      "true_gap_ms": 69.16,
+      "red": "accepted",
+      "blue": "multiple_objects_near_crossing"
+    },
+    {
+      "method": "baseline_blend",
+      "seed": 5099,
+      "family": "stress_strong_change",
+      "input_fps": 30.0,
+      "true_gap_ms": 69.16,
+      "red": "accepted",
+      "blue": "crossing_inside_missing_frames"
+    }
+  ],
+  "worst_reference_error": {
+    "seed": 5119,
+    "family": "stress_strong_change",
+    "ms": 0.877
+  }
+}

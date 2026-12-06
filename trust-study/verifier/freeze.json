@@ -1,0 +1,15 @@
+{
+ "version": "verifier-v1",
+ "frozen_at_utc": "2026-11-10T02:21:48.617531+00:00",
+ "video_sha256": "4400a0b80abfb8fdde97d66adf6af7c891d57a2a11d0f73fea87d6a8e6dd9216",
+ "source_hashes": {
+  "tools/run_verifier_study.py": "95d9ae2ce5f5f9d60f26e0aba14f378ac1b9f947153c9a54baf026f7c489864d",
+  "tests/test_verifier_study.py": "ed52acae4a034934fcd8bc3901c022434b7f6c18dddbcba70de939bd7863fb5e",
+  "tools/run_carom_quality.py": "39f5a8e056268e524e77bf626c0ce95cf981b77d677a463dcb568eb4f6bc34d4",
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "trust-study/carom/truth.json": "b4962a9be107ede9a85800346535b27ac5590a7d52826b37fc7abe38df618835",
+  "trust-study/quality/records.jsonl": "b88c089406149096f2be78a77447ae5b21c0281a03bc9323525ebea9cf92cdec",
+  "trust-study/verifier/PROTOCOL.md": "53d9db52a66585eb854f19d741484f28e1c7c0a8d18e29430f3bd72e595cb30b"
+ }
+}

@@ -1,0 +1,2034 @@
+{
+ "synthetic": {
+  "inputs": 360,
+  "reversals": {
+   "count": 12,
+   "distinct_inputs": 5,
+   "by_model": {
+    "RIFE": 4,
+    "IFRNet": 3,
+    "CAIN": 5
+   },
+   "all_in_same_interval": true,
+   "all_three_models_wrong": 3,
+   "true_gap_ms_range": [
+    2.564097647438717,
+    6.516128350670869
+   ],
+   "inputs": [
+    {
+     "seed": 5047,
+     "stride": 8,
+     "input_fps": 30.0,
+     "family": "stress_strong_change",
+     "true_gap_ms": 2.8893055356610162,
+     "same_interval": true,
+     "shown": {
+      "RIFE": "wrong",
+      "IFRNet": "unreadable",
+      "CAIN": "wrong"
+     },
+     "models_wrong": 2
+    },
+    {
+     "seed": 5067,
+     "stride": 8,
+     "input_fps": 30.0,
+     "family": "stress_strong_change",
+     "true_gap_ms": 3.3490321242669996,
+     "same_interval": true,
+     "shown": {
+      "RIFE": "wrong",
+      "IFRNet": "wrong",
+      "CAIN": "wrong"
+     },
+     "models_wrong": 3
+    },
+    {
+     "seed": 5071,
+     "stride": 8,
+     "input_fps": 30.0,
+     "family": "stress_strong_change",
+     "true_gap_ms": 6.516128350670869,
+     "same_interval": true,
+     "shown": {
+      "RIFE": "right",
+      "IFRNet": "right",
+      "CAIN": "wrong"
+     },
+     "models_wrong": 1
+    },
+    {
+     "seed": 5095,
+     "stride": 8,
+     "input_fps": 30.0,
+     "family": "stress_strong_change",
+     "true_gap_ms": 2.564097647438717,
+     "same_interval": true,
+     "shown": {
+      "RIFE": "wrong",
+      "IFRNet": "wrong",
+      "CAIN": "wrong"
+     },
+     "models_wrong": 3
+    },
+    {
+     "seed": 5107,
+     "stride": 8,
+     "input_fps": 30.0,
+     "family": "stress_strong_change",
+     "true_gap_ms": 4.891090267585739,
+     "same_interval": true,
+     "shown": {
+      "RIFE": "wrong",
+      "IFRNet": "wrong",
+      "CAIN": "wrong"
+     },
+     "models_wrong": 3
+    }
+   ]
+  },
+  "same_interval_vs_certified": {
+   "same_interval_certified": 0,
+   "same_interval_not_certified": 125,
+   "kept_frame_between_certified": 156,
+   "kept_frame_between_not_certified": 79
+  },
+  "not_certified_by_model": {
+   "RIFE": {
+    "same_interval": {
+     "right": 121,
+     "wrong": 4,
+     "unreadable": 0
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 79,
+     "wrong": 0,
+     "unreadable": 0
+    }
+   },
+   "IFRNet": {
+    "same_interval": {
+     "right": 120,
+     "wrong": 3,
+     "unreadable": 2
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 79,
+     "wrong": 0,
+     "unreadable": 0
+    }
+   },
+   "CAIN": {
+    "same_interval": {
+     "right": 120,
+     "wrong": 5,
+     "unreadable": 0
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 79,
+     "wrong": 0,
+     "unreadable": 0
+    }
+   }
+  },
+  "agreement_not_certified": {
+   "all_three_agree": 201,
+   "all_three_agree_and_wrong": 3,
+   "models_disagree": 1,
+   "some_output_unreadable": 2
+  },
+  "agreement_same_interval": {
+   "all_three_agree": 122,
+   "all_three_agree_and_wrong": 3,
+   "models_disagree": 1,
+   "some_output_unreadable": 2
+  },
+  "agreement_all_inputs": {
+   "all_three_agree": 356,
+   "all_three_agree_and_wrong": 3,
+   "models_disagree": 1,
+   "some_output_unreadable": 3
+  },
+  "speed_limit": {
+   "speed_range_px_s": [
+    100.0,
+    1500.0
+   ],
+   "rows": [
+    {
+     "position_error_px": 0.0,
+     "inputs": 125,
+     "one_order_only": 8,
+     "both_orders_possible": 117,
+     "kept_frames_show_both_crossings_inside": 125,
+     "of_those_one_order_only": 8
+    },
+    {
+     "position_error_px": 0.25,
+     "inputs": 125,
+     "one_order_only": 5,
+     "both_orders_possible": 120,
+     "kept_frames_show_both_crossings_inside": 110,
+     "of_those_one_order_only": 2
+    },
+    {
+     "position_error_px": 0.5,
+     "inputs": 125,
+     "one_order_only": 3,
+     "both_orders_possible": 122,
+     "kept_frames_show_both_crossings_inside": 86,
+     "of_those_one_order_only": 0
+    },
+    {
+     "position_error_px": 1.0,
+     "inputs": 125,
+     "one_order_only": 0,
+     "both_orders_possible": 125,
+     "kept_frames_show_both_crossings_inside": 72,
+     "of_those_one_order_only": 0
+    },
+    {
+     "position_error_px": 1.5,
+     "inputs": 125,
+     "one_order_only": 0,
+     "both_orders_possible": 125,
+     "kept_frames_show_both_crossings_inside": 49,
+     "of_those_one_order_only": 0
+    }
+   ]
+  },
+  "twins": {
+   "same_interval_inputs": 125,
+   "by_input_fps": {
+    "30": 64,
+    "60": 43,
+    "120": 18
+   },
+   "kept_frames_pixel_identical": 125,
+   "twin_read_opposite_at_240fps": 114,
+   "both_checks_hold": 114,
+   "not_resolved_at_240fps": {
+    "inputs": 11,
+    "twin_gap_ms": [
+     2.1243751015069257,
+     3.066344677048055
+    ],
+    "with_speed_inside_generator_range": 0
+   },
+   "in_range_and_both_checks_hold": 70,
+   "twin_speeds_inside_generator_range": 70,
+   "in_range_by_input_fps": {
+    "30": 42,
+    "60": 21,
+    "120": 7
+   },
+   "reversal_inputs_twin_in_range": 5,
+   "generator_speed_range_px_s": [
+    100.0,
+    1500.0
+   ],
+   "twin_speed_px_s": [
+    4.137392287459657,
+    35359.02266123153
+   ],
+   "models_on_the_two_worlds": {
+    "RIFE": {
+     "readable_outputs": 114,
+     "wrong_in_recorded_world": 4,
+     "wrong_in_twin_world": 110,
+     "unreadable": 0
+    },
+    "IFRNet": {
+     "readable_outputs": 112,
+     "wrong_in_recorded_world": 3,
+     "wrong_in_twin_world": 109,
+     "unreadable": 2
+    },
+    "CAIN": {
+     "readable_outputs": 114,
+     "wrong_in_recorded_world": 5,
+     "wrong_in_twin_world": 109,
+     "unreadable": 0
+    }
+   },
+   "per_input": [
+    {
+     "seed": 5001,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.5478473193744913,
+     "twin_speed_min": 227.33843288677903,
+     "twin_speed_max": 658.4890298328199,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5001,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.5478473193744913,
+     "twin_speed_min": 301.7529367421437,
+     "twin_speed_max": 622.8404237557902,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5002,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.227498525354646,
+     "twin_speed_min": 185.3787558946929,
+     "twin_speed_max": 738.7837921634484,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5002,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.227498525354646,
+     "twin_speed_min": 200.419615281615,
+     "twin_speed_max": 750.8957387552106,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5003,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 12.828465633599462,
+     "twin_speed_min": 11.210269060083172,
+     "twin_speed_max": 13319.243378282234,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5003,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 12.828465633599462,
+     "twin_speed_min": 140.64877601600503,
+     "twin_speed_max": 1865.7393429327647,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5004,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.5642102449967297,
+     "twin_speed_min": 189.73646450792108,
+     "twin_speed_max": 789.1635008103152,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5004,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.5642102449967297,
+     "twin_speed_min": 239.31481303596814,
+     "twin_speed_max": 460.0489309203265,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5005,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.178926267328437,
+     "twin_speed_min": 135.46420075534257,
+     "twin_speed_max": 1106.8912963342673,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5005,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.178926267328437,
+     "twin_speed_min": 218.41993533536245,
+     "twin_speed_max": 788.134632562271,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5006,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 12.357805703044095,
+     "twin_speed_min": 126.0247428529757,
+     "twin_speed_max": 1181.269524986696,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5007,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 3.066344677048055,
+     "twin_speed_min": 51.64919124404549,
+     "twin_speed_max": 2870.069557258714,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5007,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 3.066344677048055,
+     "twin_speed_min": 51.697078669279755,
+     "twin_speed_max": 2881.641105332552,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5007,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 3.066344677048055,
+     "twin_speed_min": 51.827061688702166,
+     "twin_speed_max": 2913.415222975518,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5010,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 30.87703986281351,
+     "twin_speed_min": 12.521180348699202,
+     "twin_speed_max": 17218.34310455276,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5013,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.757853159412823,
+     "twin_speed_min": 39.08893213137606,
+     "twin_speed_max": 3833.7651060981384,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5013,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.757853159412823,
+     "twin_speed_min": 39.05418419465628,
+     "twin_speed_max": 3801.504285114588,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5013,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.757853159412823,
+     "twin_speed_min": 234.9048849854152,
+     "twin_speed_max": 555.0635694416635,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5014,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 22.156563830090683,
+     "twin_speed_min": 69.5303116345208,
+     "twin_speed_max": 2398.993487673342,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5016,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.482311673276841,
+     "twin_speed_min": 298.641249999849,
+     "twin_speed_max": 776.4196700702153,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5017,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 16.671575271617,
+     "twin_speed_min": 74.61088889594743,
+     "twin_speed_max": 2007.0302103080642,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5019,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.316142596300172,
+     "twin_speed_min": 59.35914428497391,
+     "twin_speed_max": 2504.8433112660673,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5019,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.316142596300172,
+     "twin_speed_min": 59.242553382974336,
+     "twin_speed_max": 2487.8476965118316,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5021,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.586738600198482,
+     "twin_speed_min": 75.1112565670949,
+     "twin_speed_max": 1993.6496263740594,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5021,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.586738600198482,
+     "twin_speed_min": 74.99691196877211,
+     "twin_speed_max": 1981.183845750521,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5021,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.586738600198482,
+     "twin_speed_min": 288.61348460291737,
+     "twin_speed_max": 615.6780922074902,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5022,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 6.811868842059504,
+     "twin_speed_min": 198.4734959144502,
+     "twin_speed_max": 757.4609209446662,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5023,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.3245145090533823,
+     "twin_speed_min": 163.68528786206468,
+     "twin_speed_max": 748.2307660797019,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5023,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.3245145090533823,
+     "twin_speed_min": 261.96966795345304,
+     "twin_speed_max": 571.2387186528553,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5024,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 6.473130175533276,
+     "twin_speed_min": 204.70989316799222,
+     "twin_speed_max": 730.7781619286534,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5027,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 2.6882454720218716,
+     "twin_speed_min": 60.288526191324955,
+     "twin_speed_max": 2440.4056805959526,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5027,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 2.6882454720218716,
+     "twin_speed_min": 60.09331965063989,
+     "twin_speed_max": 2381.7236133642105,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5027,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 2.6882454720218716,
+     "twin_speed_min": 59.325186972919525,
+     "twin_speed_max": 2172.794281909514,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5029,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 8.75687495536906,
+     "twin_speed_min": 38.17019968184067,
+     "twin_speed_max": 3914.113159045791,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5029,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 8.75687495536906,
+     "twin_speed_min": 191.76193986727304,
+     "twin_speed_max": 777.9771200361687,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5032,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 8.496582382169715,
+     "twin_speed_min": 35.0680742279485,
+     "twin_speed_max": 4234.562235201548,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5032,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 8.496582382169715,
+     "twin_speed_min": 186.140657889681,
+     "twin_speed_max": 804.531133584263,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5033,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 2.9217290297420817,
+     "twin_speed_min": 79.29225693669883,
+     "twin_speed_max": 1872.065466992374,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5033,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 2.9217290297420817,
+     "twin_speed_min": 78.88335691820691,
+     "twin_speed_max": 1826.633051341845,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5033,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.9217290297420817,
+     "twin_speed_min": 306.9954057954733,
+     "twin_speed_max": 515.7449143552263,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5036,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.459458135815441,
+     "twin_speed_min": 159.44519937600313,
+     "twin_speed_max": 1297.6119272657634,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5036,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.459458135815441,
+     "twin_speed_min": 143.0810055797358,
+     "twin_speed_max": 1041.7296551691802,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5036,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.459458135815441,
+     "twin_speed_min": 317.46929877072046,
+     "twin_speed_max": 694.3593325223345,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5037,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 14.025943213968162,
+     "twin_speed_min": 112.47707519043547,
+     "twin_speed_max": 1336.2225922916243,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5039,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 2.192223641700325,
+     "twin_speed_min": 88.10316338974518,
+     "twin_speed_max": 1697.0840792484148,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5039,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.192223641700325,
+     "twin_speed_min": 87.93564158390944,
+     "twin_speed_max": 1689.8576154161412,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5039,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.192223641700325,
+     "twin_speed_min": 87.54991674784127,
+     "twin_speed_max": 1673.3474801941181,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5040,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.8152434607022494,
+     "twin_speed_min": 190.93747461907554,
+     "twin_speed_max": 984.9982151039318,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5040,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.8152434607022494,
+     "twin_speed_min": 175.1712406175877,
+     "twin_speed_max": 851.8203475400627,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5040,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.8152434607022494,
+     "twin_speed_min": 260.9167648269803,
+     "twin_speed_max": 588.5832961463449,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5044,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.835025204110278,
+     "twin_speed_min": 34.826584298057384,
+     "twin_speed_max": 4303.395795427042,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5044,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.835025204110278,
+     "twin_speed_min": 102.11483392015211,
+     "twin_speed_max": 1462.5485498251583,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5044,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.835025204110278,
+     "twin_speed_min": 328.8069706374834,
+     "twin_speed_max": 792.7154111549627,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5046,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.169883791384582,
+     "twin_speed_min": 171.25573703793387,
+     "twin_speed_max": 874.1508335645171,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5046,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.169883791384582,
+     "twin_speed_min": 282.8566981226004,
+     "twin_speed_max": 530.1331654573586,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5047,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.889305535661024,
+     "twin_speed_min": 565.4656237216126,
+     "twin_speed_max": 1213.7302341559991,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5047,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.889305535661024,
+     "twin_speed_min": 606.4074620846364,
+     "twin_speed_max": 860.6399342872421,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5049,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 12.96134584224018,
+     "twin_speed_min": 70.4208971901061,
+     "twin_speed_max": 4631.9055288446925,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5049,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 12.96134584224018,
+     "twin_speed_min": 65.8163368935975,
+     "twin_speed_max": 2274.060369009727,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5050,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 11.194987006544865,
+     "twin_speed_min": 4.138077984548083,
+     "twin_speed_max": 35359.02266123153,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5050,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 11.194987006544865,
+     "twin_speed_min": 4.137392287459657,
+     "twin_speed_max": 34957.12683166576,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5051,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.8395501200599305,
+     "twin_speed_min": 150.86460592574886,
+     "twin_speed_max": 734.0895903708405,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5051,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.8395501200599305,
+     "twin_speed_min": 151.0036035650513,
+     "twin_speed_max": 443.9894133671767,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5052,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 16.904022323085798,
+     "twin_speed_min": 84.19697955479835,
+     "twin_speed_max": 1776.093452684945,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5054,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 12.55499001619595,
+     "twin_speed_min": 132.3373922178477,
+     "twin_speed_max": 1136.533475235865,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5058,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.832997116923034,
+     "twin_speed_min": 31.94861647181282,
+     "twin_speed_max": 4677.6909180807,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5058,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.832997116923034,
+     "twin_speed_min": 31.887476497422224,
+     "twin_speed_max": 4588.209915512116,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5058,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 5.832997116923034,
+     "twin_speed_min": 31.7045554521913,
+     "twin_speed_max": 4338.025512853424,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5062,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 14.906849415704665,
+     "twin_speed_min": 71.23399847835492,
+     "twin_speed_max": 2100.040094791993,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5064,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 2.1243751015069257,
+     "twin_speed_min": 10.345385064471479,
+     "twin_speed_max": 13221.225566530562,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5064,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": false,
+     "twin_gap_ms": 2.1243751015069257,
+     "twin_speed_min": 10.271758777110142,
+     "twin_speed_max": 11289.835160891582,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5064,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.1243751015069257,
+     "twin_speed_min": 348.4596445320662,
+     "twin_speed_max": 571.4610054246249,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5065,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 10.653936959581777,
+     "twin_speed_min": 167.0703767666968,
+     "twin_speed_max": 896.5815392456875,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5066,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 17.587174414250757,
+     "twin_speed_min": 14.673202974359025,
+     "twin_speed_max": 9930.843604672855,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5067,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.349032124266987,
+     "twin_speed_min": 210.66713342111262,
+     "twin_speed_max": 1402.0933299470803,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5067,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.349032124266987,
+     "twin_speed_min": 163.3169056368624,
+     "twin_speed_max": 922.8533050910567,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5067,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.349032124266987,
+     "twin_speed_min": 428.13381699723965,
+     "twin_speed_max": 921.9705416500038,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5070,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.20316573656057,
+     "twin_speed_min": 80.37215909324212,
+     "twin_speed_max": 1852.8463074862725,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5070,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.20316573656057,
+     "twin_speed_min": 80.1410885100337,
+     "twin_speed_max": 1820.771404003141,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5070,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.20316573656057,
+     "twin_speed_min": 79.34953885024078,
+     "twin_speed_max": 1717.6037229459846,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5071,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 6.516128350670863,
+     "twin_speed_min": 49.561780984970824,
+     "twin_speed_max": 3032.69715777669,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5071,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 6.516128350670863,
+     "twin_speed_min": 205.30752287098233,
+     "twin_speed_max": 728.5568752201707,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5073,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 8.796432515296715,
+     "twin_speed_min": 99.8993019105561,
+     "twin_speed_max": 1489.42229112376,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5073,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 8.796432515296715,
+     "twin_speed_min": 108.38586725567988,
+     "twin_speed_max": 1366.7073431095632,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5075,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.678265120641038,
+     "twin_speed_min": 144.50608302674584,
+     "twin_speed_max": 1039.43077758875,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5075,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.678265120641038,
+     "twin_speed_min": 144.50733632471716,
+     "twin_speed_max": 1039.4431524886695,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5077,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.73014094366944,
+     "twin_speed_min": 206.2056631608862,
+     "twin_speed_max": 1066.409798664079,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5077,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.73014094366944,
+     "twin_speed_min": 178.458722001561,
+     "twin_speed_max": 838.1598395072804,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5077,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.73014094366944,
+     "twin_speed_min": 177.66109910484286,
+     "twin_speed_max": 832.216729535281,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5078,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.1496545345199856,
+     "twin_speed_min": 95.82616296306551,
+     "twin_speed_max": 1554.5699163908366,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5078,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.1496545345199856,
+     "twin_speed_min": 237.70172412755056,
+     "twin_speed_max": 802.3586812551213,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5078,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.1496545345199856,
+     "twin_speed_min": 301.5572691168618,
+     "twin_speed_max": 713.1286520400832,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5079,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 7.069064946723852,
+     "twin_speed_min": 199.56297209832204,
+     "twin_speed_max": 1649.3051561972275,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5079,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 7.069064946723852,
+     "twin_speed_min": 171.8455725053441,
+     "twin_speed_max": 1087.0362906753649,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5080,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.939019593800525,
+     "twin_speed_min": 111.45422027287162,
+     "twin_speed_max": 1348.413845470441,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5080,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.939019593800525,
+     "twin_speed_min": 202.84896357916855,
+     "twin_speed_max": 737.8113215207069,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5081,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 19.059260356986574,
+     "twin_speed_min": 65.11382483599772,
+     "twin_speed_max": 2288.725502500612,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5083,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 19.990025548208777,
+     "twin_speed_min": 91.1431988307245,
+     "twin_speed_max": 1798.5306013028035,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5086,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 12.84905189166044,
+     "twin_speed_min": 40.29761207208404,
+     "twin_speed_max": 3715.937083567124,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5086,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 12.84905189166044,
+     "twin_speed_min": 74.47422033551112,
+     "twin_speed_max": 1983.9115912217512,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5087,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.650660165165382,
+     "twin_speed_min": 72.63340088062995,
+     "twin_speed_max": 2056.6337628514802,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5087,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.650660165165382,
+     "twin_speed_min": 72.60063334964812,
+     "twin_speed_max": 2054.545828585811,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5091,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 14.506066111374338,
+     "twin_speed_min": 37.92653399828422,
+     "twin_speed_max": 3925.713750857163,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5093,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.898161943104856,
+     "twin_speed_min": 373.3795548283621,
+     "twin_speed_max": 689.5684612431037,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5095,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.5640976474387287,
+     "twin_speed_min": 179.41247367655902,
+     "twin_speed_max": 1206.3167379994334,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5095,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.5640976474387287,
+     "twin_speed_min": 304.4952704174419,
+     "twin_speed_max": 744.3461206966534,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5096,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.0837802794452527,
+     "twin_speed_min": 154.60202214177028,
+     "twin_speed_max": 904.9422016953322,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5096,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.0837802794452527,
+     "twin_speed_min": 156.52899220985137,
+     "twin_speed_max": 938.3393548539053,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5096,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.0837802794452527,
+     "twin_speed_min": 157.61931419628115,
+     "twin_speed_max": 959.7196543776652,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5103,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 6.5840342171873125,
+     "twin_speed_min": 50.00546871304929,
+     "twin_speed_max": 2963.875504983926,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5103,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 6.5840342171873125,
+     "twin_speed_min": 49.863111967176124,
+     "twin_speed_max": 2886.037261522834,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5106,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.546329110866191,
+     "twin_speed_min": 150.2190099633364,
+     "twin_speed_max": 998.7467215565064,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5106,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.546329110866191,
+     "twin_speed_min": 149.72409055039898,
+     "twin_speed_max": 992.7211844392117,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5106,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.546329110866191,
+     "twin_speed_min": 149.52396718197926,
+     "twin_speed_max": 990.2941161433522,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5107,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "red_first",
+     "twin_read_at_240fps": "red_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 4.891090267585746,
+     "twin_speed_min": 431.2473023177841,
+     "twin_speed_max": 512.6906352502949,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5109,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 7.572513457235363,
+     "twin_speed_min": 43.46690281233218,
+     "twin_speed_max": 3436.55551241362,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5109,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 7.572513457235363,
+     "twin_speed_min": 43.50675416729774,
+     "twin_speed_max": 3466.2342151398207,
+     "twin_speed_in_generator_range": false
+    },
+    {
+     "seed": 5111,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.2616919510329856,
+     "twin_speed_min": 112.79060547055613,
+     "twin_speed_max": 1326.6097490804766,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5111,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 3.2616919510329856,
+     "twin_speed_min": 113.23911981325534,
+     "twin_speed_max": 1336.4739228684916,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5112,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 13.968614969959242,
+     "twin_speed_min": 100.26983227087186,
+     "twin_speed_max": 1490.7026270473823,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5114,
+     "stride": 2,
+     "kept_frames_identical": true,
+     "kept_frames": 49,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.0023508966188484,
+     "twin_speed_min": 170.8683402716674,
+     "twin_speed_max": 877.8744464018105,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5114,
+     "stride": 4,
+     "kept_frames_identical": true,
+     "kept_frames": 25,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.0023508966188484,
+     "twin_speed_min": 228.36132963832492,
+     "twin_speed_max": 690.787557292671,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5114,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.0023508966188484,
+     "twin_speed_min": 222.8745709222597,
+     "twin_speed_max": 671.6583870802029,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5115,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.912081758653151,
+     "twin_speed_min": 135.21947931175126,
+     "twin_speed_max": 932.0271919688404,
+     "twin_speed_in_generator_range": true
+    },
+    {
+     "seed": 5117,
+     "stride": 8,
+     "kept_frames_identical": true,
+     "kept_frames": 13,
+     "twin_order": "blue_first",
+     "twin_read_at_240fps": "blue_first",
+     "twin_read_is_opposite": true,
+     "twin_gap_ms": 2.724151109564199,
+     "twin_speed_min": 250.3222859059615,
+     "twin_speed_max": 566.7402050616561,
+     "twin_speed_in_generator_range": true
+    }
+   ]
+  }
+ },
+ "cradle": {
+  "not_certified_by_model": {
+   "RIFE": {
+    "same_interval": {
+     "right": 77,
+     "wrong": 10,
+     "unreadable": 7
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 19,
+     "wrong": 0,
+     "unreadable": 0
+    }
+   },
+   "IFRNet": {
+    "same_interval": {
+     "right": 73,
+     "wrong": 10,
+     "unreadable": 11
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 17,
+     "wrong": 0,
+     "unreadable": 2
+    }
+   },
+   "CAIN": {
+    "same_interval": {
+     "right": 53,
+     "wrong": 26,
+     "unreadable": 15
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 15,
+     "wrong": 0,
+     "unreadable": 4
+    }
+   }
+  },
+  "agreement_not_certified": {
+   "all_three_agree": 56,
+   "all_three_agree_and_wrong": 3,
+   "models_disagree": 24,
+   "some_output_unreadable": 33
+  },
+  "all_three_wrong_impacts": [
+   359
+  ]
+ },
+ "carom": {
+  "not_certified_by_model": {
+   "RIFE": {
+    "same_interval": {
+     "right": 877,
+     "wrong": 21,
+     "unreadable": 412
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 811,
+     "wrong": 0,
+     "unreadable": 372
+    }
+   },
+   "IFRNet": {
+    "same_interval": {
+     "right": 510,
+     "wrong": 16,
+     "unreadable": 784
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 594,
+     "wrong": 0,
+     "unreadable": 589
+    }
+   },
+   "CAIN": {
+    "same_interval": {
+     "right": 298,
+     "wrong": 4,
+     "unreadable": 127
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 480,
+     "wrong": 0,
+     "unreadable": 254
+    }
+   }
+  },
+  "agreement_not_certified": {
+   "all_three_agree": 745,
+   "all_three_agree_and_wrong": 1,
+   "models_disagree": 4,
+   "some_output_unreadable": 414
+  },
+  "all_three_wrong_pairs": [
+   {
+    "pair_id": 413,
+    "label": "yellow x=280 vs white x=240",
+    "family": "crossing",
+    "true_gap_frames": 0.6972032057874458
+   }
+  ]
+ },
+ "external": {
+  "not_certified_by_model": {
+   "RIFE": {
+    "same_interval": {
+     "right": 322,
+     "wrong": 1,
+     "unreadable": 34
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 146,
+     "wrong": 0,
+     "unreadable": 12
+    }
+   },
+   "IFRNet": {
+    "same_interval": {
+     "right": 304,
+     "wrong": 11,
+     "unreadable": 42
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 146,
+     "wrong": 0,
+     "unreadable": 12
+    }
+   },
+   "CAIN": {
+    "same_interval": {
+     "right": 113,
+     "wrong": 0,
+     "unreadable": 14
+    },
+    "kept_frame_between_but_not_certified": {
+     "right": 78,
+     "wrong": 0,
+     "unreadable": 10
+    }
+   }
+  },
+  "agreement_not_certified": {
+   "all_three_agree": 190,
+   "all_three_agree_and_wrong": 0,
+   "models_disagree": 1,
+   "some_output_unreadable": 24
+  },
+  "all_three_wrong_pairs": []
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "scenes": 120,
+ "clips": 360,
+ "complete": true,
+ "unreadable_outputs": 0,
+ "anchor_max_pixel_difference": 0,
+ "mean_inference_seconds": 24.51922634027764,
+ "rules": [
+  {
+   "method": "neural_cain",
+   "rule": "always_trust",
+   "measured_clips": 360,
+   "trusted_clips": 360,
+   "coverage": 1.0,
+   "wrong_trusted": 5,
+   "trusted_error_rate": 0.013888888888888888,
+   "trusted_error_wilson_upper95": 0.03209631056638774,
+   "trusted_error_scene_bootstrap95": [
+    0.002777777777777778,
+    0.027777777777777776
+   ],
+   "wrong_total": 5,
+   "wrong_caught": 0
+  },
+  {
+   "method": "neural_cain",
+   "rule": "input_tier1",
+   "measured_clips": 360,
+   "trusted_clips": 156,
+   "coverage": 0.43333333333333335,
+   "wrong_trusted": 0,
+   "trusted_error_rate": 0.0,
+   "trusted_error_wilson_upper95": 0.024033793455520962,
+   "trusted_error_scene_bootstrap95": [
+    0.0,
+    0.0
+   ],
+   "wrong_total": 5,
+   "wrong_caught": 5
+  },
+  {
+   "method": "neural_cain",
+   "rule": "input_tier2",
+   "measured_clips": 360,
+   "trusted_clips": 207,
+   "coverage": 0.575,
+   "wrong_trusted": 0,
+   "trusted_error_rate": 0.0,
+   "trusted_error_wilson_upper95": 0.018220313258863523,
+   "trusted_error_scene_bootstrap95": [
+    0.0,
+    0.0
+   ],
+   "wrong_total": 5,
+   "wrong_caught": 5
+  },
+  {
+   "method": "neural_cain",
+   "rule": "input_tier1_or_tier2",
+   "measured_clips": 360,
+   "trusted_clips": 210,
+   "coverage": 0.5833333333333334,
+   "wrong_trusted": 0,
+   "trusted_error_rate": 0.0,
+   "trusted_error_wilson_upper95": 0.017964699104383804,
+   "trusted_error_scene_bootstrap95": [
+    0.0,
+    0.0
+   ],
+   "wrong_total": 5,
+   "wrong_caught": 5
+  },
+  {
+   "method": "neural_cain",
+   "rule": "output_gap_visible",
+   "measured_clips": 360,
+   "trusted_clips": 290,
+   "coverage": 0.8055555555555556,
+   "wrong_trusted": 2,
+   "trusted_error_rate": 0.006896551724137931,
+   "trusted_error_wilson_upper95": 0.024793201384367546,
+   "trusted_error_scene_bootstrap95": [
+    0.0,
+    0.017793594306049824
+   ],
+   "wrong_total": 5,
+   "wrong_caught": 3
+  },
+  {
+   "method": "neural_cain",
+   "rule": "output_guarded_resolved",
+   "measured_clips": 360,
+   "trusted_clips": 174,
+   "coverage": 0.48333333333333334,
+   "wrong_trusted": 0,
+   "trusted_error_rate": 0.0,
+   "trusted_error_wilson_upper95": 0.021601245152990077,
+   "trusted_error_scene_bootstrap95": [
+    0.0,
+    0.0
+   ],
+   "wrong_total": 5,
+   "wrong_caught": 5
+  }
+ ],
+ "families": [
+  {
+   "method": "neural_cain",
+   "family": "constant_velocity",
+   "tier1": "certified",
+   "clips": 48,
+   "wrong": 0,
+   "error_rate": 0.0,
+   "wilson_upper95": 0.0741026511527422
+  },
+  {
+   "method": "neural_cain",
+   "family": "constant_velocity",
+   "tier1": "not_certified",
+   "clips": 42,
+   "wrong": 0,
+   "error_rate": 0.0,
+   "wilson_upper95": 0.08380161250916197
+  },
+  {
+   "method": "neural_cain",
+   "family": "smooth_acceleration",
+   "tier1": "certified",
+   "clips": 43,
+   "wrong": 0,
+   "error_rate": 0.0,
+   "wilson_upper95": 0.08201257002322722
+  },
+  {
+   "method": "neural_cain",
+   "family": "smooth_acceleration",
+   "tier1": "not_certified",
+   "clips": 47,
+   "wrong": 0,
+   "error_rate": 0.0,
+   "wilson_upper95": 0.0755601711983887
+  },
+  {
+   "method": "neural_cain",
+   "family": "abrupt_velocity_change",
+   "tier1": "certified",
+   "clips": 44,
+   "wrong": 0,
+   "error_rate": 0.0,
+   "wilson_upper95": 0.08029831778201396
+  },
+  {
+   "method": "neural_cain",
+   "family": "abrupt_velocity_change",
+   "tier1": "not_certified",
+   "clips": 46,
+   "wrong": 0,
+   "error_rate": 0.0,
+   "wilson_upper95": 0.07707617732978073
+  },
+  {
+   "method": "neural_cain",
+   "family": "stress_strong_change",
+   "tier1": "certified",
+   "clips": 21,
+   "wrong": 0,
+   "error_rate": 0.0,
+   "wilson_upper95": 0.15464382326420195
+  },
+  {
+   "method": "neural_cain",
+   "family": "stress_strong_change",
+   "tier1": "not_certified",
+   "clips": 69,
+   "wrong": 5,
+   "error_rate": 0.07246376811594203,
+   "wilson_upper95": 0.1586759741808285
+  }
+ ],
+ "by_rate": {
+  "120 fps": {
+   "clips": 120,
+   "unreadable": 0,
+   "separating_frame": 65,
+   "separating_frame_reversed": 0,
+   "no_separating_frame": 55,
+   "no_separating_frame_reversed": 0
+  },
+  "60 fps": {
+   "clips": 120,
+   "unreadable": 0,
+   "separating_frame": 52,
+   "separating_frame_reversed": 0,
+   "no_separating_frame": 68,
+   "no_separating_frame_reversed": 0
+  },
+  "30 fps": {
+   "clips": 120,
+   "unreadable": 0,
+   "separating_frame": 39,
+   "separating_frame_reversed": 0,
+   "no_separating_frame": 81,
+   "no_separating_frame_reversed": 5
+  }
+ },
+ "earlier_models": {
+  "neural_rife_v46": {
+   "always_trust": {
+    "method": "neural_rife_v46",
+    "rule": "always_trust",
+    "measured_clips": 360,
+    "trusted_clips": 360,
+    "coverage": 1.0,
+    "wrong_trusted": 4,
+    "trusted_error_rate": 0.011111111111111112,
+    "trusted_error_wilson_upper95": 0.028216957693370584,
+    "trusted_error_scene_bootstrap95": [
+     0.002777777777777778,
+     0.022222222222222223
+    ],
+    "wrong_total": 4,
+    "wrong_caught": 0
+   },
+   "input_tier1": {
+    "method": "neural_rife_v46",
+    "rule": "input_tier1",
+    "measured_clips": 360,
+    "trusted_clips": 156,
+    "coverage": 0.43333333333333335,
+    "wrong_trusted": 0,
+    "trusted_error_rate": 0.0,
+    "trusted_error_wilson_upper95": 0.024033793455520962,
+    "trusted_error_scene_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "wrong_total": 4,
+    "wrong_caught": 4
+   }
+  },
+  "neural_ifrnet_gopro": {
+   "always_trust": {
+    "method": "neural_ifrnet_gopro",
+    "rule": "always_trust",
+    "measured_clips": 357,
+    "trusted_clips": 357,
+    "coverage": 1.0,
+    "wrong_trusted": 3,
+    "trusted_error_rate": 0.008403361344537815,
+    "trusted_error_wilson_upper95": 0.024412133663114198,
+    "trusted_error_scene_bootstrap95": [
+     0.0,
+     0.019553072625698324
+    ],
+    "wrong_total": 3,
+    "wrong_caught": 0
+   },
+   "input_tier1": {
+    "method": "neural_ifrnet_gopro",
+    "rule": "input_tier1",
+    "measured_clips": 357,
+    "trusted_clips": 155,
+    "coverage": 0.4341736694677871,
+    "wrong_trusted": 0,
+    "trusted_error_rate": 0.0,
+    "trusted_error_wilson_upper95": 0.024185100124904303,
+    "trusted_error_scene_bootstrap95": [
+     0.0,
+     0.0
+    ],
+    "wrong_total": 3,
+    "wrong_caught": 3
+   }
+  }
+ },
+ "verdict": {
+  "H0_kept_frames_unchanged": true,
+  "H1_reversed_with_separating_frame": 0,
+  "H1_pass": true
+ }
+}

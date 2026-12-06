@@ -1,0 +1,8 @@
+{
+ "started_utc": "2026-11-02T14:36:55.524911+00:00",
+ "video_sha256": "5edaa9f92b55c930cb92901c85815daa9fc49ccec78e02fe376fd06d0015808d",
+ "source_hashes": {
+  "tools/run_real_cradle.py": "411c24148f8d260fcf141307a660dc2b8469f1b7c819873fbe167bf913a72bda",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077"
+ }
+}

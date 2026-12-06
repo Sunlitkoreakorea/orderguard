@@ -1,0 +1,35 @@
+{
+ "source_frames": 245,
+ "source_fps": 29.97002997002997,
+ "every": 4,
+ "files": {
+  "overhead_every4_start0.mkv": {
+   "start": 0,
+   "frames": 62,
+   "seconds": 8.27,
+   "megabytes": 17.5,
+   "sha256": "b9fb623ab810e0996b9e97c0b10dd83d7e12fd4cd6b5184437c48a6dc153ca50"
+  },
+  "overhead_every4_start1.mkv": {
+   "start": 1,
+   "frames": 61,
+   "seconds": 8.14,
+   "megabytes": 17.4,
+   "sha256": "6217a03bb3494b59bf0b2869ded5773b7231c2f7cf8f39d21582eeb89e8f1779"
+  },
+  "overhead_every4_start2.mkv": {
+   "start": 2,
+   "frames": 61,
+   "seconds": 8.14,
+   "megabytes": 17.6,
+   "sha256": "fff03ff5fde4a67c736be20054778ebe4a4d44d364086275094fc9a81a130810"
+  },
+  "overhead_every4_start3.mkv": {
+   "start": 3,
+   "frames": 61,
+   "seconds": 8.14,
+   "megabytes": 17.3,
+   "sha256": "0644b2bb89e3478319851e9135d75379dd4361efb29bc1c52a554726bd6b62d2"
+  }
+ }
+}

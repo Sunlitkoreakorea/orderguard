@@ -1,0 +1,17 @@
+{
+  "split": "holdout",
+  "seeds": [
+    5000,
+    5120
+  ],
+  "source_hashes": {
+    "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+    "tools/run_trust_study.py": "02d32cd1a6b3e25537ea7e91295131aa5e4a3a4ee5eb18360bb72c5c4f3ab36c",
+    "src/guarded_detector.py": "41c268e663a4ce86cdd08030b447231b8b80db48f9adbc5cd3f254b0988efeb6"
+  },
+  "model_hashes": {
+    "neural_rife_v46": "4b970319db2814c82b15fceed8193151560a676a9eb63f20d4877be77b98f44f",
+    "neural_ifrnet_gopro": "87213f1c4350a521eacf3c07f7e6e3e438501c5c59d37711774dd9a56fb2c196"
+  },
+  "started_utc": "2026-11-02T12:17:10.629250+00:00"
+}

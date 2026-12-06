@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>근거 프레임 판독</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --text: #1d2330; --muted: #5d6677; --line: #d9dde5;
+    --accent: #2f5bd3; --ok: #1e8e4f; --bad: #c4372f; --unsure: #8a6d00;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171d; --card: #1d222b; --text: #e7eaf0; --muted: #a2abbb; --line: #333a47;
+            --accent: #7ea2ff; --ok: #4cc286; --bad: #ff7a70; --unsure: #e2c35a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "Malgun Gothic", system-ui, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+  .muted { color: var(--muted); }
+  ol, ul { padding-left: 22px; }
+  .examples { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .examples figure { margin: 0; }
+  .examples img { width: 100%; border-radius: 8px; border: 1px solid var(--line); }
+  figcaption { font-size: 14px; margin-top: 4px; }
+  #shot { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); display: block; background: #000; }
+  .bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; gap: 12px; }
+  .progress { height: 6px; background: var(--line); border-radius: 3px; flex: 1; overflow: hidden; }
+  .progress > div { height: 100%; background: var(--accent); width: 0; }
+  .buttons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+  button { font: inherit; padding: 12px; border-radius: 10px; border: 2px solid var(--line); background: var(--card);
+           color: var(--text); cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button.ok { border-color: var(--ok); } button.bad { border-color: var(--bad); } button.unsure { border-color: var(--unsure); }
+  .primary { background: var(--accent); border-color: var(--accent); color: #fff; padding: 12px 22px; }
+  kbd { border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; font-size: 13px; }
+  .hidden { display: none; }
+  @media (max-width: 640px) { .examples { grid-template-columns: 1fr; } .buttons { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <section id="intro">
+    <h1>근거 프레임 판독</h1>
+    <div class="card">
+      <p>원본만 보는 판정기는 실제로 찍힌 프레임 한 장에서 두 공의 위치를 읽고 순서를 인증합니다. 각 그림은 그 근거 프레임이고, 판정기가 읽은 두 공의 위치가 <b style="color:#ff00ff">분홍색 원</b>으로 표시돼 있습니다. 원 옆 글자는 판정기가 그 위치를 어느 공이라고 생각했는지입니다: <b>W</b> = 흰 공(크림색), <b>Y</b> = 노란 공(주황색), <b>R</b> = 빨간 공.</p>
+      <ol>
+        <li>두 원이 <b>모두</b> 글자에 맞는 공 위에 있으면 <b>맞음</b>.</li>
+        <li>하나라도 다른 곳(공이 아닌 물체, 다른 색 공, 빈 천)에 있으면 <b>틀림</b>.</li>
+        <li>화면만으로 판단할 수 없으면 <b>모르겠음</b>.</li>
+      </ol>
+      <p class="muted">그림마다 화질이 다릅니다(작은 해상도를 확대한 것, 강하게 압축한 것, 공이 번져 보이는 것). 번진 공은 번진 자국 위에 원이 있으면 공 위에 있는 것으로 봅니다. 한 번 답하면 되돌릴 수 없습니다. 판단에 걸린 시간도 기록됩니다. 끝까지 한 번에 진행해 주세요(40장, 약 10~15분).</p>
+      <p class="muted">단축키: <kbd>1</kbd> 맞음, <kbd>2</kbd> 틀림, <kbd>3</kbd> 모르겠음.</p>
+    </div>
+    <div class="card">
+      <h2 style="font-size:18px;margin-top:0">예시 (채점하지 않음)</h2>
+      <div class="examples" id="examples"></div>
+    </div>
+    <button class="primary" id="start">판독 시작</button>
+    <span class="muted" id="resume-note"></span>
+  </section>
+
+  <section id="review" class="hidden">
+    <div class="bar"><span id="count">1 / 40</span><div class="progress"><div id="fill"></div></div></div>
+    <img id="shot" alt="근거 프레임">
+    <div class="buttons">
+      <button class="ok" data-answer="correct">맞음 <kbd>1</kbd></button>
+      <button class="bad" data-answer="wrong">틀림 <kbd>2</kbd></button>
+      <button class="unsure" data-answer="unsure">모르겠음 <kbd>3</kbd></button>
+    </div>
+  </section>
+
+  <section id="done" class="hidden">
+    <h1>판독 끝</h1>
+    <div class="card">
+      <p>아래 버튼으로 결과 파일(<code>evidence_review_results.json</code>)을 내려받아 <code>trust-study\evidence-review\</code> 폴더에 넣어 주세요. 그다음 채점을 실행합니다.</p>
+      <button class="primary" id="download">결과 파일 내려받기</button>
+    </div>
+  </section>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const KEY = "evidence-review-v1";
+let state = { started: null, finished: null, answers: [] };
+try { const saved = JSON.parse(localStorage.getItem(KEY) || "null"); if (saved && saved.answers) state = saved; } catch (e) {}
+const $ = (id) => document.getElementById(id);
+function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+for (const ex of DATA.examples) {
+  const fig = document.createElement("figure");
+  fig.innerHTML = `<img src="${ex.src}" alt="예시"><figcaption><b>${ex.kind === "right" ? "맞음" : "틀림"}</b> 예시: ${
+    ex.kind === "right" ? "두 원이 모두 글자에 맞는 공 위에 있습니다." : "원 하나가 그 공이 아닌 곳에 있습니다."}</figcaption>`;
+  $("examples").appendChild(fig);
+}
+if (state.answers.length) $("resume-note").textContent = ` (이어서 하기: ${state.answers.length} / ${DATA.items.length} 완료)`;
+
+let shownAt = 0;
+function show() {
+  const i = state.answers.length;
+  if (i >= DATA.items.length) { finish(); return; }
+  $("count").textContent = `${i + 1} / ${DATA.items.length}`;
+  $("fill").style.width = `${100 * i / DATA.items.length}%`;
+  const img = $("shot");
+  img.onload = () => { shownAt = performance.now(); };
+  shownAt = 0;
+  img.src = DATA.items[i].src;
+}
+function answer(a) {
+  if (!shownAt) return;                       // image not on screen yet
+  const i = state.answers.length;
+  state.answers.push({ id: DATA.items[i].id, answer: a, ms: Math.round(performance.now() - shownAt), order: i + 1 });
+  save();
+  show();
+}
+function finish() {
+  state.finished = state.finished || new Date().toISOString();
+  save();
+  $("review").classList.add("hidden");
+  $("done").classList.remove("hidden");
+}
+$("start").onclick = () => {
+  state.started = state.started || new Date().toISOString();
+  save();
+  $("intro").classList.add("hidden");
+  $("review").classList.remove("hidden");
+  show();
+};
+document.querySelectorAll("[data-answer]").forEach((b) => b.onclick = () => answer(b.dataset.answer));
+document.addEventListener("keydown", (e) => {
+  if ($("review").classList.contains("hidden")) return;
+  const map = { "1": "correct", "2": "wrong", "3": "unsure" };
+  if (map[e.key]) answer(map[e.key]);
+});
+$("download").onclick = () => {
+  const blob = new Blob([JSON.stringify({ version: 1, ...state, items: DATA.items.length }, null, 1)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "evidence_review_results.json";
+  a.click();
+};
+</script>
+</body>
+</html>

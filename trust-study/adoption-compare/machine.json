@@ -1,0 +1,7 @@
+{
+ "cpu": "Snapdragon(R) X Elite - X1E80100 - Qualcomm(R) Oryon(TM) CPU",
+ "logical_processors": 12,
+ "gpu": "Qualcomm(R) Adreno(TM) X1-85 GPU",
+ "system": "Windows 11",
+ "python": "3.12.10"
+}

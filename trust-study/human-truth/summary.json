@@ -1,0 +1,365 @@
+{
+ "primary_recording": [
+  4,
+  2
+ ],
+ "readers": {
+  "reviewer1": {
+   "answered": 60,
+   "items": 60,
+   "all": {
+    "items": 60,
+    "human": {
+     "decided": 57,
+     "adjacent": 1,
+     "same_frame": 2,
+     "no_event": 0,
+     "unsure": 0
+    },
+    "tool_stated": {
+     "items": 46,
+     "human_decided": 45,
+     "correct": 42,
+     "reversed": 3,
+     "event_does_not_exist": 0,
+     "adjacent_agree": 1,
+     "adjacent_disagree": 0,
+     "same_frame": 0,
+     "unsure": 0
+    },
+    "of_human_decided": {
+     "items": 57,
+     "stated_correct": 42,
+     "stated_reversed": 3,
+     "withheld": 7,
+     "pair_not_found": 5
+    },
+    "tracker_reference_vs_human": {
+     "items": 57,
+     "agree": 50,
+     "disagree": 7
+    }
+   },
+   "set_R": {
+    "items": 30,
+    "human": {
+     "decided": 27,
+     "adjacent": 1,
+     "same_frame": 2,
+     "no_event": 0,
+     "unsure": 0
+    },
+    "tool_stated": {
+     "items": 16,
+     "human_decided": 15,
+     "correct": 13,
+     "reversed": 2,
+     "event_does_not_exist": 0,
+     "adjacent_agree": 1,
+     "adjacent_disagree": 0,
+     "same_frame": 0,
+     "unsure": 0
+    },
+    "of_human_decided": {
+     "items": 27,
+     "stated_correct": 13,
+     "stated_reversed": 2,
+     "withheld": 7,
+     "pair_not_found": 5
+    },
+    "tracker_reference_vs_human": {
+     "items": 27,
+     "agree": 21,
+     "disagree": 6
+    }
+   },
+   "set_P": {
+    "items": 30,
+    "human": {
+     "decided": 30,
+     "adjacent": 0,
+     "same_frame": 0,
+     "no_event": 0,
+     "unsure": 0
+    },
+    "tool_stated": {
+     "items": 30,
+     "human_decided": 30,
+     "correct": 29,
+     "reversed": 1,
+     "event_does_not_exist": 0,
+     "adjacent_agree": 0,
+     "adjacent_disagree": 0,
+     "same_frame": 0,
+     "unsure": 0
+    },
+    "of_human_decided": {
+     "items": 30,
+     "stated_correct": 29,
+     "stated_reversed": 1,
+     "withheld": 0,
+     "pair_not_found": 0
+    },
+    "tracker_reference_vs_human": {
+     "items": 30,
+     "agree": 29,
+     "disagree": 1
+    }
+   },
+   "by_video": {
+    "carom": {
+     "items": 48,
+     "human": {
+      "decided": 46,
+      "adjacent": 1,
+      "same_frame": 1,
+      "no_event": 0,
+      "unsure": 0
+     },
+     "tool_stated": {
+      "items": 35,
+      "human_decided": 34,
+      "correct": 32,
+      "reversed": 2,
+      "event_does_not_exist": 0,
+      "adjacent_agree": 1,
+      "adjacent_disagree": 0,
+      "same_frame": 0,
+      "unsure": 0
+     },
+     "of_human_decided": {
+      "items": 46,
+      "stated_correct": 32,
+      "stated_reversed": 2,
+      "withheld": 7,
+      "pair_not_found": 5
+     },
+     "tracker_reference_vs_human": {
+      "items": 46,
+      "agree": 40,
+      "disagree": 6
+     }
+    },
+    "external": {
+     "items": 12,
+     "human": {
+      "decided": 11,
+      "adjacent": 0,
+      "same_frame": 1,
+      "no_event": 0,
+      "unsure": 0
+     },
+     "tool_stated": {
+      "items": 11,
+      "human_decided": 11,
+      "correct": 10,
+      "reversed": 1,
+      "event_does_not_exist": 0,
+      "adjacent_agree": 0,
+      "adjacent_disagree": 0,
+      "same_frame": 0,
+      "unsure": 0
+     },
+     "of_human_decided": {
+      "items": 11,
+      "stated_correct": 10,
+      "stated_reversed": 1,
+      "withheld": 0,
+      "pair_not_found": 0
+     },
+     "tracker_reference_vs_human": {
+      "items": 11,
+      "agree": 10,
+      "disagree": 1
+     }
+    }
+   },
+   "frame_offset_reader_minus_tracker": {
+    "n": 120,
+    "median": -2.0,
+    "within_1_frame": 30,
+    "largest": 10
+   },
+   "seconds_per_item_median": 7.0,
+   "verdict": {
+    "H1_wrong_among_stated": 3,
+    "H1_stated_and_decided": 45,
+    "H1_pass": false
+   },
+   "problems": [
+    {
+     "id": 29,
+     "dataset": "external",
+     "shot": 0,
+     "set": "R",
+     "human": "decided",
+     "human_first": 2,
+     "tool": "stated",
+     "tool_first": 1,
+     "tool_decision": "order_established",
+     "tracker_first": 1,
+     "frame_offsets": [
+      -3,
+      -7
+     ],
+     "seconds": 7.051
+    },
+    {
+     "id": 34,
+     "dataset": "carom",
+     "shot": 251,
+     "set": "R",
+     "human": "decided",
+     "human_first": 1,
+     "tool": "stated",
+     "tool_first": 2,
+     "tool_decision": "order_established",
+     "tracker_first": 2,
+     "frame_offsets": [
+      -10,
+      5
+     ],
+     "seconds": 4.739
+    },
+    {
+     "id": 41,
+     "dataset": "carom",
+     "shot": 1485,
+     "set": "P",
+     "human": "decided",
+     "human_first": 1,
+     "tool": "stated",
+     "tool_first": 2,
+     "tool_decision": "order_established",
+     "tracker_first": 2,
+     "frame_offsets": [
+      -6,
+      4
+     ],
+     "seconds": 3.973
+    }
+   ],
+   "tracker_disagreements": [
+    {
+     "id": 8,
+     "dataset": "carom",
+     "shot": 1967,
+     "set": "R",
+     "human": "decided",
+     "human_first": 2,
+     "tool": "pair_not_found",
+     "tool_first": null,
+     "tool_decision": null,
+     "tracker_first": 1,
+     "frame_offsets": [
+      0,
+      -7
+     ],
+     "seconds": 17.29
+    },
+    {
+     "id": 29,
+     "dataset": "external",
+     "shot": 0,
+     "set": "R",
+     "human": "decided",
+     "human_first": 2,
+     "tool": "stated",
+     "tool_first": 1,
+     "tool_decision": "order_established",
+     "tracker_first": 1,
+     "frame_offsets": [
+      -3,
+      -7
+     ],
+     "seconds": 7.051
+    },
+    {
+     "id": 34,
+     "dataset": "carom",
+     "shot": 251,
+     "set": "R",
+     "human": "decided",
+     "human_first": 1,
+     "tool": "stated",
+     "tool_first": 2,
+     "tool_decision": "order_established",
+     "tracker_first": 2,
+     "frame_offsets": [
+      -10,
+      5
+     ],
+     "seconds": 4.739
+    },
+    {
+     "id": 41,
+     "dataset": "carom",
+     "shot": 1485,
+     "set": "P",
+     "human": "decided",
+     "human_first": 1,
+     "tool": "stated",
+     "tool_first": 2,
+     "tool_decision": "order_established",
+     "tracker_first": 2,
+     "frame_offsets": [
+      -6,
+      4
+     ],
+     "seconds": 3.973
+    },
+    {
+     "id": 44,
+     "dataset": "carom",
+     "shot": 1967,
+     "set": "R",
+     "human": "decided",
+     "human_first": 1,
+     "tool": "withheld",
+     "tool_first": null,
+     "tool_decision": "no_separating_frame",
+     "tracker_first": 2,
+     "frame_offsets": [
+      -8,
+      1
+     ],
+     "seconds": 7.687
+    },
+    {
+     "id": 52,
+     "dataset": "carom",
+     "shot": 897,
+     "set": "R",
+     "human": "decided",
+     "human_first": 2,
+     "tool": "pair_not_found",
+     "tool_first": null,
+     "tool_decision": null,
+     "tracker_first": 1,
+     "frame_offsets": [
+      -2,
+      -8
+     ],
+     "seconds": 9.99
+    },
+    {
+     "id": 58,
+     "dataset": "carom",
+     "shot": 1967,
+     "set": "R",
+     "human": "decided",
+     "human_first": 1,
+     "tool": "pair_not_found",
+     "tool_first": null,
+     "tool_decision": null,
+     "tracker_first": 2,
+     "frame_offsets": [
+      -8,
+      -1
+     ],
+     "seconds": 11.135
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "started_utc": "2026-11-11T08:03:54.360957+00:00",
+ "source_hashes": {
+  "tools/run_model_extension.py": "44f1d491269138a039556abc66afb7167caaed9428ceb2b277c5b33a59864b19",
+  "tools/run_real_cradle.py": "411c24148f8d260fcf141307a660dc2b8469f1b7c819873fbe167bf913a72bda",
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "tools/run_external_check.py": "d8797c37b6b3860be53a40f195276e458480732491b344a8be96ab3e75bb5311",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077"
+ }
+}

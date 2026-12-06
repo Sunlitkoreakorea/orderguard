@@ -1,0 +1,8 @@
+﻿algorithm,input_identifiable,truth_scenes,valid_scenes,unique_inputs,valid_unique_inputs,detection_coverage,threshold_ms,mean_abs_output_gap_ms_by_input,commitment_fraction_by_input,reversal_fraction_descriptive,mean_ssim_descriptive
+ffmpeg_blend,False,32,32,4,4,1.0,12.5,5.309705907704417,0,0.0,0.975444625
+ffmpeg_dup,False,32,32,4,4,1.0,12.5,0.0,0,0.0,0.98053759375
+ffmpeg_mci_bidir,False,32,32,4,4,1.0,12.5,4.276011305769489,0,0.0,0.97743534375
+ffmpeg_mci_bilat,False,32,0,4,0,0.0,12.5,,,,0.98351990625
+neural_cain,False,32,0,4,0,0.0,12.5,,,,0.9089839375
+neural_ifrnet_gopro,False,32,32,4,4,1.0,12.5,8.844693805311492,0,0.0,0.97474825
+neural_rife_v46,False,32,0,4,0,0.0,12.5,,,,0.9858199375

@@ -1,0 +1,91 @@
+{
+ "sample": {
+  "shot": 1485,
+  "phase": 0,
+  "strides": [
+   2,
+   4
+  ],
+  "moving_px_per_frame": 2.0
+ },
+ "rows": [
+  {
+   "method": "neural_rife_v46",
+   "stride": 2,
+   "new_frames_with_moving_ball": 229,
+   "moving_ball_found_share": 1.0,
+   "found_ball_median_error_px": 0.5644771679065923,
+   "found_ball_p90_error_px": 1.265660230715167,
+   "cases": {
+    "direct": 156,
+    "bridged": 0,
+    "unreadable": 0
+   }
+  },
+  {
+   "method": "neural_ifrnet_gopro",
+   "stride": 2,
+   "new_frames_with_moving_ball": 229,
+   "moving_ball_found_share": 0.9912663755458515,
+   "found_ball_median_error_px": 0.41663922933679837,
+   "found_ball_p90_error_px": 1.129813051880856,
+   "cases": {
+    "direct": 156,
+    "bridged": 0,
+    "unreadable": 0
+   }
+  },
+  {
+   "method": "neural_cain",
+   "stride": 2,
+   "new_frames_with_moving_ball": 229,
+   "moving_ball_found_share": 0.9956331877729258,
+   "found_ball_median_error_px": 0.4172903576415482,
+   "found_ball_p90_error_px": 1.048244773304546,
+   "cases": {
+    "direct": 156,
+    "bridged": 0,
+    "unreadable": 0
+   }
+  },
+  {
+   "method": "neural_rife_v46",
+   "stride": 4,
+   "new_frames_with_moving_ball": 338,
+   "moving_ball_found_share": 0.9674556213017751,
+   "found_ball_median_error_px": 0.7580498267061861,
+   "found_ball_p90_error_px": 1.7722287372445094,
+   "cases": {
+    "direct": 125,
+    "bridged": 4,
+    "unreadable": 27
+   }
+  },
+  {
+   "method": "neural_ifrnet_gopro",
+   "stride": 4,
+   "new_frames_with_moving_ball": 338,
+   "moving_ball_found_share": 0.834319526627219,
+   "found_ball_median_error_px": 0.6988174733675752,
+   "found_ball_p90_error_px": 124.29629288835423,
+   "cases": {
+    "direct": 55,
+    "bridged": 0,
+    "unreadable": 101
+   }
+  },
+  {
+   "method": "neural_cain",
+   "stride": 4,
+   "new_frames_with_moving_ball": 338,
+   "moving_ball_found_share": 0.863905325443787,
+   "found_ball_median_error_px": 0.5171132441063597,
+   "found_ball_p90_error_px": 1.4830184159080464,
+   "cases": {
+    "direct": 61,
+    "bridged": 1,
+    "unreadable": 94
+   }
+  }
+ ]
+}

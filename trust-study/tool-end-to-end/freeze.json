@@ -1,0 +1,26 @@
+{
+ "version": "tool-end-to-end-v1",
+ "frozen_at_utc": "2026-11-22T03:24:25.038694+00:00",
+ "source_hashes": {
+  "tools/orderguard_check.py": "d56a25bc5cfd8468814bfc12917690b45b535e907711e2761f5bfa350c8dcc40",
+  "tools/run_tool_end_to_end.py": "57eef32dd2e8faedc70c0b4abd887ccc6a833870a29c912567311d461707e2c5",
+  "tests/test_orderguard_check.py": "7dc84e594dad3a199d1b28725c1a2d694616b5bc5bc642097a854f1f62f0102b",
+  "tools/run_real_carom.py": "6048d417d7af36d95254cca79e00294cc83259f5b95f602ce690442fea657b80",
+  "tools/run_verifier_study.py": "95d9ae2ce5f5f9d60f26e0aba14f378ac1b9f947153c9a54baf026f7c489864d",
+  "tools/run_carom_quality.py": "39f5a8e056268e524e77bf626c0ce95cf981b77d677a463dcb568eb4f6bc34d4",
+  "tools/run_order_aware.py": "6de85fb0b4d36db2e55dc9fd189740a1b909912186a26b99b95094e57e5d2654",
+  "tools/run_external_check.py": "d8797c37b6b3860be53a40f195276e458480732491b344a8be96ab3e75bb5311",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "trust-study/carom/truth.json": "b4962a9be107ede9a85800346535b27ac5590a7d52826b37fc7abe38df618835",
+  "trust-study/carom/truth_positions.npy": "f3574cc9f26fba61acb66331f7ee7768a9b0ea34a24411c6bd5eda4d71c0b878",
+  "trust-study/external/truth.json": "4b019af97c2136da3de3d52b143872d2bcb99b63064213e3a5a21d533b62f2ac",
+  "trust-study/external/truth_positions.npy": "4281699849ecbfcbc7fe5a3a8a83d4336aaff26ddcc291bb62b4c344f9a9a8ce",
+  "trust-study/external/verifier_first_video.pkl": "97c39b3d3beadf2c439e227dceb783f6f28235536b20c5644517fa6b8ce11b7e",
+  "trust-study/verifier/model_heldout_1485.pkl": "36666c0966ee5bc9d1f1bb384356cb5368c1696debab91271700685f89051aee",
+  "trust-study/verifier/model_heldout_1967.pkl": "2486b8891db9d8c9e7cd1a06e416e889c62caa472dbaa47148df77efbdceda6a",
+  "trust-study/verifier/model_heldout_251.pkl": "895bf4e5740647970ef4f35c83954fc035fd0222d142aa2333b3095ad03f62d4",
+  "trust-study/verifier/model_heldout_897.pkl": "af1dcb39c677490fba019adc7d329c84674aeda8d2ddf63a36b6d829f46a2189",
+  "trust-study/tool-end-to-end/dev_records.jsonl": "24b75995c8e3d1167cb6fba2636b303ad61d590c019beb26a78396c947041ff2",
+  "trust-study/tool-end-to-end/PROTOCOL.md": "8527b7e229cd163d9b7057ffe2fa4288b39043cfd7dd11aa9250b3239256b5a7"
+ }
+}

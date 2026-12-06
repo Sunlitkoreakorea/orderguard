@@ -1,0 +1,357 @@
+{
+ "source": {
+  "title": "File:Newton\u2019s cradle slo mo.webm",
+  "page": "https://commons.wikimedia.org/wiki/File:Newton%E2%80%99s_cradle_slo_mo.webm",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Newton%E2%80%99s_cradle_slo_mo.webm",
+  "author": "Nigos",
+  "license": "CC BY-SA 3.0"
+ },
+ "video_sha256": "5edaa9f92b55c930cb92901c85815daa9fc49ccec78e02fe376fd06d0015808d",
+ "frames": 2031,
+ "crop": [
+  192,
+  442,
+  896,
+  128
+ ],
+ "collisions": [
+  {
+   "contact_frame": 132,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1
+  },
+  {
+   "contact_frame": 170,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0
+  },
+  {
+   "contact_frame": 283,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1
+  },
+  {
+   "contact_frame": 321,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0
+  },
+  {
+   "contact_frame": 359,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1
+  },
+  {
+   "contact_frame": 397,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0
+  },
+  {
+   "contact_frame": 472,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0
+  },
+  {
+   "contact_frame": 509,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1
+  }
+ ],
+ "events": [
+  {
+   "contact_frame": 132,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 15,
+   "cause_frame": 130.5079721311401,
+   "effect_frame": 133.3642252701144,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 2.856253138974296
+  },
+  {
+   "contact_frame": 132,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 25,
+   "cause_frame": 130.0583735443651,
+   "effect_frame": 133.85068084266805,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 3.792307298302944
+  },
+  {
+   "contact_frame": 132,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 40,
+   "cause_frame": 129.45840524672786,
+   "effect_frame": 134.68965818642454,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 5.231252939696674
+  },
+  {
+   "contact_frame": 170,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 15,
+   "cause_frame": 168.4938404537168,
+   "effect_frame": 171.42883729448826,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 2.934996840771447
+  },
+  {
+   "contact_frame": 170,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 25,
+   "cause_frame": 168.05035190536387,
+   "effect_frame": 171.90216411025045,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 3.851812204886585
+  },
+  {
+   "contact_frame": 170,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 40,
+   "cause_frame": 167.37144819180372,
+   "effect_frame": 172.63745799982044,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 5.266009808016719
+  },
+  {
+   "contact_frame": 283,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 15,
+   "cause_frame": 282.27363326255323,
+   "effect_frame": 285.3637379353865,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 3.090104672833263
+  },
+  {
+   "contact_frame": 283,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 25,
+   "cause_frame": 281.7930990982297,
+   "effect_frame": 285.90038197403544,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 4.107282875805765
+  },
+  {
+   "contact_frame": 283,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 40,
+   "cause_frame": 281.08392343604646,
+   "effect_frame": 287.1897004029966,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 6.105776966950145
+  },
+  {
+   "contact_frame": 321,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 15,
+   "cause_frame": 320.087567209848,
+   "effect_frame": 323.2032545017888,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 3.1156872919408443
+  },
+  {
+   "contact_frame": 321,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 25,
+   "cause_frame": 319.57026101542243,
+   "effect_frame": 323.7359469774192,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 4.165685961996758
+  },
+  {
+   "contact_frame": 321,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 40,
+   "cause_frame": 318.8069688683804,
+   "effect_frame": 324.5635004448273,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 5.756531576446889
+  },
+  {
+   "contact_frame": 359,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 15,
+   "cause_frame": 357.9060000392018,
+   "effect_frame": 360.98564994908753,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 3.0796499098857453
+  },
+  {
+   "contact_frame": 359,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 25,
+   "cause_frame": 357.3785134806314,
+   "effect_frame": 361.57774031202047,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 4.199226831389069
+  },
+  {
+   "contact_frame": 359,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 40,
+   "cause_frame": 356.58370643786435,
+   "effect_frame": 362.8456632090435,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 6.261956771179143
+  },
+  {
+   "contact_frame": 397,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 15,
+   "cause_frame": 395.5702555370388,
+   "effect_frame": 398.7656666950653,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 3.195411158026502
+  },
+  {
+   "contact_frame": 397,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 25,
+   "cause_frame": 395.01480313731616,
+   "effect_frame": 399.3734724956347,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 4.3586693583185365
+  },
+  {
+   "contact_frame": 397,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 40,
+   "cause_frame": 394.1733626821052,
+   "effect_frame": 400.36383281857917,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 6.190470136473948
+  },
+  {
+   "contact_frame": 472,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 15,
+   "cause_frame": 470.72473722113426,
+   "effect_frame": 474.33311133889123,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 3.6083741177569664
+  },
+  {
+   "contact_frame": 472,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 25,
+   "cause_frame": 470.0880982539586,
+   "effect_frame": 475.1121016399711,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 5.0240033860125095
+  },
+  {
+   "contact_frame": 472,
+   "side": "right_hits",
+   "incoming": 1,
+   "outgoing": 0,
+   "d": 40,
+   "cause_frame": 469.15704333193014,
+   "effect_frame": 476.4307298111572,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 7.273686479227081
+  },
+  {
+   "contact_frame": 509,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 15,
+   "cause_frame": 508.0047904434452,
+   "effect_frame": 511.84927324984784,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 3.8444828064026524
+  },
+  {
+   "contact_frame": 509,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 25,
+   "cause_frame": 507.2060445440588,
+   "effect_frame": 512.7034935437766,
+   "cause_reason": "accepted",
+   "effect_reason": "accepted",
+   "true_gap_frames": 5.497448999717847
+  },
+  {
+   "contact_frame": 509,
+   "side": "left_hits",
+   "incoming": 0,
+   "outgoing": 1,
+   "d": 40,
+   "cause_frame": 506.0058280172777,
+   "effect_frame": null,
+   "cause_reason": "accepted",
+   "effect_reason": "crossing_inside_missing_frames",
+   "true_gap_frames": null
+  }
+ ]
+}

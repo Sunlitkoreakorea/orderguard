@@ -1,0 +1,2882 @@
+[
+  {
+    "seed": 5000,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 318,
+    "true_gap_ms": -38.79871577743747,
+    "motions": {
+      "red": {
+        "crossing": 0.16161519894646031,
+        "v1": 303.76543236817594,
+        "v2": 303.76543236817594,
+        "change_time": 0.16161519894646031,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.12281648316902284,
+        "v1": 434.73701186396886,
+        "v2": 434.73701186396886,
+        "change_time": 0.12281648316902284,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5001,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 327,
+    "true_gap_ms": 2.547847319374488,
+    "motions": {
+      "red": {
+        "crossing": 0.2066535228215931,
+        "v1": 581.8189341058909,
+        "v2": 581.8189341058909,
+        "change_time": 0.2066535228215931,
+        "acceleration": 1258.5226742474233
+      },
+      "blue": {
+        "crossing": 0.2092013701409676,
+        "v1": 348.7830509302666,
+        "v2": 348.7830509302666,
+        "change_time": 0.2092013701409676,
+        "acceleration": 307.3125674694336
+      }
+    }
+  },
+  {
+    "seed": 5002,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 17,
+    "finish_x": 375,
+    "true_gap_ms": 5.227498525354638,
+    "motions": {
+      "red": {
+        "crossing": 0.1732229936211031,
+        "v1": 346.2757015350424,
+        "v2": 339.77332967036267,
+        "change_time": 0.16265357159232474,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.17845049214645775,
+        "v1": 375.167095172281,
+        "v2": 630.2836851053131,
+        "change_time": 0.21695682530666074,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5003,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 16,
+    "finish_x": 296,
+    "true_gap_ms": -12.828465633599457,
+    "motions": {
+      "red": {
+        "crossing": 0.18316111710308147,
+        "v1": 885.5253906549915,
+        "v2": 179.8574579791959,
+        "change_time": 0.19388231604360523,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.170332651469482,
+        "v1": 186.82152610354328,
+        "v2": 794.2949256148356,
+        "change_time": 0.16455368907913512,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5004,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 341,
+    "true_gap_ms": -3.564210244996738,
+    "motions": {
+      "red": {
+        "crossing": 0.2109904872453699,
+        "v1": 268.77181085027877,
+        "v2": 268.77181085027877,
+        "change_time": 0.2109904872453699,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.20742627700037317,
+        "v1": 382.3011667242607,
+        "v2": 382.3011667242607,
+        "change_time": 0.20742627700037317,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5005,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 15,
+    "finish_x": 293,
+    "true_gap_ms": 5.178926267328432,
+    "motions": {
+      "red": {
+        "crossing": 0.20586801350910822,
+        "v1": 678.449912987166,
+        "v2": 678.449912987166,
+        "change_time": 0.20586801350910822,
+        "acceleration": 1064.5177813090586
+      },
+      "blue": {
+        "crossing": 0.21104693977643665,
+        "v1": 285.15642372174494,
+        "v2": 285.15642372174494,
+        "change_time": 0.21104693977643665,
+        "acceleration": 207.13430856447997
+      }
+    }
+  },
+  {
+    "seed": 5006,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 317,
+    "true_gap_ms": -12.357805703044106,
+    "motions": {
+      "red": {
+        "crossing": 0.19555793593307752,
+        "v1": 419.243958040693,
+        "v2": 530.1666903290542,
+        "change_time": 0.1903261099454181,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.18320013023003343,
+        "v1": 428.2101978818419,
+        "v2": 445.03787846720104,
+        "change_time": 0.15457157735712576,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5007,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 20,
+    "finish_x": 353,
+    "true_gap_ms": -3.0663446770480625,
+    "motions": {
+      "red": {
+        "crossing": 0.2047836059108103,
+        "v1": 551.6366071973202,
+        "v2": 102.37282552474485,
+        "change_time": 0.21270552013342928,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.20171726123376224,
+        "v1": 573.7147842805341,
+        "v2": 119.87794753767183,
+        "change_time": 0.1897755289937801,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5008,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 17,
+    "finish_x": 290,
+    "true_gap_ms": -31.243799123254202,
+    "motions": {
+      "red": {
+        "crossing": 0.213722924546965,
+        "v1": 250.3539109148532,
+        "v2": 250.3539109148532,
+        "change_time": 0.213722924546965,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1824791254237108,
+        "v1": 366.02982137930917,
+        "v2": 366.02982137930917,
+        "change_time": 0.1824791254237108,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5009,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 309,
+    "true_gap_ms": 20.010640057762046,
+    "motions": {
+      "red": {
+        "crossing": 0.1827421385551671,
+        "v1": 382.72900827185,
+        "v2": 382.72900827185,
+        "change_time": 0.1827421385551671,
+        "acceleration": -280.0593703828265
+      },
+      "blue": {
+        "crossing": 0.20275277861292915,
+        "v1": 639.4487182298926,
+        "v2": 639.4487182298926,
+        "change_time": 0.20275277861292915,
+        "acceleration": -1282.8426669776738
+      }
+    }
+  },
+  {
+    "seed": 5010,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 16,
+    "finish_x": 347,
+    "true_gap_ms": -30.877039862813504,
+    "motions": {
+      "red": {
+        "crossing": 0.16483254197644462,
+        "v1": 669.6649848173305,
+        "v2": 451.7765555581653,
+        "change_time": 0.18418836999388832,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1339555021136311,
+        "v1": 350.93942217517053,
+        "v2": 646.0569792423245,
+        "change_time": 0.10686328965327832,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5011,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 17,
+    "finish_x": 369,
+    "true_gap_ms": -12.866899859143999,
+    "motions": {
+      "red": {
+        "crossing": 0.1756627602041538,
+        "v1": 428.71094450389944,
+        "v2": 123.16904669762232,
+        "change_time": 0.1625722091041148,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1627958603450098,
+        "v1": 167.01088379086258,
+        "v2": 901.3813119351124,
+        "change_time": 0.1748696265001375,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5012,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 355,
+    "true_gap_ms": 5.136541288859214,
+    "motions": {
+      "red": {
+        "crossing": 0.19589641545653133,
+        "v1": 402.41284270805204,
+        "v2": 402.41284270805204,
+        "change_time": 0.19589641545653133,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.20103295674539054,
+        "v1": 411.20578529862905,
+        "v2": 411.20578529862905,
+        "change_time": 0.20103295674539054,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5013,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 372,
+    "true_gap_ms": 5.757853159412823,
+    "motions": {
+      "red": {
+        "crossing": 0.17675535592101685,
+        "v1": 390.6755232317521,
+        "v2": 390.6755232317521,
+        "change_time": 0.17675535592101685,
+        "acceleration": 718.7717487575883
+      },
+      "blue": {
+        "crossing": 0.18251320908042967,
+        "v1": 306.78919081211603,
+        "v2": 306.78919081211603,
+        "change_time": 0.18251320908042967,
+        "acceleration": -524.0060901653204
+      }
+    }
+  },
+  {
+    "seed": 5014,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 18,
+    "finish_x": 367,
+    "true_gap_ms": 22.156563830090693,
+    "motions": {
+      "red": {
+        "crossing": 0.2032693948697934,
+        "v1": 540.5571523925837,
+        "v2": 654.7290950236697,
+        "change_time": 0.20934778455714043,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.22542595869988408,
+        "v1": 305.1775097295517,
+        "v2": 627.9139376020848,
+        "change_time": 0.257160600902681,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5015,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 379,
+    "true_gap_ms": 69.94401183632479,
+    "motions": {
+      "red": {
+        "crossing": 0.19361272635447466,
+        "v1": 909.316661436654,
+        "v2": 152.30634342023032,
+        "change_time": 0.1813276123237596,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.26355673819079944,
+        "v1": 170.10682179271447,
+        "v2": 779.2051281669548,
+        "change_time": 0.27072283867405683,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5016,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 19,
+    "finish_x": 338,
+    "true_gap_ms": 5.482311673276827,
+    "motions": {
+      "red": {
+        "crossing": 0.214339662016476,
+        "v1": 459.8808443567425,
+        "v2": 459.8808443567425,
+        "change_time": 0.214339662016476,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.21982197368975284,
+        "v1": 650.196000062157,
+        "v2": 650.196000062157,
+        "change_time": 0.21982197368975284,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5017,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 301,
+    "true_gap_ms": 16.671575271616994,
+    "motions": {
+      "red": {
+        "crossing": 0.21082412498268688,
+        "v1": 446.1252079259615,
+        "v2": 446.1252079259615,
+        "change_time": 0.21082412498268688,
+        "acceleration": -795.5322408882274
+      },
+      "blue": {
+        "crossing": 0.22749570025430388,
+        "v1": 274.6129856019366,
+        "v2": 274.6129856019366,
+        "change_time": 0.22749570025430388,
+        "acceleration": 387.6697353458656
+      }
+    }
+  },
+  {
+    "seed": 5018,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 16,
+    "finish_x": 288,
+    "true_gap_ms": -45.263064198091854,
+    "motions": {
+      "red": {
+        "crossing": 0.18777861386481864,
+        "v1": 312.55622484531034,
+        "v2": 313.4010146618435,
+        "change_time": 0.1715086185183761,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1425155496667268,
+        "v1": 732.4204616099856,
+        "v2": 281.46599328497445,
+        "change_time": 0.17703637516089082,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5019,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 264,
+    "true_gap_ms": -5.316142596300182,
+    "motions": {
+      "red": {
+        "crossing": 0.20883746535223013,
+        "v1": 609.7305754062753,
+        "v2": 152.0849001194744,
+        "change_time": 0.218810847902419,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.20352132275592996,
+        "v1": 679.3970077972149,
+        "v2": 125.87779499506729,
+        "change_time": 0.18951336301979235,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5020,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 17,
+    "finish_x": 260,
+    "true_gap_ms": -49.66593707546834,
+    "motions": {
+      "red": {
+        "crossing": 0.196101334892981,
+        "v1": 418.4241562168664,
+        "v2": 418.4241562168664,
+        "change_time": 0.196101334892981,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.14643539781751266,
+        "v1": 619.2969832924102,
+        "v2": 619.2969832924102,
+        "change_time": 0.14643539781751266,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5021,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 17,
+    "finish_x": 352,
+    "true_gap_ms": 4.5867386001984825,
+    "motions": {
+      "red": {
+        "crossing": 0.21784408380527243,
+        "v1": 386.67734824759674,
+        "v2": 386.67734824759674,
+        "change_time": 0.21784408380527243,
+        "acceleration": 845.8331861175656
+      },
+      "blue": {
+        "crossing": 0.2224308224054709,
+        "v1": 503.97314072556327,
+        "v2": 503.97314072556327,
+        "change_time": 0.2224308224054709,
+        "acceleration": -1170.646788649715
+      }
+    }
+  },
+  {
+    "seed": 5022,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 18,
+    "finish_x": 317,
+    "true_gap_ms": -6.811868842059497,
+    "motions": {
+      "red": {
+        "crossing": 0.1899712251428772,
+        "v1": 533.5423327344487,
+        "v2": 556.8404942182772,
+        "change_time": 0.17319256326809676,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1831593563008177,
+        "v1": 285.7272775514015,
+        "v2": 463.47289947338965,
+        "change_time": 0.2084942753026684,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5023,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 290,
+    "true_gap_ms": -2.324514509053383,
+    "motions": {
+      "red": {
+        "crossing": 0.19240329285099114,
+        "v1": 557.650338689908,
+        "v2": 145.224666082796,
+        "change_time": 0.19366076078596806,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.19007877834193776,
+        "v1": 1005.0425347432858,
+        "v2": 220.43961663186408,
+        "change_time": 0.18154256800965765,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5024,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 321,
+    "true_gap_ms": -6.473130175533278,
+    "motions": {
+      "red": {
+        "crossing": 0.18707645258489,
+        "v1": 616.3751982432893,
+        "v2": 616.3751982432893,
+        "change_time": 0.18707645258489,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.18060332240935673,
+        "v1": 347.9401223525984,
+        "v2": 347.9401223525984,
+        "change_time": 0.18060332240935673,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5025,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 20,
+    "finish_x": 277,
+    "true_gap_ms": 64.86962142934559,
+    "motions": {
+      "red": {
+        "crossing": 0.20468497531296448,
+        "v1": 281.2402441170598,
+        "v2": 281.2402441170598,
+        "change_time": 0.20468497531296448,
+        "acceleration": -291.4264433117835
+      },
+      "blue": {
+        "crossing": 0.2695545967423101,
+        "v1": 385.2500856618502,
+        "v2": 385.2500856618502,
+        "change_time": 0.2695545967423101,
+        "acceleration": -677.0568651324285
+      }
+    }
+  },
+  {
+    "seed": 5026,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 18,
+    "finish_x": 343,
+    "true_gap_ms": -65.30866234916031,
+    "motions": {
+      "red": {
+        "crossing": 0.2124484507472589,
+        "v1": 276.9318370586707,
+        "v2": 628.668810576062,
+        "change_time": 0.2290807344677884,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1471397883980986,
+        "v1": 706.5050182750133,
+        "v2": 701.2072488648319,
+        "change_time": 0.14276581454436998,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5027,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 270,
+    "true_gap_ms": -2.688245472021875,
+    "motions": {
+      "red": {
+        "crossing": 0.1709335608712365,
+        "v1": 233.49333238007338,
+        "v2": 743.2607904850958,
+        "change_time": 0.18388609605348036,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.16824531539921464,
+        "v1": 118.25496006270426,
+        "v2": 420.03422093570015,
+        "change_time": 0.17091271332115926,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5028,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 19,
+    "finish_x": 320,
+    "true_gap_ms": 47.5092564748059,
+    "motions": {
+      "red": {
+        "crossing": 0.2082457954543517,
+        "v1": 306.7232414220502,
+        "v2": 306.7232414220502,
+        "change_time": 0.2082457954543517,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2557550519291576,
+        "v1": 556.0137260845947,
+        "v2": 556.0137260845947,
+        "change_time": 0.2557550519291576,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5029,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 272,
+    "true_gap_ms": -8.756874955369055,
+    "motions": {
+      "red": {
+        "crossing": 0.19304167615921905,
+        "v1": 466.33375865928997,
+        "v2": 466.33375865928997,
+        "change_time": 0.19304167615921905,
+        "acceleration": -591.1276861991616
+      },
+      "blue": {
+        "crossing": 0.18428480120385,
+        "v1": 398.1318142323856,
+        "v2": 398.1318142323856,
+        "change_time": 0.18428480120385,
+        "acceleration": 300.59954485918416
+      }
+    }
+  },
+  {
+    "seed": 5030,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 346,
+    "true_gap_ms": -31.252090470869714,
+    "motions": {
+      "red": {
+        "crossing": 0.22175696017648977,
+        "v1": 398.1517035758588,
+        "v2": 504.614560560938,
+        "change_time": 0.19914359785859487,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.19050486970562006,
+        "v1": 269.20879480398634,
+        "v2": 433.3465311483572,
+        "change_time": 0.1900189173614907,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5031,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 335,
+    "true_gap_ms": 38.09326931937787,
+    "motions": {
+      "red": {
+        "crossing": 0.16717400164498478,
+        "v1": 112.39431630721836,
+        "v2": 578.9892084072994,
+        "change_time": 0.18533404949479285,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.20526727096436265,
+        "v1": 318.1355078987004,
+        "v2": 105.09108087249861,
+        "change_time": 0.1879446830199818,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5032,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 18,
+    "finish_x": 267,
+    "true_gap_ms": -8.496582382169718,
+    "motions": {
+      "red": {
+        "crossing": 0.21578956772352192,
+        "v1": 375.55191936627,
+        "v2": 375.55191936627,
+        "change_time": 0.21578956772352192,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2072929853413522,
+        "v1": 404.9796268925482,
+        "v2": 404.9796268925482,
+        "change_time": 0.2072929853413522,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5033,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 274,
+    "true_gap_ms": 2.921729029742084,
+    "motions": {
+      "red": {
+        "crossing": 0.1797867520104702,
+        "v1": 407.81893850048255,
+        "v2": 407.81893850048255,
+        "change_time": 0.1797867520104702,
+        "acceleration": -1003.8139731249105
+      },
+      "blue": {
+        "crossing": 0.18270848104021228,
+        "v1": 468.63945855581517,
+        "v2": 468.63945855581517,
+        "change_time": 0.18270848104021228,
+        "acceleration": -849.9429255527594
+      }
+    }
+  },
+  {
+    "seed": 5034,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 16,
+    "finish_x": 343,
+    "true_gap_ms": -72.28102037655879,
+    "motions": {
+      "red": {
+        "crossing": 0.19072203052020925,
+        "v1": 513.7996056390626,
+        "v2": 269.10009372553515,
+        "change_time": 0.167668197487805,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.11844101014365047,
+        "v1": 620.196682534102,
+        "v2": 276.995301448844,
+        "change_time": 0.11729526716597269,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5035,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 308,
+    "true_gap_ms": 38.46090089217394,
+    "motions": {
+      "red": {
+        "crossing": 0.199990392435642,
+        "v1": 203.96293073045803,
+        "v2": 1199.3720166514054,
+        "change_time": 0.18667904000090352,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.23845129332781595,
+        "v1": 125.71827910569391,
+        "v2": 652.5488971365921,
+        "change_time": 0.2468913390461194,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5036,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 18,
+    "finish_x": 379,
+    "true_gap_ms": 3.4594581358154435,
+    "motions": {
+      "red": {
+        "crossing": 0.21916805393843639,
+        "v1": 412.6527705131914,
+        "v2": 412.6527705131914,
+        "change_time": 0.21916805393843639,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.22262751207425183,
+        "v1": 656.1734930902785,
+        "v2": 656.1734930902785,
+        "change_time": 0.22262751207425183,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5037,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 285,
+    "true_gap_ms": -14.025943213968153,
+    "motions": {
+      "red": {
+        "crossing": 0.18745270401614106,
+        "v1": 588.9651296855083,
+        "v2": 588.9651296855083,
+        "change_time": 0.18745270401614106,
+        "acceleration": -1106.5444975177243
+      },
+      "blue": {
+        "crossing": 0.1734267608021729,
+        "v1": 392.0020112562136,
+        "v2": 392.0020112562136,
+        "change_time": 0.1734267608021729,
+        "acceleration": 952.1097004934378
+      }
+    }
+  },
+  {
+    "seed": 5038,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 319,
+    "true_gap_ms": 52.37723536994384,
+    "motions": {
+      "red": {
+        "crossing": 0.16430904080980585,
+        "v1": 282.6635426060968,
+        "v2": 457.1728211984777,
+        "change_time": 0.1913176941609738,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2166862761797497,
+        "v1": 258.76026096953467,
+        "v2": 409.2267717475903,
+        "change_time": 0.1855808011007597,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5039,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 317,
+    "true_gap_ms": 2.1922236417003274,
+    "motions": {
+      "red": {
+        "crossing": 0.1620066444479536,
+        "v1": 641.3804150825009,
+        "v2": 110.79243629674606,
+        "change_time": 0.1679798587886098,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.16419886808965392,
+        "v1": 458.51780791355344,
+        "v2": 141.1404267166107,
+        "change_time": 0.16039721501142462,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5040,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 293,
+    "true_gap_ms": 2.8152434607022605,
+    "motions": {
+      "red": {
+        "crossing": 0.2098965543904185,
+        "v1": 586.7268097763268,
+        "v2": 586.7268097763268,
+        "change_time": 0.2098965543904185,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.21271179785112074,
+        "v1": 331.2392430214507,
+        "v2": 331.2392430214507,
+        "change_time": 0.21271179785112074,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5041,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 14,
+    "finish_x": 269,
+    "true_gap_ms": -30.019996610861995,
+    "motions": {
+      "red": {
+        "crossing": 0.17707287572431943,
+        "v1": 652.3399252296296,
+        "v2": 652.3399252296296,
+        "change_time": 0.17707287572431943,
+        "acceleration": -892.4096625762428
+      },
+      "blue": {
+        "crossing": 0.14705287911345744,
+        "v1": 709.0168925903934,
+        "v2": 709.0168925903934,
+        "change_time": 0.14705287911345744,
+        "acceleration": 732.9305595427389
+      }
+    }
+  },
+  {
+    "seed": 5042,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 266,
+    "true_gap_ms": 28.68098985408922,
+    "motions": {
+      "red": {
+        "crossing": 0.221731544131538,
+        "v1": 384.2121683716311,
+        "v2": 410.4835820246996,
+        "change_time": 0.2210883913422232,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.25041253398562724,
+        "v1": 550.2749320285744,
+        "v2": 557.661356807443,
+        "change_time": 0.24046441159840262,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5043,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 17,
+    "finish_x": 367,
+    "true_gap_ms": 31.164210870475287,
+    "motions": {
+      "red": {
+        "crossing": 0.22865339137982765,
+        "v1": 422.0383111645084,
+        "v2": 127.04791883676111,
+        "change_time": 0.2225559820857441,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2598176022503029,
+        "v1": 471.40888092684264,
+        "v2": 134.9886747044591,
+        "change_time": 0.24119514532466702,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5044,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 16,
+    "finish_x": 356,
+    "true_gap_ms": 5.835025204110287,
+    "motions": {
+      "red": {
+        "crossing": 0.20869425109320647,
+        "v1": 624.3682511150575,
+        "v2": 624.3682511150575,
+        "change_time": 0.20869425109320647,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.21452927629731675,
+        "v1": 441.3729162130431,
+        "v2": 441.3729162130431,
+        "change_time": 0.21452927629731675,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5045,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 291,
+    "true_gap_ms": -32.866604644724816,
+    "motions": {
+      "red": {
+        "crossing": 0.2077584592797627,
+        "v1": 584.5232881834485,
+        "v2": 584.5232881834485,
+        "change_time": 0.2077584592797627,
+        "acceleration": 1046.7462379211022
+      },
+      "blue": {
+        "crossing": 0.17489185463503787,
+        "v1": 459.4165953815083,
+        "v2": 459.4165953815083,
+        "change_time": 0.17489185463503787,
+        "acceleration": 968.5451502836114
+      }
+    }
+  },
+  {
+    "seed": 5046,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 372,
+    "true_gap_ms": 4.169883791384574,
+    "motions": {
+      "red": {
+        "crossing": 0.17446184774440882,
+        "v1": 451.39964274074185,
+        "v2": 275.530381736338,
+        "change_time": 0.21065940809293776,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1786317315357934,
+        "v1": 318.7549262066517,
+        "v2": 397.7226521356401,
+        "change_time": 0.19342710218762438,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5047,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 365,
+    "true_gap_ms": 2.8893055356610162,
+    "motions": {
+      "red": {
+        "crossing": 0.20733095957689354,
+        "v1": 973.7626587685604,
+        "v2": 219.1736812036507,
+        "change_time": 0.21784632357990713,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.21022026511255457,
+        "v1": 209.8621048788377,
+        "v2": 910.4466717123232,
+        "change_time": 0.20243703254369966,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5048,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 285,
+    "true_gap_ms": 18.78686968117737,
+    "motions": {
+      "red": {
+        "crossing": 0.21818231387281212,
+        "v1": 275.7067621455389,
+        "v2": 275.7067621455389,
+        "change_time": 0.21818231387281212,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2369691835539895,
+        "v1": 363.6886643413853,
+        "v2": 363.6886643413853,
+        "change_time": 0.2369691835539895,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5049,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 14,
+    "finish_x": 350,
+    "true_gap_ms": -12.961345842240192,
+    "motions": {
+      "red": {
+        "crossing": 0.23175614109019,
+        "v1": 671.2361056871868,
+        "v2": 671.2361056871868,
+        "change_time": 0.23175614109019,
+        "acceleration": 1372.5586037793603
+      },
+      "blue": {
+        "crossing": 0.2187947952479498,
+        "v1": 499.18752838579553,
+        "v2": 499.18752838579553,
+        "change_time": 0.2187947952479498,
+        "acceleration": -895.6733722329649
+      }
+    }
+  },
+  {
+    "seed": 5050,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 17,
+    "finish_x": 337,
+    "true_gap_ms": -11.194987006544874,
+    "motions": {
+      "red": {
+        "crossing": 0.23317273735111274,
+        "v1": 292.680438205293,
+        "v2": 555.5886862810488,
+        "change_time": 0.23608145798048535,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.22197775034456788,
+        "v1": 509.85696208039894,
+        "v2": 465.851527531768,
+        "change_time": 0.2387735132943154,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5051,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 272,
+    "true_gap_ms": -2.839550120059928,
+    "motions": {
+      "red": {
+        "crossing": 0.16091269744915915,
+        "v1": 352.5719760778013,
+        "v2": 112.19863134088905,
+        "change_time": 0.16943778588766129,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.15807314732909922,
+        "v1": 151.0067048867787,
+        "v2": 740.4910704259457,
+        "change_time": 0.1769824362341206,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5052,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 20,
+    "finish_x": 266,
+    "true_gap_ms": 16.904022323085794,
+    "motions": {
+      "red": {
+        "crossing": 0.20858781936027543,
+        "v1": 526.3775325605217,
+        "v2": 526.3775325605217,
+        "change_time": 0.20858781936027543,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.22549184168336123,
+        "v1": 260.25022084970743,
+        "v2": 260.25022084970743,
+        "change_time": 0.22549184168336123,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5053,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 18,
+    "finish_x": 362,
+    "true_gap_ms": -76.28891490485702,
+    "motions": {
+      "red": {
+        "crossing": 0.22109857571698924,
+        "v1": 442.0241221967924,
+        "v2": 442.0241221967924,
+        "change_time": 0.22109857571698924,
+        "acceleration": -467.2524561383299
+      },
+      "blue": {
+        "crossing": 0.1448096608121322,
+        "v1": 528.0343954480468,
+        "v2": 528.0343954480468,
+        "change_time": 0.1448096608121322,
+        "acceleration": 564.482945579506
+      }
+    }
+  },
+  {
+    "seed": 5054,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 17,
+    "finish_x": 300,
+    "true_gap_ms": -12.554990016195957,
+    "motions": {
+      "red": {
+        "crossing": 0.18886216927659072,
+        "v1": 350.2096927067482,
+        "v2": 323.6517439458028,
+        "change_time": 0.17557738033745157,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.17630717926039477,
+        "v1": 261.42954502154987,
+        "v2": 277.4787938401795,
+        "change_time": 0.175983700272515,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5055,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 15,
+    "finish_x": 378,
+    "true_gap_ms": 21.247858042303967,
+    "motions": {
+      "red": {
+        "crossing": 0.18888764426325355,
+        "v1": 438.5342937491355,
+        "v2": 103.66834497718294,
+        "change_time": 0.18187248244677093,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.21013550230555753,
+        "v1": 846.0966977873364,
+        "v2": 185.7978901781828,
+        "change_time": 0.21780399529974503,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5056,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 316,
+    "true_gap_ms": -8.260744308539023,
+    "motions": {
+      "red": {
+        "crossing": 0.17373763683337362,
+        "v1": 661.5323253933224,
+        "v2": 661.5323253933224,
+        "change_time": 0.17373763683337362,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1654768925248346,
+        "v1": 474.7927569208629,
+        "v2": 474.7927569208629,
+        "change_time": 0.1654768925248346,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5057,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 351,
+    "true_gap_ms": -56.791912014206865,
+    "motions": {
+      "red": {
+        "crossing": 0.19135040783852075,
+        "v1": 348.94483950451814,
+        "v2": 348.94483950451814,
+        "change_time": 0.19135040783852075,
+        "acceleration": -592.9250128757405
+      },
+      "blue": {
+        "crossing": 0.1345584958243139,
+        "v1": 504.5551850380387,
+        "v2": 504.5551850380387,
+        "change_time": 0.1345584958243139,
+        "acceleration": 1376.1198873859028
+      }
+    }
+  },
+  {
+    "seed": 5058,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 278,
+    "true_gap_ms": 5.83299711692303,
+    "motions": {
+      "red": {
+        "crossing": 0.16722085978778425,
+        "v1": 372.9302368710178,
+        "v2": 466.81005650519705,
+        "change_time": 0.16874461074588165,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1730538569047073,
+        "v1": 465.77468547001354,
+        "v2": 410.2127257655388,
+        "change_time": 0.20711450365931536,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5059,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 20,
+    "finish_x": 380,
+    "true_gap_ms": 32.72693708504577,
+    "motions": {
+      "red": {
+        "crossing": 0.22030854685000328,
+        "v1": 166.2707092847395,
+        "v2": 931.829970971691,
+        "change_time": 0.20335161994857157,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.25303548393504904,
+        "v1": 189.9432411805195,
+        "v2": 1123.0818321460906,
+        "change_time": 0.2700696198175613,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5060,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 16,
+    "finish_x": 294,
+    "true_gap_ms": -43.472203299686534,
+    "motions": {
+      "red": {
+        "crossing": 0.23129879011932497,
+        "v1": 265.9522471629229,
+        "v2": 265.9522471629229,
+        "change_time": 0.23129879011932497,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.18782658681963843,
+        "v1": 492.33158376000694,
+        "v2": 492.33158376000694,
+        "change_time": 0.18782658681963843,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5061,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 274,
+    "true_gap_ms": 56.12584416583869,
+    "motions": {
+      "red": {
+        "crossing": 0.2351145953555451,
+        "v1": 590.6402856621345,
+        "v2": 590.6402856621345,
+        "change_time": 0.2351145953555451,
+        "acceleration": 998.3068633377527
+      },
+      "blue": {
+        "crossing": 0.2912404395213838,
+        "v1": 702.9569865741167,
+        "v2": 702.9569865741167,
+        "change_time": 0.2912404395213838,
+        "acceleration": -456.4229542507481
+      }
+    }
+  },
+  {
+    "seed": 5062,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 18,
+    "finish_x": 342,
+    "true_gap_ms": 14.906849415704626,
+    "motions": {
+      "red": {
+        "crossing": 0.2378351681127917,
+        "v1": 299.86098943819763,
+        "v2": 586.0896512356398,
+        "change_time": 0.2660398742620529,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.25274201752849634,
+        "v1": 415.09462354726986,
+        "v2": 445.9831880064284,
+        "change_time": 0.23864205092619406,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5063,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 20,
+    "finish_x": 272,
+    "true_gap_ms": -78.11041865047618,
+    "motions": {
+      "red": {
+        "crossing": 0.182760793888314,
+        "v1": 566.6408271286055,
+        "v2": 131.63790448588765,
+        "change_time": 0.2014227909831381,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.10465037523783784,
+        "v1": 663.7084048092736,
+        "v2": 170.79134974940698,
+        "change_time": 0.08597455927138103,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5064,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 299,
+    "true_gap_ms": -2.124375101506924,
+    "motions": {
+      "red": {
+        "crossing": 0.21884414797401935,
+        "v1": 564.0828492738001,
+        "v2": 564.0828492738001,
+        "change_time": 0.21884414797401935,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.21671977287251243,
+        "v1": 431.9379678334888,
+        "v2": 431.9379678334888,
+        "change_time": 0.21671977287251243,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5065,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 306,
+    "true_gap_ms": -10.65393695958178,
+    "motions": {
+      "red": {
+        "crossing": 0.1601046712732226,
+        "v1": 475.99782715937175,
+        "v2": 475.99782715937175,
+        "change_time": 0.1601046712732226,
+        "acceleration": 795.1723225777477
+      },
+      "blue": {
+        "crossing": 0.1494507343136408,
+        "v1": 431.0864835531776,
+        "v2": 431.0864835531776,
+        "change_time": 0.1494507343136408,
+        "acceleration": -807.0258294446662
+      }
+    }
+  },
+  {
+    "seed": 5066,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 17,
+    "finish_x": 317,
+    "true_gap_ms": 17.58717441425075,
+    "motions": {
+      "red": {
+        "crossing": 0.1672340295704631,
+        "v1": 489.3696131807773,
+        "v2": 623.2283948470895,
+        "change_time": 0.19953170725516778,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.18482120398471386,
+        "v1": 276.21536239771825,
+        "v2": 730.3148509468525,
+        "change_time": 0.14807507548143362,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5067,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 348,
+    "true_gap_ms": 3.3490321242669996,
+    "motions": {
+      "red": {
+        "crossing": 0.21961430741776355,
+        "v1": 909.0895006286916,
+        "v2": 219.34799512764485,
+        "change_time": 0.21801636167810096,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.22296333954203054,
+        "v1": 921.6582868234165,
+        "v2": 231.1260869651277,
+        "change_time": 0.23937962302993895,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5068,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 16,
+    "finish_x": 260,
+    "true_gap_ms": -57.9541793631227,
+    "motions": {
+      "red": {
+        "crossing": 0.21193048082815952,
+        "v1": 262.156283113096,
+        "v2": 262.156283113096,
+        "change_time": 0.21193048082815952,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.15397630146503682,
+        "v1": 388.6950264358039,
+        "v2": 388.6950264358039,
+        "change_time": 0.15397630146503682,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5069,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 18,
+    "finish_x": 331,
+    "true_gap_ms": -8.98216738185811,
+    "motions": {
+      "red": {
+        "crossing": 0.20370524815234065,
+        "v1": 372.98651283955525,
+        "v2": 372.98651283955525,
+        "change_time": 0.20370524815234065,
+        "acceleration": 625.4614584540072
+      },
+      "blue": {
+        "crossing": 0.19472308077048253,
+        "v1": 276.51322753396687,
+        "v2": 276.51322753396687,
+        "change_time": 0.19472308077048253,
+        "acceleration": 443.5032533946413
+      }
+    }
+  },
+  {
+    "seed": 5070,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 14,
+    "finish_x": 346,
+    "true_gap_ms": -3.2031657365605684,
+    "motions": {
+      "red": {
+        "crossing": 0.23247114199423408,
+        "v1": 703.0556478535115,
+        "v2": 357.0308555366832,
+        "change_time": 0.21098278996578845,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2292679762576735,
+        "v1": 373.70244345856895,
+        "v2": 285.70902535763804,
+        "change_time": 0.20237661421567985,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5071,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 18,
+    "finish_x": 286,
+    "true_gap_ms": -6.516128350670869,
+    "motions": {
+      "red": {
+        "crossing": 0.2133645659245907,
+        "v1": 135.41452842388313,
+        "v2": 531.0339609595375,
+        "change_time": 0.22585459692626825,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.20684843757391982,
+        "v1": 774.062056929485,
+        "v2": 173.3346493902881,
+        "change_time": 0.22475496975574538,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5072,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 20,
+    "finish_x": 314,
+    "true_gap_ms": 37.84365750010347,
+    "motions": {
+      "red": {
+        "crossing": 0.23300527202554183,
+        "v1": 515.0301924326376,
+        "v2": 515.0301924326376,
+        "change_time": 0.23300527202554183,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2708489295256453,
+        "v1": 322.6050531581997,
+        "v2": 322.6050531581997,
+        "change_time": 0.2708489295256453,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5073,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 306,
+    "true_gap_ms": -8.796432515296724,
+    "motions": {
+      "red": {
+        "crossing": 0.180893255484341,
+        "v1": 445.69471088829454,
+        "v2": 445.69471088829454,
+        "change_time": 0.180893255484341,
+        "acceleration": -974.6054333572836
+      },
+      "blue": {
+        "crossing": 0.17209682296904427,
+        "v1": 270.773538263537,
+        "v2": 270.773538263537,
+        "change_time": 0.17209682296904427,
+        "acceleration": 424.97837793464623
+      }
+    }
+  },
+  {
+    "seed": 5074,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 272,
+    "true_gap_ms": -12.387647540685142,
+    "motions": {
+      "red": {
+        "crossing": 0.1754548945182872,
+        "v1": 550.1292889044269,
+        "v2": 255.43324495408098,
+        "change_time": 0.14624743119338354,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.16306724697760205,
+        "v1": 619.0132505429814,
+        "v2": 681.5353151300243,
+        "change_time": 0.1383264857990683,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5075,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 18,
+    "finish_x": 344,
+    "true_gap_ms": 2.678265120641029,
+    "motions": {
+      "red": {
+        "crossing": 0.2397940148621337,
+        "v1": 220.63542612724862,
+        "v2": 677.331422451019,
+        "change_time": 0.25623934427736883,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.24247227998277474,
+        "v1": 241.7756374268294,
+        "v2": 817.3166916236587,
+        "change_time": 0.23175572031295452,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5076,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 372,
+    "true_gap_ms": 48.05954316592004,
+    "motions": {
+      "red": {
+        "crossing": 0.20842121151773058,
+        "v1": 377.6631002282538,
+        "v2": 377.6631002282538,
+        "change_time": 0.20842121151773058,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2564807546836506,
+        "v1": 658.9681161666575,
+        "v2": 658.9681161666575,
+        "change_time": 0.2564807546836506,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5077,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 286,
+    "true_gap_ms": -2.7301409436694497,
+    "motions": {
+      "red": {
+        "crossing": 0.2059334971414453,
+        "v1": 655.968864499744,
+        "v2": 655.968864499744,
+        "change_time": 0.2059334971414453,
+        "acceleration": 1018.593848527891
+      },
+      "blue": {
+        "crossing": 0.20320335619777585,
+        "v1": 408.6304531485942,
+        "v2": 408.6304531485942,
+        "change_time": 0.20320335619777585,
+        "acceleration": -609.1262326713977
+      }
+    }
+  },
+  {
+    "seed": 5078,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 293,
+    "true_gap_ms": 3.149654534519987,
+    "motions": {
+      "red": {
+        "crossing": 0.1878679408674591,
+        "v1": 265.05347695382886,
+        "v2": 486.6915999630116,
+        "change_time": 0.17913478628206886,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.19101759540197907,
+        "v1": 640.5810794752039,
+        "v2": 658.2179368076058,
+        "change_time": 0.21552136271461744,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5079,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 17,
+    "finish_x": 288,
+    "true_gap_ms": 7.069064946723843,
+    "motions": {
+      "red": {
+        "crossing": 0.1693402797124881,
+        "v1": 238.72763064330042,
+        "v2": 761.6766351637003,
+        "change_time": 0.1581018883955212,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.17640934465921196,
+        "v1": 527.3119057542084,
+        "v2": 158.98169223620138,
+        "change_time": 0.1832149515072169,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5080,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 15,
+    "finish_x": 356,
+    "true_gap_ms": -4.9390195938005395,
+    "motions": {
+      "red": {
+        "crossing": 0.21285698887842366,
+        "v1": 264.2788427534993,
+        "v2": 264.2788427534993,
+        "change_time": 0.21285698887842366,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.20791796928462314,
+        "v1": 631.0653860140001,
+        "v2": 631.0653860140001,
+        "change_time": 0.20791796928462314,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5081,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 19,
+    "finish_x": 324,
+    "true_gap_ms": -19.059260356986567,
+    "motions": {
+      "red": {
+        "crossing": 0.19611354585144963,
+        "v1": 374.92067361962415,
+        "v2": 374.92067361962415,
+        "change_time": 0.19611354585144963,
+        "acceleration": 542.9806721331993
+      },
+      "blue": {
+        "crossing": 0.17705428549446306,
+        "v1": 329.20567749777337,
+        "v2": 329.20567749777337,
+        "change_time": 0.17705428549446306,
+        "acceleration": 705.7174951013526
+      }
+    }
+  },
+  {
+    "seed": 5082,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 19,
+    "finish_x": 366,
+    "true_gap_ms": -63.81379440548375,
+    "motions": {
+      "red": {
+        "crossing": 0.20539150894234715,
+        "v1": 352.11440275845126,
+        "v2": 445.5256403853994,
+        "change_time": 0.22382023795679248,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.1415777145368634,
+        "v1": 709.5104685131031,
+        "v2": 506.1600789248436,
+        "change_time": 0.12873955296183828,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5083,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 269,
+    "true_gap_ms": -19.990025548208767,
+    "motions": {
+      "red": {
+        "crossing": 0.23030407501563968,
+        "v1": 665.527233031353,
+        "v2": 184.90346136827696,
+        "change_time": 0.2502578713572871,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2103140494674309,
+        "v1": 966.8999644523235,
+        "v2": 164.62594051935798,
+        "change_time": 0.20778027966357368,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5084,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 291,
+    "true_gap_ms": 79.49687522949814,
+    "motions": {
+      "red": {
+        "crossing": 0.21040941503764293,
+        "v1": 409.741004661228,
+        "v2": 409.741004661228,
+        "change_time": 0.21040941503764293,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2899062902671411,
+        "v1": 656.1915248967057,
+        "v2": 656.1915248967057,
+        "change_time": 0.2899062902671411,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5085,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 15,
+    "finish_x": 356,
+    "true_gap_ms": -13.042705646472903,
+    "motions": {
+      "red": {
+        "crossing": 0.20062373489450394,
+        "v1": 254.28883842092478,
+        "v2": 254.28883842092478,
+        "change_time": 0.20062373489450394,
+        "acceleration": 279.9047208638526
+      },
+      "blue": {
+        "crossing": 0.18758102924803105,
+        "v1": 725.3104505468779,
+        "v2": 725.3104505468779,
+        "change_time": 0.18758102924803105,
+        "acceleration": -1096.9532561336152
+      }
+    }
+  },
+  {
+    "seed": 5086,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 18,
+    "finish_x": 327,
+    "true_gap_ms": -12.84905189166043,
+    "motions": {
+      "red": {
+        "crossing": 0.23120744399843257,
+        "v1": 576.734984379281,
+        "v2": 544.9740572028371,
+        "change_time": 0.22557776095350052,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.21835839210677213,
+        "v1": 358.6818651429427,
+        "v2": 289.7991445933446,
+        "change_time": 0.25354373552299136,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5087,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 16,
+    "finish_x": 267,
+    "true_gap_ms": -4.650660165165374,
+    "motions": {
+      "red": {
+        "crossing": 0.17671437419542935,
+        "v1": 192.62365663804118,
+        "v2": 760.5494267192685,
+        "change_time": 0.16349763441402732,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.17206371403026396,
+        "v1": 112.59401254898306,
+        "v2": 379.16873338777856,
+        "change_time": 0.18934625893675178,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5088,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 14,
+    "finish_x": 366,
+    "true_gap_ms": 9.233283275830978,
+    "motions": {
+      "red": {
+        "crossing": 0.23000795647196956,
+        "v1": 686.4442039063695,
+        "v2": 686.4442039063695,
+        "change_time": 0.23000795647196956,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.23924123974780054,
+        "v1": 489.7447954895135,
+        "v2": 489.7447954895135,
+        "change_time": 0.23924123974780054,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5089,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 264,
+    "true_gap_ms": -44.58463563659983,
+    "motions": {
+      "red": {
+        "crossing": 0.22993889807096196,
+        "v1": 270.4301966844862,
+        "v2": 270.4301966844862,
+        "change_time": 0.22993889807096196,
+        "acceleration": -472.5963567830665
+      },
+      "blue": {
+        "crossing": 0.18535426243436215,
+        "v1": 328.662013109263,
+        "v2": 328.662013109263,
+        "change_time": 0.18535426243436215,
+        "acceleration": -509.319860004608
+      }
+    }
+  },
+  {
+    "seed": 5090,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 14,
+    "finish_x": 333,
+    "true_gap_ms": -9.350804288431144,
+    "motions": {
+      "red": {
+        "crossing": 0.17047585166384682,
+        "v1": 340.9303080347978,
+        "v2": 275.92332139326646,
+        "change_time": 0.1354572441811691,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.16112504737541566,
+        "v1": 486.8746542676632,
+        "v2": 262.473934801112,
+        "change_time": 0.1765679826277252,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5091,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 368,
+    "true_gap_ms": -14.50606611137433,
+    "motions": {
+      "red": {
+        "crossing": 0.1972741354472482,
+        "v1": 1004.324448238169,
+        "v2": 223.38867662476486,
+        "change_time": 0.19348565919440033,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.18276806933587386,
+        "v1": 391.57902647061667,
+        "v2": 127.29891735257837,
+        "change_time": 0.19748276344712645,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5092,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 16,
+    "finish_x": 337,
+    "true_gap_ms": -73.39650475860152,
+    "motions": {
+      "red": {
+        "crossing": 0.19775455691188998,
+        "v1": 261.3302608028671,
+        "v2": 261.3302608028671,
+        "change_time": 0.19775455691188998,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.12435805215328846,
+        "v1": 642.3518512927288,
+        "v2": 642.3518512927288,
+        "change_time": 0.12435805215328846,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5093,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 320,
+    "true_gap_ms": -4.898161943104862,
+    "motions": {
+      "red": {
+        "crossing": 0.21971547432969848,
+        "v1": 537.9877379998964,
+        "v2": 537.9877379998964,
+        "change_time": 0.21971547432969848,
+        "acceleration": 481.9521664482144
+      },
+      "blue": {
+        "crossing": 0.21481731238659363,
+        "v1": 500.2801445178507,
+        "v2": 500.2801445178507,
+        "change_time": 0.21481731238659363,
+        "acceleration": -988.6706817370315
+      }
+    }
+  },
+  {
+    "seed": 5094,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 19,
+    "finish_x": 316,
+    "true_gap_ms": -18.43397897669619,
+    "motions": {
+      "red": {
+        "crossing": 0.18286236030133204,
+        "v1": 501.2645917210206,
+        "v2": 683.482092495149,
+        "change_time": 0.16097800459013714,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.16442838132463586,
+        "v1": 428.70787232346146,
+        "v2": 441.3895495940863,
+        "change_time": 0.18087862338825095,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5095,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 15,
+    "finish_x": 363,
+    "true_gap_ms": -2.564097647438717,
+    "motions": {
+      "red": {
+        "crossing": 0.17749043563325495,
+        "v1": 336.82631631712485,
+        "v2": 111.1038524789657,
+        "change_time": 0.19678216139341362,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.17492633798581622,
+        "v1": 1206.0694281443864,
+        "v2": 239.1041571235803,
+        "change_time": 0.1840785687156482,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5096,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 18,
+    "finish_x": 269,
+    "true_gap_ms": 3.0837802794452434,
+    "motions": {
+      "red": {
+        "crossing": 0.168167162679625,
+        "v1": 466.56865155255497,
+        "v2": 466.56865155255497,
+        "change_time": 0.168167162679625,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.17125094295907026,
+        "v1": 284.263238275437,
+        "v2": 284.263238275437,
+        "change_time": 0.17125094295907026,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5097,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 17,
+    "finish_x": 306,
+    "true_gap_ms": 32.57294593250269,
+    "motions": {
+      "red": {
+        "crossing": 0.16165763674463154,
+        "v1": 697.3362117878949,
+        "v2": 697.3362117878949,
+        "change_time": 0.16165763674463154,
+        "acceleration": 699.985250256131
+      },
+      "blue": {
+        "crossing": 0.19423058267713422,
+        "v1": 298.74810033532725,
+        "v2": 298.74810033532725,
+        "change_time": 0.19423058267713422,
+        "acceleration": -286.8338933412205
+      }
+    }
+  },
+  {
+    "seed": 5098,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 340,
+    "true_gap_ms": 7.7324223527414135,
+    "motions": {
+      "red": {
+        "crossing": 0.19889396044498608,
+        "v1": 366.34102220261366,
+        "v2": 429.8801925065062,
+        "change_time": 0.18604064278841043,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2066263827977275,
+        "v1": 671.0285482804748,
+        "v2": 335.57639426758277,
+        "change_time": 0.22413536702722586,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5099,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 14,
+    "finish_x": 335,
+    "true_gap_ms": 69.15892907285553,
+    "motions": {
+      "red": {
+        "crossing": 0.17208425205545186,
+        "v1": 586.4456150346036,
+        "v2": 139.08366180297648,
+        "change_time": 0.18739486810384975,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2412431811283074,
+        "v1": 199.1347802728778,
+        "v2": 1036.2411083522945,
+        "change_time": 0.23706080791225803,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5100,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 354,
+    "true_gap_ms": 41.290443966466064,
+    "motions": {
+      "red": {
+        "crossing": 0.21385643958502498,
+        "v1": 702.7885434865228,
+        "v2": 702.7885434865228,
+        "change_time": 0.21385643958502498,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.25514688355149107,
+        "v1": 704.965475484777,
+        "v2": 704.965475484777,
+        "change_time": 0.25514688355149107,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5101,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 277,
+    "true_gap_ms": 15.1693060479383,
+    "motions": {
+      "red": {
+        "crossing": 0.22510958232617415,
+        "v1": 414.0225028775804,
+        "v2": 414.0225028775804,
+        "change_time": 0.22510958232617415,
+        "acceleration": 1029.6900717357319
+      },
+      "blue": {
+        "crossing": 0.24027888837411243,
+        "v1": 398.7424974582045,
+        "v2": 398.7424974582045,
+        "change_time": 0.24027888837411243,
+        "acceleration": 470.609479835597
+      }
+    }
+  },
+  {
+    "seed": 5102,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 20,
+    "finish_x": 281,
+    "true_gap_ms": -65.87403175843907,
+    "motions": {
+      "red": {
+        "crossing": 0.1679575039781366,
+        "v1": 333.7767249786154,
+        "v2": 356.4678283106414,
+        "change_time": 0.1839446117083808,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.10208347221969753,
+        "v1": 743.9402010655947,
+        "v2": 406.7539164993978,
+        "change_time": 0.07111308260718735,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5103,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 16,
+    "finish_x": 263,
+    "true_gap_ms": 6.584034217187304,
+    "motions": {
+      "red": {
+        "crossing": 0.16856987432079232,
+        "v1": 1022.936532531662,
+        "v2": 193.47061141357025,
+        "change_time": 0.15783645019756515,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.17515390853797963,
+        "v1": 123.16770751772839,
+        "v2": 499.6013881524164,
+        "change_time": 0.1717938091686816,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5104,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 17,
+    "finish_x": 354,
+    "true_gap_ms": 24.47678932493903,
+    "motions": {
+      "red": {
+        "crossing": 0.21902857694351918,
+        "v1": 513.9656180935505,
+        "v2": 513.9656180935505,
+        "change_time": 0.21902857694351918,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.2435053662684582,
+        "v1": 664.394368413459,
+        "v2": 664.394368413459,
+        "change_time": 0.2435053662684582,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5105,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 261,
+    "true_gap_ms": -22.89835115970659,
+    "motions": {
+      "red": {
+        "crossing": 0.23393300029664738,
+        "v1": 388.17588417908047,
+        "v2": 388.17588417908047,
+        "change_time": 0.23393300029664738,
+        "acceleration": -923.0712117479702
+      },
+      "blue": {
+        "crossing": 0.21103464913694078,
+        "v1": 713.847603272963,
+        "v2": 713.847603272963,
+        "change_time": 0.21103464913694078,
+        "acceleration": 711.9777955753616
+      }
+    }
+  },
+  {
+    "seed": 5106,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 288,
+    "true_gap_ms": -2.5463291108662016,
+    "motions": {
+      "red": {
+        "crossing": 0.16438821048674523,
+        "v1": 368.63941466303334,
+        "v2": 595.0374526017439,
+        "change_time": 0.19494360244212375,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.16184188137587904,
+        "v1": 294.77256637396505,
+        "v2": 630.3318573867434,
+        "change_time": 0.13478766759015787,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5107,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 17,
+    "finish_x": 332,
+    "true_gap_ms": -4.891090267585739,
+    "motions": {
+      "red": {
+        "crossing": 0.1838691530356483,
+        "v1": 171.8269174908221,
+        "v2": 659.7168763296237,
+        "change_time": 0.18033545138714033,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.17897806276806255,
+        "v1": 652.7219159626522,
+        "v2": 112.11587683578483,
+        "change_time": 0.19130024413186605,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5108,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 15,
+    "finish_x": 365,
+    "true_gap_ms": 41.09461957872733,
+    "motions": {
+      "red": {
+        "crossing": 0.18303719862998633,
+        "v1": 741.1689352782731,
+        "v2": 741.1689352782731,
+        "change_time": 0.18303719862998633,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.22413181820871367,
+        "v1": 544.5073950641437,
+        "v2": 544.5073950641437,
+        "change_time": 0.22413181820871367,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5109,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 333,
+    "true_gap_ms": 7.572513457235356,
+    "motions": {
+      "red": {
+        "crossing": 0.22431386631906453,
+        "v1": 343.84231033727104,
+        "v2": 343.84231033727104,
+        "change_time": 0.22431386631906453,
+        "acceleration": 397.9851349907106
+      },
+      "blue": {
+        "crossing": 0.2318863797762999,
+        "v1": 254.46954738931296,
+        "v2": 254.46954738931296,
+        "change_time": 0.2318863797762999,
+        "acceleration": 362.02367442449514
+      }
+    }
+  },
+  {
+    "seed": 5110,
+    "family": "abrupt_velocity_change",
+    "direction": -1,
+    "radius": 20,
+    "finish_x": 285,
+    "true_gap_ms": 18.2796844559925,
+    "motions": {
+      "red": {
+        "crossing": 0.19102264064144348,
+        "v1": 429.96820934403024,
+        "v2": 716.3776413748377,
+        "change_time": 0.16011469555331528,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.20930232509743596,
+        "v1": 282.27705530356417,
+        "v2": 310.6312823445228,
+        "change_time": 0.24871012899191774,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5111,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 14,
+    "finish_x": 272,
+    "true_gap_ms": 3.2616919510329816,
+    "motions": {
+      "red": {
+        "crossing": 0.2387742801945651,
+        "v1": 145.92136679105187,
+        "v2": 496.59628799602297,
+        "change_time": 0.25671423439278745,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.24203597214559808,
+        "v1": 181.0505470137621,
+        "v2": 575.8273588000877,
+        "change_time": 0.23319613249600007,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5112,
+    "family": "constant_velocity",
+    "direction": -1,
+    "radius": 15,
+    "finish_x": 272,
+    "true_gap_ms": 13.96861496995923,
+    "motions": {
+      "red": {
+        "crossing": 0.20763600852697733,
+        "v1": 279.1764056749789,
+        "v2": 279.1764056749789,
+        "change_time": 0.20763600852697733,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.22160462349693658,
+        "v1": 503.13910661703636,
+        "v2": 503.13910661703636,
+        "change_time": 0.22160462349693658,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5113,
+    "family": "smooth_acceleration",
+    "direction": 1,
+    "radius": 15,
+    "finish_x": 290,
+    "true_gap_ms": -79.25231766642723,
+    "motions": {
+      "red": {
+        "crossing": 0.1948076602411548,
+        "v1": 425.33423879140304,
+        "v2": 425.33423879140304,
+        "change_time": 0.1948076602411548,
+        "acceleration": 1049.9331646994212
+      },
+      "blue": {
+        "crossing": 0.11555534257472758,
+        "v1": 411.7279455731363,
+        "v2": 411.7279455731363,
+        "change_time": 0.11555534257472758,
+        "acceleration": -561.5500989957293
+      }
+    }
+  },
+  {
+    "seed": 5114,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 14,
+    "finish_x": 349,
+    "true_gap_ms": 2.002350896618854,
+    "motions": {
+      "red": {
+        "crossing": 0.21205442356471077,
+        "v1": 279.7121431930268,
+        "v2": 333.3105762333031,
+        "change_time": 0.22067302453932117,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.21405677446132962,
+        "v1": 627.1937006235044,
+        "v2": 678.0859674748616,
+        "change_time": 0.22832900843671472,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5115,
+    "family": "stress_strong_change",
+    "direction": 1,
+    "radius": 20,
+    "finish_x": 266,
+    "true_gap_ms": 2.9120817586531555,
+    "motions": {
+      "red": {
+        "crossing": 0.21618933217759567,
+        "v1": 163.41967634310237,
+        "v2": 614.5190764511872,
+        "change_time": 0.205586503340204,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.21910141393624882,
+        "v1": 135.33402204637937,
+        "v2": 459.7093593513896,
+        "change_time": 0.23622925796774294,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5116,
+    "family": "constant_velocity",
+    "direction": 1,
+    "radius": 18,
+    "finish_x": 338,
+    "true_gap_ms": -23.37433188291053,
+    "motions": {
+      "red": {
+        "crossing": 0.16929192213422947,
+        "v1": 264.80069075684554,
+        "v2": 264.80069075684554,
+        "change_time": 0.16929192213422947,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.14591759025131895,
+        "v1": 594.4468593288891,
+        "v2": 594.4468593288891,
+        "change_time": 0.14591759025131895,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5117,
+    "family": "smooth_acceleration",
+    "direction": -1,
+    "radius": 19,
+    "finish_x": 316,
+    "true_gap_ms": 2.72415110956421,
+    "motions": {
+      "red": {
+        "crossing": 0.1816804572002303,
+        "v1": 407.1841652768112,
+        "v2": 407.1841652768112,
+        "change_time": 0.1816804572002303,
+        "acceleration": -368.7954933313533
+      },
+      "blue": {
+        "crossing": 0.1844046083097945,
+        "v1": 251.00505750937762,
+        "v2": 251.00505750937762,
+        "change_time": 0.1844046083097945,
+        "acceleration": 365.87005180898655
+      }
+    }
+  },
+  {
+    "seed": 5118,
+    "family": "abrupt_velocity_change",
+    "direction": 1,
+    "radius": 19,
+    "finish_x": 282,
+    "true_gap_ms": 42.90734766611631,
+    "motions": {
+      "red": {
+        "crossing": 0.18537924664642083,
+        "v1": 369.22554881663217,
+        "v2": 264.2009364848725,
+        "change_time": 0.16650841723288978,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.22828659431253714,
+        "v1": 557.0767784114549,
+        "v2": 300.16679889730074,
+        "change_time": 0.253492341679604,
+        "acceleration": 0.0
+      }
+    }
+  },
+  {
+    "seed": 5119,
+    "family": "stress_strong_change",
+    "direction": -1,
+    "radius": 17,
+    "finish_x": 282,
+    "true_gap_ms": -9.718326161382679,
+    "motions": {
+      "red": {
+        "crossing": 0.2033407468730452,
+        "v1": 418.68808412368963,
+        "v2": 124.11766844273745,
+        "change_time": 0.20181384752127762,
+        "acceleration": 0.0
+      },
+      "blue": {
+        "crossing": 0.19362242071166252,
+        "v1": 121.90244359620962,
+        "v2": 418.00980305207895,
+        "change_time": 0.19914036453427406,
+        "acceleration": 0.0
+      }
+    }
+  }
+]

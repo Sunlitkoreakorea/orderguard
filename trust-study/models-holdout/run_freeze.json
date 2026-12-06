@@ -1,0 +1,11 @@
+{
+ "started_utc": "2026-11-21T15:00:21.538605+00:00",
+ "source_hashes": {
+  "tools/run_holdout_cain.py": "88708101f09ea3229add874eac94040f2d273f1c23174df0a4716e31b1fd02a0",
+  "tools/run_trust_study.py": "02d32cd1a6b3e25537ea7e91295131aa5e4a3a4ee5eb18360bb72c5c4f3ab36c",
+  "tools/analyze_trust_study.py": "e2ab41009de81558e6a51fbcf00e1dba0e5d108a8d357477307057bfcce03a0b",
+  "tools/run_model_extension.py": "e81fb209f66924774cb8ef5a6b72729284f8d0ed0026b9ed524486ac3cafb9d9",
+  "src/trust_guard.py": "472db7b5c88a51a5aea62351120722094a44aedbf170feb824a67a2e0e24c077",
+  "src/guarded_detector.py": "41c268e663a4ce86cdd08030b447231b8b80db48f9adbc5cd3f254b0988efeb6"
+ }
+}

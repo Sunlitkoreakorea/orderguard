@@ -1,0 +1,213 @@
+{
+ "reader": "reviewer1",
+ "frame_offset": {
+  "n": 120,
+  "earlier_than_tracker": 115,
+  "same": 2,
+  "later": 3,
+  "median": -2.0,
+  "within_1_frame_of_centre_crossing": 30,
+  "within_1_frame_of_leading_edge": 103,
+  "histogram": {
+   "-10": 1,
+   "-8": 3,
+   "-7": 3,
+   "-6": 1,
+   "-5": 6,
+   "-4": 8,
+   "-3": 27,
+   "-2": 39,
+   "-1": 27,
+   "0": 2,
+   "1": 1,
+   "4": 1,
+   "5": 1
+  }
+ },
+ "disagreements": [
+  {
+   "id": 8,
+   "dataset": "carom",
+   "shot": 1967,
+   "set": "R",
+   "tool": "pair_not_found",
+   "tool_differs_from_reader": false,
+   "tracker_differs_from_reader": true,
+   "reader_frames": [
+    2221,
+    2215
+   ],
+   "tracker_times": [
+    2220.62,
+    2221.32
+   ],
+   "frames_from_own_crossing": [
+    0.38,
+    6.32
+   ],
+   "frames_from_other_crossing": [
+    0.32,
+    5.62
+   ],
+   "reader_frames_match_the_tracker_crossings_swapped": false
+  },
+  {
+   "id": 29,
+   "dataset": "external",
+   "shot": 0,
+   "set": "R",
+   "tool": "stated",
+   "tool_differs_from_reader": true,
+   "tracker_differs_from_reader": true,
+   "reader_frames": [
+    75,
+    73
+   ],
+   "tracker_times": [
+    77.28,
+    79.09
+   ],
+   "frames_from_own_crossing": [
+    2.28,
+    6.09
+   ],
+   "frames_from_other_crossing": [
+    4.09,
+    4.28
+   ],
+   "reader_frames_match_the_tracker_crossings_swapped": false
+  },
+  {
+   "id": 34,
+   "dataset": "carom",
+   "shot": 251,
+   "set": "R",
+   "tool": "stated",
+   "tool_differs_from_reader": true,
+   "tracker_differs_from_reader": true,
+   "reader_frames": [
+    589,
+    597
+   ],
+   "tracker_times": [
+    598.05,
+    591.12
+   ],
+   "frames_from_own_crossing": [
+    9.05,
+    5.88
+   ],
+   "frames_from_other_crossing": [
+    2.12,
+    1.05
+   ],
+   "reader_frames_match_the_tracker_crossings_swapped": true
+  },
+  {
+   "id": 41,
+   "dataset": "carom",
+   "shot": 1485,
+   "set": "P",
+   "tool": "stated",
+   "tool_differs_from_reader": true,
+   "tracker_differs_from_reader": true,
+   "reader_frames": [
+    1714,
+    1719
+   ],
+   "tracker_times": [
+    1719.53,
+    1714.37
+   ],
+   "frames_from_own_crossing": [
+    5.53,
+    4.63
+   ],
+   "frames_from_other_crossing": [
+    0.37,
+    0.53
+   ],
+   "reader_frames_match_the_tracker_crossings_swapped": true
+  },
+  {
+   "id": 44,
+   "dataset": "carom",
+   "shot": 1967,
+   "set": "R",
+   "tool": "withheld",
+   "tool_differs_from_reader": false,
+   "tracker_differs_from_reader": true,
+   "reader_frames": [
+    1986,
+    1992
+   ],
+   "tracker_times": [
+    1993.41,
+    1990.36
+   ],
+   "frames_from_own_crossing": [
+    7.41,
+    1.64
+   ],
+   "frames_from_other_crossing": [
+    4.36,
+    1.41
+   ],
+   "reader_frames_match_the_tracker_crossings_swapped": false
+  },
+  {
+   "id": 52,
+   "dataset": "carom",
+   "shot": 897,
+   "set": "R",
+   "tool": "pair_not_found",
+   "tool_differs_from_reader": false,
+   "tracker_differs_from_reader": true,
+   "reader_frames": [
+    1137,
+    1133
+   ],
+   "tracker_times": [
+    1138.1,
+    1140.29
+   ],
+   "frames_from_own_crossing": [
+    1.1,
+    7.29
+   ],
+   "frames_from_other_crossing": [
+    3.29,
+    5.1
+   ],
+   "reader_frames_match_the_tracker_crossings_swapped": false
+  },
+  {
+   "id": 58,
+   "dataset": "carom",
+   "shot": 1967,
+   "set": "R",
+   "tool": "pair_not_found",
+   "tool_differs_from_reader": false,
+   "tracker_differs_from_reader": true,
+   "reader_frames": [
+    2214,
+    2219
+   ],
+   "tracker_times": [
+    2221.32,
+    2219.16
+   ],
+   "frames_from_own_crossing": [
+    7.32,
+    0.16
+   ],
+   "frames_from_other_crossing": [
+    5.16,
+    2.32
+   ],
+   "reader_frames_match_the_tracker_crossings_swapped": false
+  }
+ ],
+ "tool_differs_items": 3,
+ "of_those_reader_frames_swapped": 2
+}

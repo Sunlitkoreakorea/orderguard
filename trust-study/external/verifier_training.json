@@ -1,0 +1,10 @@
+{
+ "blobs": 74354,
+ "balls": 69993,
+ "files": [
+  "features_1485.npz",
+  "features_1967.npz",
+  "features_251.npz",
+  "features_897.npz"
+ ]
+}

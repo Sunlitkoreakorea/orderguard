@@ -1,0 +1,954 @@
+{
+  "runner_version": "vista02-neural-v2",
+  "runs": [
+    {
+      "scene_id": "scene_001",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": 3.0607,
+      "video_sha256": "7d81dc6cf17c1ea0840e1e2e67e28e885b0d3a7ce72f0621feb4fccbe3e91bc3"
+    },
+    {
+      "scene_id": "scene_002",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": 2.9092,
+      "video_sha256": "4a79d7896c43b40b3bf3b75e740fedaf244997d59f40171cca8143ed72deb74a"
+    },
+    {
+      "scene_id": "scene_003",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "7d81dc6cf17c1ea0840e1e2e67e28e885b0d3a7ce72f0621feb4fccbe3e91bc3"
+    },
+    {
+      "scene_id": "scene_004",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "4a79d7896c43b40b3bf3b75e740fedaf244997d59f40171cca8143ed72deb74a"
+    },
+    {
+      "scene_id": "scene_005",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": 2.8907,
+      "video_sha256": "0851d9acef5c081753f9b9a7ce5b5784626956c4fe552425e4e1b420f05d7d8b"
+    },
+    {
+      "scene_id": "scene_006",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": 3.2168,
+      "video_sha256": "c4594c27110dc8c8911c676a87a554c46852c22a7ead58e7d2f89a27da40314b"
+    },
+    {
+      "scene_id": "scene_007",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0851d9acef5c081753f9b9a7ce5b5784626956c4fe552425e4e1b420f05d7d8b"
+    },
+    {
+      "scene_id": "scene_008",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "c4594c27110dc8c8911c676a87a554c46852c22a7ead58e7d2f89a27da40314b"
+    },
+    {
+      "scene_id": "scene_009",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "7d81dc6cf17c1ea0840e1e2e67e28e885b0d3a7ce72f0621feb4fccbe3e91bc3"
+    },
+    {
+      "scene_id": "scene_010",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "4a79d7896c43b40b3bf3b75e740fedaf244997d59f40171cca8143ed72deb74a"
+    },
+    {
+      "scene_id": "scene_011",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "7d81dc6cf17c1ea0840e1e2e67e28e885b0d3a7ce72f0621feb4fccbe3e91bc3"
+    },
+    {
+      "scene_id": "scene_012",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "4a79d7896c43b40b3bf3b75e740fedaf244997d59f40171cca8143ed72deb74a"
+    },
+    {
+      "scene_id": "scene_013",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0851d9acef5c081753f9b9a7ce5b5784626956c4fe552425e4e1b420f05d7d8b"
+    },
+    {
+      "scene_id": "scene_014",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "c4594c27110dc8c8911c676a87a554c46852c22a7ead58e7d2f89a27da40314b"
+    },
+    {
+      "scene_id": "scene_015",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0851d9acef5c081753f9b9a7ce5b5784626956c4fe552425e4e1b420f05d7d8b"
+    },
+    {
+      "scene_id": "scene_016",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "c4594c27110dc8c8911c676a87a554c46852c22a7ead58e7d2f89a27da40314b"
+    },
+    {
+      "scene_id": "scene_017",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "7d81dc6cf17c1ea0840e1e2e67e28e885b0d3a7ce72f0621feb4fccbe3e91bc3"
+    },
+    {
+      "scene_id": "scene_018",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "4a79d7896c43b40b3bf3b75e740fedaf244997d59f40171cca8143ed72deb74a"
+    },
+    {
+      "scene_id": "scene_019",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "7d81dc6cf17c1ea0840e1e2e67e28e885b0d3a7ce72f0621feb4fccbe3e91bc3"
+    },
+    {
+      "scene_id": "scene_020",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "4a79d7896c43b40b3bf3b75e740fedaf244997d59f40171cca8143ed72deb74a"
+    },
+    {
+      "scene_id": "scene_021",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0851d9acef5c081753f9b9a7ce5b5784626956c4fe552425e4e1b420f05d7d8b"
+    },
+    {
+      "scene_id": "scene_022",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "c4594c27110dc8c8911c676a87a554c46852c22a7ead58e7d2f89a27da40314b"
+    },
+    {
+      "scene_id": "scene_023",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0851d9acef5c081753f9b9a7ce5b5784626956c4fe552425e4e1b420f05d7d8b"
+    },
+    {
+      "scene_id": "scene_024",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "c4594c27110dc8c8911c676a87a554c46852c22a7ead58e7d2f89a27da40314b"
+    },
+    {
+      "scene_id": "scene_025",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "7d81dc6cf17c1ea0840e1e2e67e28e885b0d3a7ce72f0621feb4fccbe3e91bc3"
+    },
+    {
+      "scene_id": "scene_026",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "4a79d7896c43b40b3bf3b75e740fedaf244997d59f40171cca8143ed72deb74a"
+    },
+    {
+      "scene_id": "scene_027",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "7d81dc6cf17c1ea0840e1e2e67e28e885b0d3a7ce72f0621feb4fccbe3e91bc3"
+    },
+    {
+      "scene_id": "scene_028",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "4a79d7896c43b40b3bf3b75e740fedaf244997d59f40171cca8143ed72deb74a"
+    },
+    {
+      "scene_id": "scene_029",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0851d9acef5c081753f9b9a7ce5b5784626956c4fe552425e4e1b420f05d7d8b"
+    },
+    {
+      "scene_id": "scene_030",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "c4594c27110dc8c8911c676a87a554c46852c22a7ead58e7d2f89a27da40314b"
+    },
+    {
+      "scene_id": "scene_031",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0851d9acef5c081753f9b9a7ce5b5784626956c4fe552425e4e1b420f05d7d8b"
+    },
+    {
+      "scene_id": "scene_032",
+      "model": "neural_rife_v46",
+      "release": "20221029",
+      "model_path": "rife-v4.6",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "c4594c27110dc8c8911c676a87a554c46852c22a7ead58e7d2f89a27da40314b"
+    },
+    {
+      "scene_id": "scene_001",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": 5.1081,
+      "video_sha256": "1885cf91099f69493e1adff0862b3c35a0ebbca0fbc5355da787ef49930450ac"
+    },
+    {
+      "scene_id": "scene_002",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": 4.9854,
+      "video_sha256": "5c3aea389b612097bbde532d5202531bc32dd528b6cfa6285322f596a6755010"
+    },
+    {
+      "scene_id": "scene_003",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1885cf91099f69493e1adff0862b3c35a0ebbca0fbc5355da787ef49930450ac"
+    },
+    {
+      "scene_id": "scene_004",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "5c3aea389b612097bbde532d5202531bc32dd528b6cfa6285322f596a6755010"
+    },
+    {
+      "scene_id": "scene_005",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": 5.0441,
+      "video_sha256": "89c240d3e64233fef3aa84808b8b9ae10bc0abdf53611d1941d4733a5619d564"
+    },
+    {
+      "scene_id": "scene_006",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": 7.0073,
+      "video_sha256": "69e12974e658e65927f8938227022ea8a4af8edf9d509f7cacb28890386d0072"
+    },
+    {
+      "scene_id": "scene_007",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "89c240d3e64233fef3aa84808b8b9ae10bc0abdf53611d1941d4733a5619d564"
+    },
+    {
+      "scene_id": "scene_008",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "69e12974e658e65927f8938227022ea8a4af8edf9d509f7cacb28890386d0072"
+    },
+    {
+      "scene_id": "scene_009",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1885cf91099f69493e1adff0862b3c35a0ebbca0fbc5355da787ef49930450ac"
+    },
+    {
+      "scene_id": "scene_010",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "5c3aea389b612097bbde532d5202531bc32dd528b6cfa6285322f596a6755010"
+    },
+    {
+      "scene_id": "scene_011",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1885cf91099f69493e1adff0862b3c35a0ebbca0fbc5355da787ef49930450ac"
+    },
+    {
+      "scene_id": "scene_012",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "5c3aea389b612097bbde532d5202531bc32dd528b6cfa6285322f596a6755010"
+    },
+    {
+      "scene_id": "scene_013",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "89c240d3e64233fef3aa84808b8b9ae10bc0abdf53611d1941d4733a5619d564"
+    },
+    {
+      "scene_id": "scene_014",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "69e12974e658e65927f8938227022ea8a4af8edf9d509f7cacb28890386d0072"
+    },
+    {
+      "scene_id": "scene_015",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "89c240d3e64233fef3aa84808b8b9ae10bc0abdf53611d1941d4733a5619d564"
+    },
+    {
+      "scene_id": "scene_016",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "69e12974e658e65927f8938227022ea8a4af8edf9d509f7cacb28890386d0072"
+    },
+    {
+      "scene_id": "scene_017",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1885cf91099f69493e1adff0862b3c35a0ebbca0fbc5355da787ef49930450ac"
+    },
+    {
+      "scene_id": "scene_018",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "5c3aea389b612097bbde532d5202531bc32dd528b6cfa6285322f596a6755010"
+    },
+    {
+      "scene_id": "scene_019",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1885cf91099f69493e1adff0862b3c35a0ebbca0fbc5355da787ef49930450ac"
+    },
+    {
+      "scene_id": "scene_020",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "5c3aea389b612097bbde532d5202531bc32dd528b6cfa6285322f596a6755010"
+    },
+    {
+      "scene_id": "scene_021",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "89c240d3e64233fef3aa84808b8b9ae10bc0abdf53611d1941d4733a5619d564"
+    },
+    {
+      "scene_id": "scene_022",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "69e12974e658e65927f8938227022ea8a4af8edf9d509f7cacb28890386d0072"
+    },
+    {
+      "scene_id": "scene_023",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "89c240d3e64233fef3aa84808b8b9ae10bc0abdf53611d1941d4733a5619d564"
+    },
+    {
+      "scene_id": "scene_024",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "69e12974e658e65927f8938227022ea8a4af8edf9d509f7cacb28890386d0072"
+    },
+    {
+      "scene_id": "scene_025",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1885cf91099f69493e1adff0862b3c35a0ebbca0fbc5355da787ef49930450ac"
+    },
+    {
+      "scene_id": "scene_026",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "5c3aea389b612097bbde532d5202531bc32dd528b6cfa6285322f596a6755010"
+    },
+    {
+      "scene_id": "scene_027",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1885cf91099f69493e1adff0862b3c35a0ebbca0fbc5355da787ef49930450ac"
+    },
+    {
+      "scene_id": "scene_028",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "5c3aea389b612097bbde532d5202531bc32dd528b6cfa6285322f596a6755010"
+    },
+    {
+      "scene_id": "scene_029",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "89c240d3e64233fef3aa84808b8b9ae10bc0abdf53611d1941d4733a5619d564"
+    },
+    {
+      "scene_id": "scene_030",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "69e12974e658e65927f8938227022ea8a4af8edf9d509f7cacb28890386d0072"
+    },
+    {
+      "scene_id": "scene_031",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "89c240d3e64233fef3aa84808b8b9ae10bc0abdf53611d1941d4733a5619d564"
+    },
+    {
+      "scene_id": "scene_032",
+      "model": "neural_ifrnet_gopro",
+      "release": "20220720",
+      "model_path": "IFRNet_GoPro",
+      "strategy": "direct_33_frames_time_aligned",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "69e12974e658e65927f8938227022ea8a4af8edf9d509f7cacb28890386d0072"
+    },
+    {
+      "scene_id": "scene_002",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": 25.701,
+      "video_sha256": "d79a201d819e678f28da508bd27c77072eff8cda216e7a9344ca4ef464fa4b6b"
+    },
+    {
+      "scene_id": "scene_003",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1293982b5bd0ba75de99159f3142193e286b0fcd4edb78f2c41a5cce286330f1"
+    },
+    {
+      "scene_id": "scene_004",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "d79a201d819e678f28da508bd27c77072eff8cda216e7a9344ca4ef464fa4b6b"
+    },
+    {
+      "scene_id": "scene_005",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": 28.8237,
+      "video_sha256": "0bce55d73421902b7654f2b72459a50cb42c4126430473d65a4f959e129c5c86"
+    },
+    {
+      "scene_id": "scene_006",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": 27.1468,
+      "video_sha256": "90a0a9858ca3b63892c49b32c04fe6b586516a6eae7869bb5ec728cbb1941d92"
+    },
+    {
+      "scene_id": "scene_007",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0bce55d73421902b7654f2b72459a50cb42c4126430473d65a4f959e129c5c86"
+    },
+    {
+      "scene_id": "scene_008",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "90a0a9858ca3b63892c49b32c04fe6b586516a6eae7869bb5ec728cbb1941d92"
+    },
+    {
+      "scene_id": "scene_009",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1293982b5bd0ba75de99159f3142193e286b0fcd4edb78f2c41a5cce286330f1"
+    },
+    {
+      "scene_id": "scene_010",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "d79a201d819e678f28da508bd27c77072eff8cda216e7a9344ca4ef464fa4b6b"
+    },
+    {
+      "scene_id": "scene_011",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1293982b5bd0ba75de99159f3142193e286b0fcd4edb78f2c41a5cce286330f1"
+    },
+    {
+      "scene_id": "scene_012",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "d79a201d819e678f28da508bd27c77072eff8cda216e7a9344ca4ef464fa4b6b"
+    },
+    {
+      "scene_id": "scene_013",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0bce55d73421902b7654f2b72459a50cb42c4126430473d65a4f959e129c5c86"
+    },
+    {
+      "scene_id": "scene_014",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "90a0a9858ca3b63892c49b32c04fe6b586516a6eae7869bb5ec728cbb1941d92"
+    },
+    {
+      "scene_id": "scene_015",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0bce55d73421902b7654f2b72459a50cb42c4126430473d65a4f959e129c5c86"
+    },
+    {
+      "scene_id": "scene_016",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "90a0a9858ca3b63892c49b32c04fe6b586516a6eae7869bb5ec728cbb1941d92"
+    },
+    {
+      "scene_id": "scene_017",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1293982b5bd0ba75de99159f3142193e286b0fcd4edb78f2c41a5cce286330f1"
+    },
+    {
+      "scene_id": "scene_018",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "d79a201d819e678f28da508bd27c77072eff8cda216e7a9344ca4ef464fa4b6b"
+    },
+    {
+      "scene_id": "scene_019",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1293982b5bd0ba75de99159f3142193e286b0fcd4edb78f2c41a5cce286330f1"
+    },
+    {
+      "scene_id": "scene_020",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "d79a201d819e678f28da508bd27c77072eff8cda216e7a9344ca4ef464fa4b6b"
+    },
+    {
+      "scene_id": "scene_021",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0bce55d73421902b7654f2b72459a50cb42c4126430473d65a4f959e129c5c86"
+    },
+    {
+      "scene_id": "scene_022",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "90a0a9858ca3b63892c49b32c04fe6b586516a6eae7869bb5ec728cbb1941d92"
+    },
+    {
+      "scene_id": "scene_023",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0bce55d73421902b7654f2b72459a50cb42c4126430473d65a4f959e129c5c86"
+    },
+    {
+      "scene_id": "scene_024",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "90a0a9858ca3b63892c49b32c04fe6b586516a6eae7869bb5ec728cbb1941d92"
+    },
+    {
+      "scene_id": "scene_025",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1293982b5bd0ba75de99159f3142193e286b0fcd4edb78f2c41a5cce286330f1"
+    },
+    {
+      "scene_id": "scene_026",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "d79a201d819e678f28da508bd27c77072eff8cda216e7a9344ca4ef464fa4b6b"
+    },
+    {
+      "scene_id": "scene_027",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_001",
+      "video_sha256": "1293982b5bd0ba75de99159f3142193e286b0fcd4edb78f2c41a5cce286330f1"
+    },
+    {
+      "scene_id": "scene_028",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_002",
+      "video_sha256": "d79a201d819e678f28da508bd27c77072eff8cda216e7a9344ca4ef464fa4b6b"
+    },
+    {
+      "scene_id": "scene_029",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0bce55d73421902b7654f2b72459a50cb42c4126430473d65a4f959e129c5c86"
+    },
+    {
+      "scene_id": "scene_030",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "90a0a9858ca3b63892c49b32c04fe6b586516a6eae7869bb5ec728cbb1941d92"
+    },
+    {
+      "scene_id": "scene_031",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_005",
+      "video_sha256": "0bce55d73421902b7654f2b72459a50cb42c4126430473d65a4f959e129c5c86"
+    },
+    {
+      "scene_id": "scene_032",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "reused_from_scene": "scene_006",
+      "video_sha256": "90a0a9858ca3b63892c49b32c04fe6b586516a6eae7869bb5ec728cbb1941d92"
+    },
+    {
+      "scene_id": "scene_001",
+      "model": "neural_cain",
+      "release": "20220728",
+      "model_path": "cain",
+      "strategy": "recursive_midpoint_5_levels",
+      "inference_seconds": null,
+      "provenance": "existing output; inference time not recorded",
+      "video_sha256": "1293982b5bd0ba75de99159f3142193e286b0fcd4edb78f2c41a5cce286330f1"
+    }
+  ]
+}

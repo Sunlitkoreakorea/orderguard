@@ -1,0 +1,25 @@
+﻿method,rule,measured_clips,trusted_clips,coverage,wrong_trusted,trusted_error_rate,trusted_error_wilson_upper95,trusted_error_scene_bootstrap95,wrong_total,wrong_caught
+neural_rife_v46,always_trust,90,90,1.0,1,0.011111111111111112,0.06028554447679776,"(0.0, 0.03333333333333333)",1,0
+neural_rife_v46,input_tier1,90,36,0.4,0,0.0,0.09642183044857634,"(0.0, 0.0)",1,1
+neural_rife_v46,input_tier2,90,51,0.5666666666666667,0,0.0,0.07004901388726806,"(0.0, 0.0)",1,1
+neural_rife_v46,input_tier1_or_tier2,90,51,0.5666666666666667,0,0.0,0.07004901388726806,"(0.0, 0.0)",1,1
+neural_rife_v46,output_gap_visible,90,71,0.7888888888888889,0,0.0,0.05132974174790491,"(0.0, 0.0)",1,1
+neural_rife_v46,output_guarded_resolved,90,40,0.4444444444444444,0,0.0,0.08762453925039232,"(0.0, 0.0)",1,1
+neural_ifrnet_gopro,always_trust,89,89,1.0,0,0.0,0.04137800296418846,"(0.0, 0.0)",0,0
+neural_ifrnet_gopro,input_tier1,89,36,0.4044943820224719,0,0.0,0.09642183044857634,"(0.0, 0.0)",0,0
+neural_ifrnet_gopro,input_tier2,89,51,0.5730337078651685,0,0.0,0.07004901388726806,"(0.0, 0.0)",0,0
+neural_ifrnet_gopro,input_tier1_or_tier2,89,51,0.5730337078651685,0,0.0,0.07004901388726806,"(0.0, 0.0)",0,0
+neural_ifrnet_gopro,output_gap_visible,89,68,0.7640449438202247,0,0.0,0.05347319658804926,"(0.0, 0.0)",0,0
+neural_ifrnet_gopro,output_guarded_resolved,89,40,0.449438202247191,0,0.0,0.08762453925039232,"(0.0, 0.0)",0,0
+baseline_nearest,always_trust,90,90,1.0,0,0.0,0.04093706842168078,"(0.0, 0.0)",0,0
+baseline_nearest,input_tier1,90,36,0.4,0,0.0,0.09642183044857634,"(0.0, 0.0)",0,0
+baseline_nearest,input_tier2,90,51,0.5666666666666667,0,0.0,0.07004901388726806,"(0.0, 0.0)",0,0
+baseline_nearest,input_tier1_or_tier2,90,51,0.5666666666666667,0,0.0,0.07004901388726806,"(0.0, 0.0)",0,0
+baseline_nearest,output_gap_visible,90,62,0.6888888888888889,0,0.0,0.05834609122500061,"(0.0, 0.0)",0,0
+baseline_nearest,output_guarded_resolved,90,34,0.37777777777777777,0,0.0,0.10151790621961015,"(0.0, 0.0)",0,0
+baseline_blend,always_trust,90,90,1.0,0,0.0,0.04093706842168078,"(0.0, 0.0)",0,0
+baseline_blend,input_tier1,90,36,0.4,0,0.0,0.09642183044857634,"(0.0, 0.0)",0,0
+baseline_blend,input_tier2,90,51,0.5666666666666667,0,0.0,0.07004901388726806,"(0.0, 0.0)",0,0
+baseline_blend,input_tier1_or_tier2,90,51,0.5666666666666667,0,0.0,0.07004901388726806,"(0.0, 0.0)",0,0
+baseline_blend,output_gap_visible,90,68,0.7555555555555555,0,0.0,0.05347319658804926,"(0.0, 0.0)",0,0
+baseline_blend,output_guarded_resolved,90,37,0.4111111111111111,0,0.0,0.09406095745514377,"(0.0, 0.0)",0,0

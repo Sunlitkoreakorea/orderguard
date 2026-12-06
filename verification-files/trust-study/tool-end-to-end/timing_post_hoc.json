@@ -1,0 +1,126 @@
+{
+ "hardware": "Snapdragon X laptop (Adreno X1-85), CPU only for this tool",
+ "repeats": 3,
+ "rows": [
+  {
+   "clip": "carom",
+   "clip_frames": 646,
+   "clip_seconds": 21.55,
+   "crop": "470,330,980,620",
+   "every": 2,
+   "recorded_fps": 14.99,
+   "recorded_frames": 323,
+   "wall_seconds": [
+    25.24,
+    23.65,
+    22.13
+   ],
+   "wall_seconds_median": 23.65,
+   "seconds_per_second_of_video": 1.097,
+   "inside_check_seconds": 17.86,
+   "pairs": 303,
+   "orders_established": 92,
+   "report_bytes": 324023
+  },
+  {
+   "clip": "carom",
+   "clip_frames": 646,
+   "clip_seconds": 21.55,
+   "crop": "470,330,980,620",
+   "every": 4,
+   "recorded_fps": 7.49,
+   "recorded_frames": 162,
+   "wall_seconds": [
+    13.2,
+    14.15,
+    14.04
+   ],
+   "wall_seconds_median": 14.04,
+   "seconds_per_second_of_video": 0.651,
+   "inside_check_seconds": 9.35,
+   "pairs": 335,
+   "orders_established": 114,
+   "report_bytes": 321231
+  },
+  {
+   "clip": "carom",
+   "clip_frames": 646,
+   "clip_seconds": 21.55,
+   "crop": "470,330,980,620",
+   "every": 6,
+   "recorded_fps": 5.0,
+   "recorded_frames": 108,
+   "wall_seconds": [
+    9.84,
+    8.72,
+    9.49
+   ],
+   "wall_seconds_median": 9.49,
+   "seconds_per_second_of_video": 0.44,
+   "inside_check_seconds": 5.89,
+   "pairs": 405,
+   "orders_established": 197,
+   "report_bytes": 294864
+  },
+  {
+   "clip": "overhead",
+   "clip_frames": 245,
+   "clip_seconds": 8.17,
+   "crop": "230,60,1530,956",
+   "every": 2,
+   "recorded_fps": 14.99,
+   "recorded_frames": 123,
+   "wall_seconds": [
+    19.19,
+    19.87,
+    19.77
+   ],
+   "wall_seconds_median": 19.77,
+   "seconds_per_second_of_video": 2.419,
+   "inside_check_seconds": 15.88,
+   "pairs": 185,
+   "orders_established": 106,
+   "report_bytes": 370275
+  },
+  {
+   "clip": "overhead",
+   "clip_frames": 245,
+   "clip_seconds": 8.17,
+   "crop": "230,60,1530,956",
+   "every": 4,
+   "recorded_fps": 7.49,
+   "recorded_frames": 62,
+   "wall_seconds": [
+    11.06,
+    10.96,
+    10.96
+   ],
+   "wall_seconds_median": 10.96,
+   "seconds_per_second_of_video": 1.34,
+   "inside_check_seconds": 7.61,
+   "pairs": 201,
+   "orders_established": 106,
+   "report_bytes": 365179
+  },
+  {
+   "clip": "overhead",
+   "clip_frames": 245,
+   "clip_seconds": 8.17,
+   "crop": "230,60,1530,956",
+   "every": 6,
+   "recorded_fps": 5.0,
+   "recorded_frames": 41,
+   "wall_seconds": [
+    8.7,
+    10.2,
+    9.99
+   ],
+   "wall_seconds_median": 9.99,
+   "seconds_per_second_of_video": 1.222,
+   "inside_check_seconds": 6.65,
+   "pairs": 289,
+   "orders_established": 190,
+   "report_bytes": 468870
+  }
+ ]
+}
